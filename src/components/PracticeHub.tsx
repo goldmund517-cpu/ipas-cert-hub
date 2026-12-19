@@ -448,8 +448,8 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
 
           {/* 顯示答案與完整來源資訊 */}
           {hasAnswered && (
-            <div className="rounded-xl bg-slate-50 border border-slate-200 p-4 space-y-3">
-              <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600 border-b border-slate-200 pb-2">
+            <div className="rounded-xl bg-slate-50 border border-slate-200 p-4 sm:p-5 space-y-3">
+              <div className="flex flex-wrap items-center justify-between gap-2 text-sm text-slate-600 border-b border-slate-200 pb-2.5">
                 <div>
                   <strong>來源性質：</strong>
                   {q.sourceType}（{q.year} 年度 / {q.session} / 原題號：{q.originalNo}）
@@ -461,11 +461,11 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
                   className="inline-flex items-center gap-1 text-monster-navy font-semibold hover:underline"
                 >
                   查核來源連結
-                  <ExternalLink className="w-3 h-3" />
+                  <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>
 
-              <div className="text-sm text-slate-800 leading-relaxed">
+              <div className="text-base sm:text-lg text-slate-800 leading-relaxed">
                 <span className="font-bold text-monster-navy">本站教學解析：</span>
                 {q.explanation}
               </div>
@@ -476,7 +476,7 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
                   <button
                     key={kw}
                     onClick={() => onNavigate('glossary')}
-                    className="px-2 py-0.5 rounded-full bg-monster-cyanSoft text-monster-navy text-xs font-semibold hover:underline"
+                    className="px-2.5 py-1 rounded-full bg-monster-cyanSoft text-monster-navy text-xs font-semibold hover:underline"
                   >
                     {kw}
                   </button>

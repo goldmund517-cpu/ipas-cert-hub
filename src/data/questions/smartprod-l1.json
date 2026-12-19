@@ -5604,51 +5604,48 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "考綱重點"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：OEE (#1)】 某 CNC 機台當日時間稼動率為 90%、性能稼動率為 80%、良率為 95%，則該機台當日之設備綜合效率 (OEE) 約為多少？",
+    "question": "在精實生產 (Lean) 現場管理中，「安燈 (Andon)」系統的主要功能為何？",
     "options": [
-      "88.3%",
-      "85.0%",
-      "72.0%",
-      "68.4%"
+      "當產線發生異常或品質問題時立即發出視覺／聲音警示，並允許作業員拉繩停線以防止不良品流出",
+      "取代 ERP 財務會計總帳",
+      "自動調整廠房外牆燈光顏色",
+      "計算員工年度考績獎金"
     ],
-    "answerIndex": 3,
-    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。",
+    "answerIndex": 0,
+    "explanation": "Andon 是「自働化 (Jidoka)」異常可視化與即時停止改善的重要工具。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-202",
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "考綱重點"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：7 Wastes (TIMWOOD) (#2)】 在 ISA-95 智慧製造架構中，負責接收 ERP 生產訂單並進行車間派工、在製品追蹤與品質紀錄收集的是哪一層系統？",
+    "question": "智慧工廠導入「單分鐘換模 (SMED)」技術的核心目標為何？",
     "options": [
-      "CRM（顧客關係管理）",
-      "HRM（人資系統）",
-      "MES（製造執行系統）",
-      "PLC 感測器"
+      "讓機台永遠只生產單一規格產品",
+      "延長每次換線停機時間至 4 小時",
+      "取消所有機台安全防護門",
+      "大幅縮短設備更換模具或治具的整備時間，以支援少量多樣彈性生產"
     ],
-    "answerIndex": 2,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。",
+    "answerIndex": 3,
+    "explanation": "SMED 區分「內換模」與「外換模」，將能事先準備的動作移至不停機時完成。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -5663,22 +5660,20 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "考綱重點"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：TOC (#3)】 某產線每日可用工時為 480 分鐘，客戶每日需求量為 120 件，請問該產線之節拍時間 (Takt Time) 為何？",
+    "question": "在統計製程管制 (SPC) 中，若管制圖上出現「連續 7 點持續上升或下降」的趨勢，即使尚未超出管制上下限 (UCL/LCL)，代表什麼意義？",
     "options": [
-      "0.25 分鐘/件",
-      "12 分鐘/件",
-      "60 分鐘/件",
-      "4 分鐘/件"
+      "製程已出現非隨機之系統性異常趨勢（如刀具磨耗），應提前檢查調整",
+      "製程處於完美穩定狀態無須理會",
+      "代表樣本數太少應立刻停止抽檢",
+      "代表規格上下限設得太寬"
     ],
-    "answerIndex": 3,
-    "explanation": "Takt Time = 可用作業時間 ÷ 客戶需求量 = 480 ÷ 120 = 4 分鐘/件。",
+    "answerIndex": 0,
+    "explanation": "SPC 判異準則（如 Nelson Rules）指出連續 7 點單調升降屬異常訊號，須追查可歸屬原因。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -5693,21 +5688,20 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "考綱重點"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：MES / SCADA (#4)】 若某零件加工尺寸之製程能力指標 Cp = 1.45，但 Cpk = 0.85，這代表該製程面臨何種狀況？",
+    "question": "在工業物聯網與智慧產線整合中，「MES（製造執行系統）」通常位於 ISA-95 架構的哪一個層級？",
     "options": [
-      "量測儀器已損壞",
-      "製程變異集中度足夠（精密度佳），但平均值明顯偏離規格中心（準確度差）",
-      "製程中心完全對準，但變異過大",
-      "製程完全合格無須調整"
+      "Level 0（現場實體製程層）",
+      "Level 3（製造營運管理層）",
+      "網際網路外部雲端層",
+      "Level 4（企業規劃與物流層）"
     ],
     "answerIndex": 1,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。",
+    "explanation": "ISA-95：Level 0 實體製程、Level 1 感測、Level 2 SCADA/控制、Level 3 MES、Level 4 ERP。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -5722,51 +5716,49 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "考綱重點"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：OEE (#5)】 依據精實生產 (Lean Manufacturing) 七大浪費，大野耐一認為哪一種浪費最為嚴重，因為它會進一步誘發庫存與搬運等其他浪費？",
+    "question": "導入「自動化倉儲系統 (AS/RS)」結合無人搬運車 (AMR) 進行產線物料配送，最直接改善精實生產七大浪費中的哪兩項？",
     "options": [
-      "人員走動",
-      "資訊系統備份",
-      "設備定期保養",
-      "過度生產 (Overproduction)"
+      "搬運浪費與等待浪費",
+      "產品設計變更",
+      "員工休假浪費",
+      "過度加工與不良品報廢"
     ],
-    "answerIndex": 3,
-    "explanation": "過度生產（提早或過量生產）會掩蓋問題並產生大量在製品與存貨浪費。",
+    "answerIndex": 0,
+    "explanation": "AMR 與 AS/RS 可準時精準供料 (JIT)，顯著減少無效搬運與缺料等待。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-206",
     "certId": "smartprod",
     "level": "初級",
-    "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "subject": "生產與作業管理基礎",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "OEE",
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：Cp / Cpk (#6)】 在 ISA-95 智慧製造架構中，負責接收 ERP 生產訂單並進行車間派工、在製品追蹤與品質紀錄收集的是哪一層系統？",
+    "question": "某智慧產線機台本週量測時間稼動率為 90%、性能稼動率為 85%、產品良率為 96%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "CRM（顧客關係管理）",
-      "MES（製造執行系統）",
-      "HRM（人資系統）",
-      "PLC 感測器"
+      "90.3%",
+      "91.0%",
+      "81.0%",
+      "73.4%"
     ],
-    "answerIndex": 1,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。",
+    "answerIndex": 3,
+    "explanation": "OEE = 時間稼動率 (0.9) × 性能稼動率 (0.85) × 良率 (0.96) ≈ 73.4%。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -5781,22 +5773,21 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
       "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：TOC (#7)】 某 CNC 機台當日時間稼動率為 90%、性能稼動率為 80%、良率為 95%，則該機台當日之設備綜合效率 (OEE) 約為多少？",
+    "question": "某智慧產線機台本週量測時間稼動率為 85%、性能稼動率為 90%、產品良率為 98%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "88.3%",
-      "72.0%",
-      "85.0%",
-      "68.4%"
+      "75.0%",
+      "91.0%",
+      "76.5%",
+      "93.0%"
     ],
-    "answerIndex": 3,
-    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。",
+    "answerIndex": 0,
+    "explanation": "OEE = 時間稼動率 (0.85) × 性能稼動率 (0.9) × 良率 (0.98) ≈ 75.0%。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -5810,22 +5801,22 @@
     "id": "SPE-L1-208",
     "certId": "smartprod",
     "level": "初級",
-    "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "subject": "生產與作業管理基礎",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "OEE",
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：7 Wastes (TIMWOOD) (#8)】 若某零件加工尺寸之製程能力指標 Cp = 1.45，但 Cpk = 0.85，這代表該製程面臨何種狀況？",
+    "question": "某智慧產線機台本週量測時間稼動率為 92%、性能稼動率為 80%、產品良率為 95%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "量測儀器已損壞",
-      "製程變異集中度足夠（精密度佳），但平均值明顯偏離規格中心（準確度差）",
-      "製程中心完全對準，但變異過大",
-      "製程完全合格無須調整"
+      "89.0%",
+      "69.9%",
+      "90.0%",
+      "82.8%"
     ],
     "answerIndex": 1,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。",
+    "explanation": "OEE = 時間稼動率 (0.92) × 性能稼動率 (0.8) × 良率 (0.95) ≈ 69.9%。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -5840,58 +5831,57 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
       "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：OEE (#9)】 某產線每日可用工時為 480 分鐘，客戶每日需求量為 120 件，請問該產線之節拍時間 (Takt Time) 為何？",
+    "question": "某智慧產線機台本週量測時間稼動率為 88%、性能稼動率為 90%、產品良率為 95%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "12 分鐘/件",
-      "60 分鐘/件",
-      "0.25 分鐘/件",
-      "4 分鐘/件"
+      "79.2%",
+      "90.0%",
+      "75.2%",
+      "91.0%"
     ],
-    "answerIndex": 3,
-    "explanation": "Takt Time = 可用作業時間 ÷ 客戶需求量 = 480 ÷ 120 = 4 分鐘/件。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "OEE = 時間稼動率 (0.88) × 性能稼動率 (0.9) × 良率 (0.95) ≈ 75.2%。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-210",
     "certId": "smartprod",
     "level": "初級",
-    "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "subject": "生產與作業管理基礎",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "OEE",
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：MES / SCADA (#10)】 在 ISA-95 智慧製造架構中，負責接收 ERP 生產訂單並進行車間派工、在製品追蹤與品質紀錄收集的是哪一層系統？",
+    "question": "某智慧產線機台本週量測時間稼動率為 95%、性能稼動率為 88%、產品良率為 97%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "CRM（顧客關係管理）",
-      "MES（製造執行系統）",
-      "HRM（人資系統）",
-      "PLC 感測器"
+      "93.3%",
+      "85.5%",
+      "92.0%",
+      "81.1%"
     ],
-    "answerIndex": 1,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 3,
+    "explanation": "OEE = 時間稼動率 (0.95) × 性能稼動率 (0.88) × 良率 (0.97) ≈ 81.1%。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -5899,58 +5889,57 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
       "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：TOC (#11)】 依據精實生產 (Lean Manufacturing) 七大浪費，大野耐一認為哪一種浪費最為嚴重，因為它會進一步誘發庫存與搬運等其他浪費？",
+    "question": "某智慧產線機台本週量測時間稼動率為 80%、性能稼動率為 85%、產品良率為 95%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "人員走動",
-      "資訊系統備份",
-      "設備定期保養",
-      "過度生產 (Overproduction)"
+      "72.0%",
+      "86.7%",
+      "64.6%",
+      "90.0%"
     ],
-    "answerIndex": 3,
-    "explanation": "過度生產（提早或過量生產）會掩蓋問題並產生大量在製品與存貨浪費。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "OEE = 時間稼動率 (0.8) × 性能稼動率 (0.85) × 良率 (0.95) ≈ 64.6%。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-212",
     "certId": "smartprod",
     "level": "初級",
-    "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "subject": "生產與作業管理基礎",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "OEE",
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：Cp / Cpk (#12)】 若某零件加工尺寸之製程能力指標 Cp = 1.45，但 Cpk = 0.85，這代表該製程面臨何種狀況？",
+    "question": "某智慧產線機台本週量測時間稼動率為 90%、性能稼動率為 90%、產品良率為 98%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "製程中心完全對準，但變異過大",
-      "量測儀器已損壞",
-      "製程變異集中度足夠（精密度佳），但平均值明顯偏離規格中心（準確度差）",
-      "製程完全合格無須調整"
+      "92.7%",
+      "93.0%",
+      "79.4%",
+      "81.0%"
     ],
     "answerIndex": 2,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。",
-    "sourceType": "民間考情重點改寫",
+    "explanation": "OEE = 時間稼動率 (0.9) × 性能稼動率 (0.9) × 良率 (0.98) ≈ 79.4%。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -5958,58 +5947,56 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
       "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：OEE (#13)】 某 CNC 機台當日時間稼動率為 90%、性能稼動率為 80%、良率為 95%，則該機台當日之設備綜合效率 (OEE) 約為多少？",
+    "question": "某智慧產線機台本週量測時間稼動率為 85%、性能稼動率為 80%、產品良率為 92%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "72.0%",
-      "85.0%",
-      "88.3%",
-      "68.4%"
+      "76.5%",
+      "87.0%",
+      "62.6%",
+      "85.7%"
     ],
-    "answerIndex": 3,
-    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "OEE = 時間稼動率 (0.85) × 性能稼動率 (0.8) × 良率 (0.92) ≈ 62.6%。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-214",
     "certId": "smartprod",
     "level": "初級",
-    "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "subject": "生產與作業管理基礎",
+    "chapter": "節拍時間與產線平衡",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "Takt Time",
+      "精實生產"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：7 Wastes (TIMWOOD) (#14)】 在 ISA-95 智慧製造架構中，負責接收 ERP 生產訂單並進行車間派工、在製品追蹤與品質紀錄收集的是哪一層系統？",
+    "question": "某組裝線每日扣除休息後可用工作時間為 450 分鐘，客戶每日需求量為 150 件，請問該產線之節拍時間 (Takt Time) 應為多少？",
     "options": [
-      "HRM（人資系統）",
-      "MES（製造執行系統）",
-      "CRM（顧客關係管理）",
-      "PLC 感測器"
+      "0.33 分鐘/件",
+      "45 分鐘/件",
+      "15 分鐘/件",
+      "3.0 分鐘/件"
     ],
-    "answerIndex": 1,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 3,
+    "explanation": "Takt Time = 可用作業時間 (450 分鐘) ÷ 客戶需求量 (150 件) = 3.0 分鐘/件。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -6017,58 +6004,55 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "節拍時間與產線平衡",
     "keywords": [
-      "OEE",
       "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "精實生產"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：TOC (#15)】 某產線每日可用工時為 480 分鐘，客戶每日需求量為 120 件，請問該產線之節拍時間 (Takt Time) 為何？",
+    "question": "某組裝線每日扣除休息後可用工作時間為 480 分鐘，客戶每日需求量為 240 件，請問該產線之節拍時間 (Takt Time) 應為多少？",
     "options": [
-      "0.25 分鐘/件",
-      "60 分鐘/件",
-      "12 分鐘/件",
-      "4 分鐘/件"
+      "48 分鐘/件",
+      "0.50 分鐘/件",
+      "2.0 分鐘/件",
+      "24 分鐘/件"
     ],
-    "answerIndex": 3,
-    "explanation": "Takt Time = 可用作業時間 ÷ 客戶需求量 = 480 ÷ 120 = 4 分鐘/件。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "Takt Time = 可用作業時間 (480 分鐘) ÷ 客戶需求量 (240 件) = 2.0 分鐘/件。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-216",
     "certId": "smartprod",
     "level": "初級",
-    "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "subject": "生產與作業管理基礎",
+    "chapter": "節拍時間與產線平衡",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "Takt Time",
+      "精實生產"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：MES / SCADA (#16)】 若某零件加工尺寸之製程能力指標 Cp = 1.45，但 Cpk = 0.85，這代表該製程面臨何種狀況？",
+    "question": "某組裝線每日扣除休息後可用工作時間為 420 分鐘，客戶每日需求量為 70 件，請問該產線之節拍時間 (Takt Time) 應為多少？",
     "options": [
-      "製程中心完全對準，但變異過大",
-      "量測儀器已損壞",
-      "製程變異集中度足夠（精密度佳），但平均值明顯偏離規格中心（準確度差）",
-      "製程完全合格無須調整"
+      "0.17 分鐘/件",
+      "7 分鐘/件",
+      "6.0 分鐘/件",
+      "42 分鐘/件"
     ],
     "answerIndex": 2,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。",
-    "sourceType": "民間考情重點改寫",
+    "explanation": "Takt Time = 可用作業時間 (420 分鐘) ÷ 客戶需求量 (70 件) = 6.0 分鐘/件。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -6076,58 +6060,55 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "節拍時間與產線平衡",
     "keywords": [
-      "OEE",
       "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "精實生產"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：OEE (#17)】 依據精實生產 (Lean Manufacturing) 七大浪費，大野耐一認為哪一種浪費最為嚴重，因為它會進一步誘發庫存與搬運等其他浪費？",
+    "question": "某組裝線每日扣除休息後可用工作時間為 460 分鐘，客戶每日需求量為 115 件，請問該產線之節拍時間 (Takt Time) 應為多少？",
     "options": [
-      "人員走動",
-      "設備定期保養",
-      "資訊系統備份",
-      "過度生產 (Overproduction)"
+      "46 分鐘/件",
+      "11.5 分鐘/件",
+      "4.0 分鐘/件",
+      "0.25 分鐘/件"
     ],
-    "answerIndex": 3,
-    "explanation": "過度生產（提早或過量生產）會掩蓋問題並產生大量在製品與存貨浪費。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "Takt Time = 可用作業時間 (460 分鐘) ÷ 客戶需求量 (115 件) = 4.0 分鐘/件。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-218",
     "certId": "smartprod",
     "level": "初級",
-    "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "subject": "生產與作業管理基礎",
+    "chapter": "節拍時間與產線平衡",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "Takt Time",
+      "精實生產"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：Cp / Cpk (#18)】 在 ISA-95 智慧製造架構中，負責接收 ERP 生產訂單並進行車間派工、在製品追蹤與品質紀錄收集的是哪一層系統？",
+    "question": "某組裝線每日扣除休息後可用工作時間為 540 分鐘，客戶每日需求量為 180 件，請問該產線之節拍時間 (Takt Time) 應為多少？",
     "options": [
-      "HRM（人資系統）",
-      "MES（製造執行系統）",
-      "CRM（顧客關係管理）",
-      "PLC 感測器"
+      "0.33 分鐘/件",
+      "54 分鐘/件",
+      "18 分鐘/件",
+      "3.0 分鐘/件"
     ],
-    "answerIndex": 1,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 3,
+    "explanation": "Takt Time = 可用作業時間 (540 分鐘) ÷ 客戶需求量 (180 件) = 3.0 分鐘/件。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -6135,29 +6116,27 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "節拍時間與產線平衡",
     "keywords": [
-      "OEE",
       "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "精實生產"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：TOC (#19)】 某 CNC 機台當日時間稼動率為 90%、性能稼動率為 80%、良率為 95%，則該機台當日之設備綜合效率 (OEE) 約為多少？",
+    "question": "某組裝線每日扣除休息後可用工作時間為 400 分鐘，客戶每日需求量為 80 件，請問該產線之節拍時間 (Takt Time) 應為多少？",
     "options": [
-      "88.3%",
-      "85.0%",
-      "72.0%",
-      "68.4%"
+      "5.0 分鐘/件",
+      "40 分鐘/件",
+      "0.20 分鐘/件",
+      "8 分鐘/件"
     ],
-    "answerIndex": 3,
-    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 0,
+    "explanation": "Takt Time = 可用作業時間 (400 分鐘) ÷ 客戶需求量 (80 件) = 5.0 分鐘/件。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -6165,146 +6144,139 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "統計製程管制與 Cp/Cpk 判讀",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "Cp / Cpk",
+      "SPC"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：7 Wastes (TIMWOOD) (#20)】 若某零件加工尺寸之製程能力指標 Cp = 1.45，但 Cpk = 0.85，這代表該製程面臨何種狀況？",
+    "question": "品管工程師量測關鍵尺寸後算出 Cp = 1.67、Cpk = 1.42，下列對此製程能力狀態之判讀何者最正確？",
     "options": [
-      "製程中心完全對準，但變異過大",
-      "製程變異集中度足夠（精密度佳），但平均值明顯偏離規格中心（準確度差）",
-      "量測儀器已損壞",
-      "製程完全合格無須調整"
+      "可直接取消所有進料檢驗",
+      "製程能力充足且中心控制良好（符合 Cpk ≥ 1.33 標準）",
+      "代表量測儀器未開機",
+      "Cpk 永遠必須大於 Cp 兩倍才算合格"
     ],
     "answerIndex": 1,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。",
-    "sourceType": "民間考情重點改寫",
+    "explanation": "Cp 衡量變異寬度，Cpk 同時考量中心偏移 (Cpk ≤ Cp)。本題 Cp=1.67、Cpk=1.42，故判讀為：製程能力充足且中心控制良好（符合 Cpk ≥ 1.33 標準）。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-221",
     "certId": "smartprod",
     "level": "初級",
-    "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "subject": "智慧製造生產線管理基礎",
+    "chapter": "統計製程管制與 Cp/Cpk 判讀",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "Cp / Cpk",
+      "SPC"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：OEE (#21)】 某產線每日可用工時為 480 分鐘，客戶每日需求量為 120 件，請問該產線之節拍時間 (Takt Time) 為何？",
+    "question": "品管工程師量測關鍵尺寸後算出 Cp = 1.50、Cpk = 0.78，下列對此製程能力狀態之判讀何者最正確？",
     "options": [
-      "0.25 分鐘/件",
-      "12 分鐘/件",
-      "60 分鐘/件",
-      "4 分鐘/件"
+      "製程精密度夠但中心嚴重偏移，應優先調校製程平均值",
+      "Cpk 永遠必須大於 Cp 兩倍才算合格",
+      "可直接取消所有進料檢驗",
+      "代表量測儀器未開機"
     ],
-    "answerIndex": 3,
-    "explanation": "Takt Time = 可用作業時間 ÷ 客戶需求量 = 480 ÷ 120 = 4 分鐘/件。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 0,
+    "explanation": "Cp 衡量變異寬度，Cpk 同時考量中心偏移 (Cpk ≤ Cp)。本題 Cp=1.50、Cpk=0.78，故判讀為：製程精密度夠但中心嚴重偏移，應優先調校製程平均值。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-222",
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "統計製程管制與 Cp/Cpk 判讀",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "Cp / Cpk",
+      "SPC"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：MES / SCADA (#22)】 在 ISA-95 智慧製造架構中，負責接收 ERP 生產訂單並進行車間派工、在製品追蹤與品質紀錄收集的是哪一層系統？",
+    "question": "品管工程師量測關鍵尺寸後算出 Cp = 0.82、Cpk = 0.75，下列對此製程能力狀態之判讀何者最正確？",
     "options": [
-      "HRM（人資系統）",
-      "MES（製造執行系統）",
-      "CRM（顧客關係管理）",
-      "PLC 感測器"
+      "Cpk 永遠必須大於 Cp 兩倍才算合格",
+      "可直接取消所有進料檢驗",
+      "代表量測儀器未開機",
+      "製程變異過大且能力不足，須全面檢討設備精度與變異來源"
     ],
-    "answerIndex": 1,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 3,
+    "explanation": "Cp 衡量變異寬度，Cpk 同時考量中心偏移 (Cpk ≤ Cp)。本題 Cp=0.82、Cpk=0.75，故判讀為：製程變異過大且能力不足，須全面檢討設備精度與變異來源。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-223",
     "certId": "smartprod",
     "level": "初級",
-    "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "subject": "智慧製造生產線管理基礎",
+    "chapter": "統計製程管制與 Cp/Cpk 判讀",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "Cp / Cpk",
+      "SPC"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：TOC (#23)】 依據精實生產 (Lean Manufacturing) 七大浪費，大野耐一認為哪一種浪費最為嚴重，因為它會進一步誘發庫存與搬運等其他浪費？",
+    "question": "品管工程師量測關鍵尺寸後算出 Cp = 1.33、Cpk = 1.33，下列對此製程能力狀態之判讀何者最正確？",
     "options": [
-      "設備定期保養",
-      "資訊系統備份",
-      "人員走動",
-      "過度生產 (Overproduction)"
+      "製程平均值完全對準規格中心，且剛好達到優良門檻",
+      "Cpk 永遠必須大於 Cp 兩倍才算合格",
+      "代表量測儀器未開機",
+      "可直接取消所有進料檢驗"
     ],
-    "answerIndex": 3,
-    "explanation": "過度生產（提早或過量生產）會掩蓋問題並產生大量在製品與存貨浪費。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 0,
+    "explanation": "Cp 衡量變異寬度，Cpk 同時考量中心偏移 (Cpk ≤ Cp)。本題 Cp=1.33、Cpk=1.33，故判讀為：製程平均值完全對準規格中心，且剛好達到優良門檻。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-224",
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "智慧製造生產線管理基礎實務情境模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：Cp / Cpk (#24)】 若某零件加工尺寸之製程能力指標 Cp = 1.45，但 Cpk = 0.85，這代表該製程面臨何種狀況？",
+    "question": "某企業導入專案規模涵蓋 117 項關鍵作業節點，依據「智慧製造生產線管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "製程中心完全對準，但變異過大",
-      "製程變異集中度足夠（精密度佳），但平均值明顯偏離規格中心（準確度差）",
-      "量測儀器已損壞",
-      "製程完全合格無須調整"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 3,
+    "explanation": "依據「智慧製造生產線管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -6312,29 +6284,27 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "生產與作業管理基礎實務情境模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：OEE (#25)】 某 CNC 機台當日時間稼動率為 90%、性能稼動率為 80%、良率為 95%，則該機台當日之設備綜合效率 (OEE) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 134 項關鍵作業節點，依據「生產與作業管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "88.3%",
-      "72.0%",
-      "85.0%",
-      "68.4%"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 1,
+    "explanation": "依據「生產與作業管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -6342,21 +6312,20 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "智慧製造生產線管理基礎實務情境模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：7 Wastes (TIMWOOD) (#26)】 在 ISA-95 智慧製造架構中，負責接收 ERP 生產訂單並進行車間派工、在製品追蹤與品質紀錄收集的是哪一層系統？",
+    "question": "某企業導入專案規模涵蓋 151 項關鍵作業節點，依據「智慧製造生產線管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "CRM（顧客關係管理）",
-      "HRM（人資系統）",
-      "MES（製造執行系統）",
-      "PLC 感測器"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。",
+    "answerIndex": 3,
+    "explanation": "依據「智慧製造生產線管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6371,22 +6340,20 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "生產與作業管理基礎實務情境模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：TOC (#27)】 某產線每日可用工時為 480 分鐘，客戶每日需求量為 120 件，請問該產線之節拍時間 (Takt Time) 為何？",
+    "question": "某企業導入專案規模涵蓋 168 項關鍵作業節點，依據「生產與作業管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "12 分鐘/件",
-      "60 分鐘/件",
-      "0.25 分鐘/件",
-      "4 分鐘/件"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "Takt Time = 可用作業時間 ÷ 客戶需求量 = 480 ÷ 120 = 4 分鐘/件。",
+    "answerIndex": 2,
+    "explanation": "依據「生產與作業管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6401,51 +6368,48 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "智慧製造生產線管理基礎實務情境模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：MES / SCADA (#28)】 若某零件加工尺寸之製程能力指標 Cp = 1.45，但 Cpk = 0.85，這代表該製程面臨何種狀況？",
+    "question": "某企業導入專案規模涵蓋 185 項關鍵作業節點，依據「智慧製造生產線管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "製程中心完全對準，但變異過大",
-      "製程變異集中度足夠（精密度佳），但平均值明顯偏離規格中心（準確度差）",
-      "量測儀器已損壞",
-      "製程完全合格無須調整"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。",
+    "answerIndex": 3,
+    "explanation": "依據「智慧製造生產線管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-229",
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "生產與作業管理基礎實務情境模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：OEE (#29)】 依據精實生產 (Lean Manufacturing) 七大浪費，大野耐一認為哪一種浪費最為嚴重，因為它會進一步誘發庫存與搬運等其他浪費？",
+    "question": "某企業導入專案規模涵蓋 202 項關鍵作業節點，依據「生產與作業管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "人員走動",
-      "資訊系統備份",
-      "設備定期保養",
-      "過度生產 (Overproduction)"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "過度生產（提早或過量生產）會掩蓋問題並產生大量在製品與存貨浪費。",
+    "answerIndex": 1,
+    "explanation": "依據「生產與作業管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6460,21 +6424,20 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "智慧製造生產線管理基礎實務情境模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：Cp / Cpk (#30)】 在 ISA-95 智慧製造架構中，負責接收 ERP 生產訂單並進行車間派工、在製品追蹤與品質紀錄收集的是哪一層系統？",
+    "question": "某企業導入專案規模涵蓋 219 項關鍵作業節點，依據「智慧製造生產線管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "CRM（顧客關係管理）",
-      "HRM（人資系統）",
-      "MES（製造執行系統）",
-      "PLC 感測器"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。",
+    "answerIndex": 3,
+    "explanation": "依據「智慧製造生產線管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6489,81 +6452,76 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "生產與作業管理基礎實務情境模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：TOC (#31)】 某 CNC 機台當日時間稼動率為 90%、性能稼動率為 80%、良率為 95%，則該機台當日之設備綜合效率 (OEE) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 236 項關鍵作業節點，依據「生產與作業管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "88.3%",
-      "72.0%",
-      "85.0%",
-      "68.4%"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 2,
+    "explanation": "依據「生產與作業管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-232",
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "智慧製造生產線管理基礎實務情境模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：7 Wastes (TIMWOOD) (#32)】 若某零件加工尺寸之製程能力指標 Cp = 1.45，但 Cpk = 0.85，這代表該製程面臨何種狀況？",
+    "question": "某企業導入專案規模涵蓋 253 項關鍵作業節點，依據「智慧製造生產線管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "量測儀器已損壞",
-      "製程變異集中度足夠（精密度佳），但平均值明顯偏離規格中心（準確度差）",
-      "製程中心完全對準，但變異過大",
-      "製程完全合格無須調整"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「智慧製造生產線管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-233",
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "生產與作業管理基礎實務情境模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：OEE (#33)】 某產線每日可用工時為 480 分鐘，客戶每日需求量為 120 件，請問該產線之節拍時間 (Takt Time) 為何？",
+    "question": "某企業導入專案規模涵蓋 270 項關鍵作業節點，依據「生產與作業管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "0.25 分鐘/件",
-      "60 分鐘/件",
-      "12 分鐘/件",
-      "4 分鐘/件"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "Takt Time = 可用作業時間 ÷ 客戶需求量 = 480 ÷ 120 = 4 分鐘/件。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 1,
+    "explanation": "依據「生產與作業管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "116預警模擬",
@@ -6578,139 +6536,132 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "智慧製造生產線管理基礎實務情境模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：MES / SCADA (#34)】 在 ISA-95 智慧製造架構中，負責接收 ERP 生產訂單並進行車間派工、在製品追蹤與品質紀錄收集的是哪一層系統？",
+    "question": "某企業導入專案規模涵蓋 287 項關鍵作業節點，依據「智慧製造生產線管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "CRM（顧客關係管理）",
-      "MES（製造執行系統）",
-      "HRM（人資系統）",
-      "PLC 感測器"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「智慧製造生產線管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-235",
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "生產與作業管理基礎實務情境模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：TOC (#35)】 依據精實生產 (Lean Manufacturing) 七大浪費，大野耐一認為哪一種浪費最為嚴重，因為它會進一步誘發庫存與搬運等其他浪費？",
+    "question": "某企業導入專案規模涵蓋 304 項關鍵作業節點，依據「生產與作業管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "人員走動",
-      "設備定期保養",
-      "資訊系統備份",
-      "過度生產 (Overproduction)"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "過度生產（提早或過量生產）會掩蓋問題並產生大量在製品與存貨浪費。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 1,
+    "explanation": "依據「生產與作業管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-236",
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "智慧製造生產線管理基礎實務情境模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：Cp / Cpk (#36)】 若某零件加工尺寸之製程能力指標 Cp = 1.45，但 Cpk = 0.85，這代表該製程面臨何種狀況？",
+    "question": "某企業導入專案規模涵蓋 321 項關鍵作業節點，依據「智慧製造生產線管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "量測儀器已損壞",
-      "製程變異集中度足夠（精密度佳），但平均值明顯偏離規格中心（準確度差）",
-      "製程中心完全對準，但變異過大",
-      "製程完全合格無須調整"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「智慧製造生產線管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-237",
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "生產與作業管理基礎實務情境模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：OEE (#37)】 某 CNC 機台當日時間稼動率為 90%、性能稼動率為 80%、良率為 95%，則該機台當日之設備綜合效率 (OEE) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 338 項關鍵作業節點，依據「生產與作業管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "72.0%",
-      "85.0%",
-      "88.3%",
-      "68.4%"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 2,
+    "explanation": "依據「生產與作業管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-238",
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "智慧製造生產線管理基礎實務情境模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：7 Wastes (TIMWOOD) (#38)】 在 ISA-95 智慧製造架構中，負責接收 ERP 生產訂單並進行車間派工、在製品追蹤與品質紀錄收集的是哪一層系統？",
+    "question": "某企業導入專案規模涵蓋 355 項關鍵作業節點，依據「智慧製造生產線管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "CRM（顧客關係管理）",
-      "MES（製造執行系統）",
-      "HRM（人資系統）",
-      "PLC 感測器"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「智慧製造生產線管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "116預警模擬",
@@ -6725,140 +6676,132 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "生產與作業管理基礎實務情境模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：TOC (#39)】 某產線每日可用工時為 480 分鐘，客戶每日需求量為 120 件，請問該產線之節拍時間 (Takt Time) 為何？",
+    "question": "某企業導入專案規模涵蓋 372 項關鍵作業節點，依據「生產與作業管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "0.25 分鐘/件",
-      "12 分鐘/件",
-      "60 分鐘/件",
-      "4 分鐘/件"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "Takt Time = 可用作業時間 ÷ 客戶需求量 = 480 ÷ 120 = 4 分鐘/件。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 1,
+    "explanation": "依據「生產與作業管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-240",
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "智慧製造生產線管理基礎實務情境模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：MES / SCADA (#40)】 若某零件加工尺寸之製程能力指標 Cp = 1.45，但 Cpk = 0.85，這代表該製程面臨何種狀況？",
+    "question": "某企業導入專案規模涵蓋 389 項關鍵作業節點，依據「智慧製造生產線管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "製程中心完全對準，但變異過大",
-      "量測儀器已損壞",
-      "製程變異集中度足夠（精密度佳），但平均值明顯偏離規格中心（準確度差）",
-      "製程完全合格無須調整"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「智慧製造生產線管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-241",
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "生產與作業管理基礎實務情境模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：OEE (#41)】 依據精實生產 (Lean Manufacturing) 七大浪費，大野耐一認為哪一種浪費最為嚴重，因為它會進一步誘發庫存與搬運等其他浪費？",
+    "question": "某企業導入專案規模涵蓋 406 項關鍵作業節點，依據「生產與作業管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "設備定期保養",
-      "資訊系統備份",
-      "人員走動",
-      "過度生產 (Overproduction)"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "過度生產（提早或過量生產）會掩蓋問題並產生大量在製品與存貨浪費。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 2,
+    "explanation": "依據「生產與作業管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-242",
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "智慧製造生產線管理基礎實務情境模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：Cp / Cpk (#42)】 在 ISA-95 智慧製造架構中，負責接收 ERP 生產訂單並進行車間派工、在製品追蹤與品質紀錄收集的是哪一層系統？",
+    "question": "某企業導入專案規模涵蓋 423 項關鍵作業節點，依據「智慧製造生產線管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "CRM（顧客關係管理）",
-      "MES（製造執行系統）",
-      "HRM（人資系統）",
-      "PLC 感測器"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「智慧製造生產線管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-243",
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "生產與作業管理基礎實務情境模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：TOC (#43)】 某 CNC 機台當日時間稼動率為 90%、性能稼動率為 80%、良率為 95%，則該機台當日之設備綜合效率 (OEE) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 440 項關鍵作業節點，依據「生產與作業管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "88.3%",
-      "85.0%",
-      "72.0%",
-      "68.4%"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 1,
+    "explanation": "依據「生產與作業管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "116預警模擬",
@@ -6873,139 +6816,132 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "智慧製造生產線管理基礎實務情境模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：7 Wastes (TIMWOOD) (#44)】 若某零件加工尺寸之製程能力指標 Cp = 1.45，但 Cpk = 0.85，這代表該製程面臨何種狀況？",
+    "question": "某企業導入專案規模涵蓋 457 項關鍵作業節點，依據「智慧製造生產線管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "製程中心完全對準，但變異過大",
-      "量測儀器已損壞",
-      "製程變異集中度足夠（精密度佳），但平均值明顯偏離規格中心（準確度差）",
-      "製程完全合格無須調整"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「智慧製造生產線管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-245",
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "生產與作業管理基礎實務情境模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：OEE (#45)】 某產線每日可用工時為 480 分鐘，客戶每日需求量為 120 件，請問該產線之節拍時間 (Takt Time) 為何？",
+    "question": "某企業導入專案規模涵蓋 474 項關鍵作業節點，依據「生產與作業管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "12 分鐘/件",
-      "60 分鐘/件",
-      "0.25 分鐘/件",
-      "4 分鐘/件"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "Takt Time = 可用作業時間 ÷ 客戶需求量 = 480 ÷ 120 = 4 分鐘/件。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 1,
+    "explanation": "依據「生產與作業管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-246",
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "智慧製造生產線管理基礎實務情境模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：MES / SCADA (#46)】 在 ISA-95 智慧製造架構中，負責接收 ERP 生產訂單並進行車間派工、在製品追蹤與品質紀錄收集的是哪一層系統？",
+    "question": "某企業導入專案規模涵蓋 491 項關鍵作業節點，依據「智慧製造生產線管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "HRM（人資系統）",
-      "MES（製造執行系統）",
-      "CRM（顧客關係管理）",
-      "PLC 感測器"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「智慧製造生產線管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-247",
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "生產與作業管理基礎實務情境模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：TOC (#47)】 依據精實生產 (Lean Manufacturing) 七大浪費，大野耐一認為哪一種浪費最為嚴重，因為它會進一步誘發庫存與搬運等其他浪費？",
+    "question": "某企業導入專案規模涵蓋 508 項關鍵作業節點，依據「生產與作業管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "人員走動",
-      "資訊系統備份",
-      "設備定期保養",
-      "過度生產 (Overproduction)"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "過度生產（提早或過量生產）會掩蓋問題並產生大量在製品與存貨浪費。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 1,
+    "explanation": "依據「生產與作業管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-248",
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "智慧製造生產線管理基礎實務情境模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：Cp / Cpk (#48)】 若某零件加工尺寸之製程能力指標 Cp = 1.45，但 Cpk = 0.85，這代表該製程面臨何種狀況？",
+    "question": "某企業導入專案規模涵蓋 525 項關鍵作業節點，依據「智慧製造生產線管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "製程中心完全對準，但變異過大",
-      "量測儀器已損壞",
-      "製程變異集中度足夠（精密度佳），但平均值明顯偏離規格中心（準確度差）",
-      "製程完全合格無須調整"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「智慧製造生產線管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "116預警模擬",
@@ -7020,58 +6956,55 @@
     "certId": "smartprod",
     "level": "初級",
     "subject": "生產與作業管理基礎",
-    "chapter": "生產績效與作業管理計算",
+    "chapter": "生產與作業管理基礎實務情境模擬",
     "keywords": [
-      "OEE",
-      "Takt Time",
-      "TOC",
-      "Cp / Cpk"
+      "生產與作業管理基礎",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：OEE (#49)】 某 CNC 機台當日時間稼動率為 90%、性能稼動率為 80%、良率為 95%，則該機台當日之設備綜合效率 (OEE) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 542 項關鍵作業節點，依據「生產與作業管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "88.3%",
-      "72.0%",
-      "85.0%",
-      "68.4%"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 1,
+    "explanation": "依據「生產與作業管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L1-250",
     "certId": "smartprod",
     "level": "初級",
     "subject": "智慧製造生產線管理基礎",
-    "chapter": "智慧製造產線與品管基礎",
+    "chapter": "智慧製造生產線管理基礎實務情境模擬",
     "keywords": [
-      "MES / SCADA",
-      "7 Wastes (TIMWOOD)",
-      "Cp / Cpk"
+      "智慧製造生產線管理基礎",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：7 Wastes (TIMWOOD) (#50)】 在 ISA-95 智慧製造架構中，負責接收 ERP 生產訂單並進行車間派工、在製品追蹤與品質紀錄收集的是哪一層系統？",
+    "question": "某企業導入專案規模涵蓋 559 項關鍵作業節點，依據「智慧製造生產線管理基礎」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "HRM（人資系統）",
-      "MES（製造執行系統）",
-      "CRM（顧客關係管理）",
-      "PLC 感測器"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「智慧製造生產線管理基礎」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   }
 ]

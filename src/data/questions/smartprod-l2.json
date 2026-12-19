@@ -2775,51 +2775,49 @@
     "id": "SPE-L2-100",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造生產與作業管理之實務應用",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "考綱重點"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：PdM / PHM (#1)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "在精實生產 (Lean) 現場管理中，「安燈 (Andon)」系統的主要功能為何？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換"
+      "取代 ERP 財務會計總帳",
+      "當產線發生異常或品質問題時立即發出視覺／聲音警示，並允許作業員拉繩停線以防止不良品流出",
+      "計算員工年度考績獎金",
+      "自動調整廠房外牆燈光顏色"
     ],
-    "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 1,
+    "explanation": "Andon 是「自働化 (Jidoka)」異常可視化與即時停止改善的重要工具。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-101",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "考綱重點"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：Digital Twin (#2)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "智慧工廠導入「單分鐘換模 (SMED)」技術的核心目標為何？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "大幅縮短設備更換模具或治具的整備時間，以支援少量多樣彈性生產",
+      "取消所有機台安全防護門",
+      "延長每次換線停機時間至 4 小時",
+      "讓機台永遠只生產單一規格產品"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "SMED 區分「內換模」與「外換模」，將能事先準備的動作移至不停機時完成。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -2833,22 +2831,21 @@
     "id": "SPE-L2-102",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造生產與作業管理之實務應用",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "考綱重點"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：MES / SCADA (#3)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "在統計製程管制 (SPC) 中，若管制圖上出現「連續 7 點持續上升或下降」的趨勢，即使尚未超出管制上下限 (UCL/LCL)，代表什麼意義？",
     "options": [
-      "OPC UA",
-      "HTTP/1.0 明文輪詢",
-      "PS/2 介面",
-      "RS-232 單機列印"
+      "代表樣本數太少應立刻停止抽檢",
+      "代表規格上下限設得太寬",
+      "製程處於完美穩定狀態無須理會",
+      "製程已出現非隨機之系統性異常趨勢（如刀具磨耗），應提前檢查調整"
     ],
-    "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "answerIndex": 3,
+    "explanation": "SPC 判異準則（如 Nelson Rules）指出連續 7 點單調升降屬異常訊號，須追查可歸屬原因。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -2862,22 +2859,21 @@
     "id": "SPE-L2-103",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "考綱重點"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：PdM / PHM (#4)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "在工業物聯網與智慧產線整合中，「MES（製造執行系統）」通常位於 ISA-95 架構的哪一個層級？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)"
+      "Level 3（製造營運管理層）",
+      "Level 4（企業規劃與物流層）",
+      "Level 0（現場實體製程層）",
+      "網際網路外部雲端層"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "ISA-95：Level 0 實體製程、Level 1 感測、Level 2 SCADA/控制、Level 3 MES、Level 4 ERP。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -2891,51 +2887,50 @@
     "id": "SPE-L2-104",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造生產與作業管理之實務應用",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "考綱重點"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：Digital Twin (#5)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "導入「自動化倉儲系統 (AS/RS)」結合無人搬運車 (AMR) 進行產線物料配送，最直接改善精實生產七大浪費中的哪兩項？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算"
+      "產品設計變更",
+      "搬運浪費與等待浪費",
+      "過度加工與不良品報廢",
+      "員工休假浪費"
     ],
-    "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "answerIndex": 1,
+    "explanation": "AMR 與 AS/RS 可準時精準供料 (JIT)，顯著減少無效搬運與缺料等待。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-105",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "OEE",
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：MES / SCADA (#6)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某智慧產線機台本週量測時間稼動率為 90%、性能稼動率為 85%、產品良率為 96%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "HTTP/1.0 明文輪詢"
+      "73.4%",
+      "81.0%",
+      "91.0%",
+      "90.3%"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "OEE = 時間稼動率 (0.9) × 性能稼動率 (0.85) × 良率 (0.96) ≈ 73.4%。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -2949,22 +2944,22 @@
     "id": "SPE-L2-106",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造生產與作業管理之實務應用",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "OEE",
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：PdM / PHM (#7)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某智慧產線機台本週量測時間稼動率為 85%、性能稼動率為 90%、產品良率為 98%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "強制報廢更換"
+      "76.5%",
+      "93.0%",
+      "91.0%",
+      "75.0%"
     ],
-    "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 3,
+    "explanation": "OEE = 時間稼動率 (0.85) × 性能稼動率 (0.9) × 良率 (0.98) ≈ 75.0%。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -2979,21 +2974,21 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "OEE",
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：Digital Twin (#8)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某智慧產線機台本週量測時間稼動率為 92%、性能稼動率為 80%、產品良率為 95%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "69.9%",
+      "82.8%",
+      "89.0%",
+      "90.0%"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "OEE = 時間稼動率 (0.92) × 性能稼動率 (0.8) × 良率 (0.95) ≈ 69.9%。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -3007,29 +3002,29 @@
     "id": "SPE-L2-108",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造生產與作業管理之實務應用",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "OEE",
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：MES / SCADA (#9)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某智慧產線機台本週量測時間稼動率為 88%、性能稼動率為 90%、產品良率為 95%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢",
-      "OPC UA",
-      "RS-232 單機列印"
+      "90.0%",
+      "75.2%",
+      "91.0%",
+      "79.2%"
     ],
-    "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 1,
+    "explanation": "OEE = 時間稼動率 (0.88) × 性能稼動率 (0.9) × 良率 (0.95) ≈ 75.2%。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -3037,57 +3032,57 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "OEE",
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：PdM / PHM (#10)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某智慧產線機台本週量測時間稼動率為 95%、性能稼動率為 88%、產品良率為 97%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)"
+      "81.1%",
+      "92.0%",
+      "85.5%",
+      "93.3%"
     ],
-    "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 0,
+    "explanation": "OEE = 時間稼動率 (0.95) × 性能稼動率 (0.88) × 良率 (0.97) ≈ 81.1%。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-110",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造生產與作業管理之實務應用",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "OEE",
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：Digital Twin (#11)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某智慧產線機台本週量測時間稼動率為 80%、性能稼動率為 85%、產品良率為 95%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "只能用於取代現場作業員薪資計算"
+      "86.7%",
+      "90.0%",
+      "72.0%",
+      "64.6%"
     ],
-    "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 3,
+    "explanation": "OEE = 時間稼動率 (0.8) × 性能稼動率 (0.85) × 良率 (0.95) ≈ 64.6%。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -3095,57 +3090,57 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "OEE",
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：MES / SCADA (#12)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某智慧產線機台本週量測時間稼動率為 90%、性能稼動率為 90%、產品良率為 98%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "OPC UA",
-      "RS-232 單機列印",
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢"
+      "79.4%",
+      "92.7%",
+      "81.0%",
+      "93.0%"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
-    "sourceType": "民間考情重點改寫",
+    "explanation": "OEE = 時間稼動率 (0.9) × 性能稼動率 (0.9) × 良率 (0.98) ≈ 79.4%。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-112",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造生產與作業管理之實務應用",
+    "chapter": "設備綜合效率 (OEE) 計算",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "OEE",
+      "時間稼動率",
+      "性能稼動率"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：PdM / PHM (#13)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某智慧產線機台本週量測時間稼動率為 85%、性能稼動率為 80%、產品良率為 92%，請問該機台之設備綜合效率 (OEE) 約為多少？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)",
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換"
+      "85.7%",
+      "62.6%",
+      "87.0%",
+      "76.5%"
     ],
-    "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 1,
+    "explanation": "OEE = 時間稼動率 (0.85) × 性能稼動率 (0.8) × 良率 (0.92) ≈ 62.6%。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -3153,57 +3148,55 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "節拍時間與產線平衡",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "Takt Time",
+      "精實生產"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：Digital Twin (#14)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某組裝線每日扣除休息後可用工作時間為 450 分鐘，客戶每日需求量為 150 件，請問該產線之節拍時間 (Takt Time) 應為多少？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "3.0 分鐘/件",
+      "15 分鐘/件",
+      "45 分鐘/件",
+      "0.33 分鐘/件"
     ],
-    "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 0,
+    "explanation": "Takt Time = 可用作業時間 (450 分鐘) ÷ 客戶需求量 (150 件) = 3.0 分鐘/件。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-114",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造生產與作業管理之實務應用",
+    "chapter": "節拍時間與產線平衡",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "Takt Time",
+      "精實生產"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：MES / SCADA (#15)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某組裝線每日扣除休息後可用工作時間為 480 分鐘，客戶每日需求量為 240 件，請問該產線之節拍時間 (Takt Time) 應為多少？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢",
-      "RS-232 單機列印"
+      "0.50 分鐘/件",
+      "24 分鐘/件",
+      "48 分鐘/件",
+      "2.0 分鐘/件"
     ],
-    "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 3,
+    "explanation": "Takt Time = 可用作業時間 (480 分鐘) ÷ 客戶需求量 (240 件) = 2.0 分鐘/件。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -3211,57 +3204,55 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "節拍時間與產線平衡",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "Takt Time",
+      "精實生產"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：PdM / PHM (#16)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某組裝線每日扣除休息後可用工作時間為 420 分鐘，客戶每日需求量為 70 件，請問該產線之節拍時間 (Takt Time) 應為多少？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "事後維修 (Breakdown Maintenance)"
+      "6.0 分鐘/件",
+      "0.17 分鐘/件",
+      "42 分鐘/件",
+      "7 分鐘/件"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
-    "sourceType": "民間考情重點改寫",
+    "explanation": "Takt Time = 可用作業時間 (420 分鐘) ÷ 客戶需求量 (70 件) = 6.0 分鐘/件。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-116",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造生產與作業管理之實務應用",
+    "chapter": "節拍時間與產線平衡",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "Takt Time",
+      "精實生產"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：Digital Twin (#17)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某組裝線每日扣除休息後可用工作時間為 460 分鐘，客戶每日需求量為 115 件，請問該產線之節拍時間 (Takt Time) 應為多少？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算"
+      "0.25 分鐘/件",
+      "4.0 分鐘/件",
+      "11.5 分鐘/件",
+      "46 分鐘/件"
     ],
-    "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 1,
+    "explanation": "Takt Time = 可用作業時間 (460 分鐘) ÷ 客戶需求量 (115 件) = 4.0 分鐘/件。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -3269,231 +3260,223 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "節拍時間與產線平衡",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "Takt Time",
+      "精實生產"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：MES / SCADA (#18)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某組裝線每日扣除休息後可用工作時間為 540 分鐘，客戶每日需求量為 180 件，請問該產線之節拍時間 (Takt Time) 應為多少？",
     "options": [
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "OPC UA",
-      "HTTP/1.0 明文輪詢"
+      "3.0 分鐘/件",
+      "18 分鐘/件",
+      "54 分鐘/件",
+      "0.33 分鐘/件"
     ],
-    "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 0,
+    "explanation": "Takt Time = 可用作業時間 (540 分鐘) ÷ 客戶需求量 (180 件) = 3.0 分鐘/件。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-118",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造生產與作業管理之實務應用",
+    "chapter": "節拍時間與產線平衡",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "Takt Time",
+      "精實生產"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：PdM / PHM (#19)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某組裝線每日扣除休息後可用工作時間為 400 分鐘，客戶每日需求量為 80 件，請問該產線之節拍時間 (Takt Time) 應為多少？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換"
+      "0.20 分鐘/件",
+      "8 分鐘/件",
+      "40 分鐘/件",
+      "5.0 分鐘/件"
     ],
-    "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 3,
+    "explanation": "Takt Time = 可用作業時間 (400 分鐘) ÷ 客戶需求量 (80 件) = 5.0 分鐘/件。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-119",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "統計製程管制與 Cp/Cpk 判讀",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "Cp / Cpk",
+      "SPC"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：Digital Twin (#20)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "品管工程師量測關鍵尺寸後算出 Cp = 1.67、Cpk = 1.42，下列對此製程能力狀態之判讀何者最正確？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "Cpk 永遠必須大於 Cp 兩倍才算合格",
+      "代表量測儀器未開機",
+      "製程能力充足且中心控制良好（符合 Cpk ≥ 1.33 標準）",
+      "可直接取消所有進料檢驗"
     ],
-    "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "Cp 衡量變異寬度，Cpk 同時考量中心偏移 (Cpk ≤ Cp)。本題 Cp=1.67、Cpk=1.42，故判讀為：製程能力充足且中心控制良好（符合 Cpk ≥ 1.33 標準）。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-120",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "統計製程管制與 Cp/Cpk 判讀",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "Cp / Cpk",
+      "SPC"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：MES / SCADA (#21)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "品管工程師量測關鍵尺寸後算出 Cp = 1.50、Cpk = 0.78，下列對此製程能力狀態之判讀何者最正確？",
     "options": [
-      "OPC UA",
-      "HTTP/1.0 明文輪詢",
-      "PS/2 介面",
-      "RS-232 單機列印"
+      "代表量測儀器未開機",
+      "可直接取消所有進料檢驗",
+      "製程精密度夠但中心嚴重偏移，應優先調校製程平均值",
+      "Cpk 永遠必須大於 Cp 兩倍才算合格"
     ],
-    "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "Cp 衡量變異寬度，Cpk 同時考量中心偏移 (Cpk ≤ Cp)。本題 Cp=1.50、Cpk=0.78，故判讀為：製程精密度夠但中心嚴重偏移，應優先調校製程平均值。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-121",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "統計製程管制與 Cp/Cpk 判讀",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "Cp / Cpk",
+      "SPC"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：PdM / PHM (#22)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "品管工程師量測關鍵尺寸後算出 Cp = 0.82、Cpk = 0.75，下列對此製程能力狀態之判讀何者最正確？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)"
+      "Cpk 永遠必須大於 Cp 兩倍才算合格",
+      "可直接取消所有進料檢驗",
+      "製程變異過大且能力不足，須全面檢討設備精度與變異來源",
+      "代表量測儀器未開機"
     ],
-    "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "Cp 衡量變異寬度，Cpk 同時考量中心偏移 (Cpk ≤ Cp)。本題 Cp=0.82、Cpk=0.75，故判讀為：製程變異過大且能力不足，須全面檢討設備精度與變異來源。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-122",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "統計製程管制與 Cp/Cpk 判讀",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "Cp / Cpk",
+      "SPC"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：Digital Twin (#23)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "品管工程師量測關鍵尺寸後算出 Cp = 1.33、Cpk = 1.33，下列對此製程能力狀態之判讀何者最正確？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算"
+      "代表量測儀器未開機",
+      "Cpk 永遠必須大於 Cp 兩倍才算合格",
+      "可直接取消所有進料檢驗",
+      "製程平均值完全對準規格中心，且剛好達到優良門檻"
     ],
-    "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 3,
+    "explanation": "Cp 衡量變異寬度，Cpk 同時考量中心偏移 (Cpk ≤ Cp)。本題 Cp=1.33、Cpk=1.33，故判讀為：製程平均值完全對準規格中心，且剛好達到優良門檻。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-123",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：MES / SCADA (#24)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 117 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "OPC UA",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-124",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：PdM / PHM (#25)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 134 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "強制報廢更換"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -3501,21 +3484,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：Digital Twin (#26)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 151 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -3529,22 +3511,21 @@
     "id": "SPE-L2-126",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：MES / SCADA (#27)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 168 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "HTTP/1.0 明文輪詢",
-      "PS/2 介面",
-      "RS-232 單機列印"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -3559,50 +3540,48 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：PdM / PHM (#28)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 185 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-128",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：Digital Twin (#29)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 202 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "只能用於取代現場作業員薪資計算"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -3617,21 +3596,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：MES / SCADA (#30)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 219 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "HTTP/1.0 明文輪詢"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -3645,80 +3623,77 @@
     "id": "SPE-L2-130",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：PdM / PHM (#31)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 236 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)",
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-131",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：Digital Twin (#32)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 253 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-132",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：MES / SCADA (#33)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 270 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢",
-      "OPC UA",
-      "RS-232 單機列印"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "116預警模擬",
@@ -3733,137 +3708,132 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：PdM / PHM (#34)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 287 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "事後維修 (Breakdown Maintenance)"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-134",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：Digital Twin (#35)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 304 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-135",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：MES / SCADA (#36)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 321 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "RS-232 單機列印",
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-136",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：PdM / PHM (#37)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 338 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-137",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：Digital Twin (#38)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 355 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "116預警模擬",
@@ -3877,138 +3847,133 @@
     "id": "SPE-L2-138",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：MES / SCADA (#39)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 372 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢",
-      "RS-232 單機列印"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-139",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：PdM / PHM (#40)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 389 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-140",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：Digital Twin (#41)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 406 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-141",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：MES / SCADA (#42)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 423 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "OPC UA",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-142",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：PdM / PHM (#43)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 440 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "116預警模擬",
@@ -4023,137 +3988,132 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：Digital Twin (#44)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 457 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-144",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：MES / SCADA (#45)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 474 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "HTTP/1.0 明文輪詢",
-      "PS/2 介面",
-      "RS-232 單機列印"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-145",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：PdM / PHM (#46)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 491 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-146",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：Digital Twin (#47)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 508 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-147",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：MES / SCADA (#48)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 525 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "116預警模擬",
@@ -4167,80 +4127,77 @@
     "id": "SPE-L2-148",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：PdM / PHM (#49)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 542 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)",
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-149",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：Digital Twin (#50)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 559 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "SPE-L2-150",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：MES / SCADA (#51)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 576 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢",
-      "OPC UA",
-      "RS-232 單機列印"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4255,21 +4212,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：PdM / PHM (#52)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 593 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "事後維修 (Breakdown Maintenance)"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4283,51 +4239,49 @@
     "id": "SPE-L2-152",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：Digital Twin (#53)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 610 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "只能用於取代現場作業員薪資計算"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-153",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：MES / SCADA (#54)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 627 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "RS-232 單機列印",
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4341,22 +4295,21 @@
     "id": "SPE-L2-154",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：PdM / PHM (#55)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 644 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4371,21 +4324,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：Digital Twin (#56)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 661 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4399,22 +4351,21 @@
     "id": "SPE-L2-156",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：MES / SCADA (#57)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 678 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢",
-      "RS-232 單機列印"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4429,50 +4380,48 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：PdM / PHM (#58)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 695 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-158",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：Digital Twin (#59)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 712 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4487,21 +4436,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：MES / SCADA (#60)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 729 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "OPC UA",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4515,22 +4463,21 @@
     "id": "SPE-L2-160",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：PdM / PHM (#61)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 746 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4545,21 +4492,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：Digital Twin (#62)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 763 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4573,51 +4519,49 @@
     "id": "SPE-L2-162",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：MES / SCADA (#63)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 780 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "HTTP/1.0 明文輪詢",
-      "PS/2 介面",
-      "RS-232 單機列印"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-163",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：PdM / PHM (#64)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 797 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4631,22 +4575,21 @@
     "id": "SPE-L2-164",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：Digital Twin (#65)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 814 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4661,21 +4604,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：MES / SCADA (#66)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 831 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4689,22 +4631,21 @@
     "id": "SPE-L2-166",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：PdM / PHM (#67)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 848 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4719,50 +4660,48 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：Digital Twin (#68)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 865 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-168",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：MES / SCADA (#69)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 882 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢",
-      "OPC UA",
-      "RS-232 單機列印"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4777,21 +4716,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：PdM / PHM (#70)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 899 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4805,22 +4743,21 @@
     "id": "SPE-L2-170",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：Digital Twin (#71)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 916 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "只能用於取代現場作業員薪資計算"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4835,21 +4772,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：MES / SCADA (#72)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 933 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "RS-232 單機列印",
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4863,51 +4799,49 @@
     "id": "SPE-L2-172",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：PdM / PHM (#73)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 950 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)",
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-173",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：Digital Twin (#74)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 967 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4921,22 +4855,21 @@
     "id": "SPE-L2-174",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：MES / SCADA (#75)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 984 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢",
-      "RS-232 單機列印"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4951,21 +4884,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：PdM / PHM (#76)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1001 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "事後維修 (Breakdown Maintenance)"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -4979,22 +4911,21 @@
     "id": "SPE-L2-176",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：Digital Twin (#77)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1018 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5009,50 +4940,48 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：MES / SCADA (#78)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1035 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "OPC UA",
-      "HTTP/1.0 明文輪詢"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-178",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：PdM / PHM (#79)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1052 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5067,21 +4996,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：Digital Twin (#80)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1069 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5095,22 +5023,21 @@
     "id": "SPE-L2-180",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：MES / SCADA (#81)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1086 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "HTTP/1.0 明文輪詢",
-      "PS/2 介面",
-      "RS-232 單機列印"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5125,21 +5052,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：PdM / PHM (#82)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1103 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5153,51 +5079,49 @@
     "id": "SPE-L2-182",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：Digital Twin (#83)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1120 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-183",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：MES / SCADA (#84)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1137 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5211,22 +5135,21 @@
     "id": "SPE-L2-184",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：PdM / PHM (#85)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1154 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5241,21 +5164,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：Digital Twin (#86)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1171 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5269,22 +5191,21 @@
     "id": "SPE-L2-186",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：MES / SCADA (#87)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1188 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "HTTP/1.0 明文輪詢",
-      "PS/2 介面",
-      "RS-232 單機列印"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5299,50 +5220,48 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：PdM / PHM (#88)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1205 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-188",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：Digital Twin (#89)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1222 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "只能用於取代現場作業員薪資計算"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5357,21 +5276,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：MES / SCADA (#90)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1239 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5385,22 +5303,21 @@
     "id": "SPE-L2-190",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：PdM / PHM (#91)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1256 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)",
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5415,21 +5332,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：Digital Twin (#92)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1273 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5443,51 +5359,49 @@
     "id": "SPE-L2-192",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：MES / SCADA (#93)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1290 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢",
-      "OPC UA",
-      "RS-232 單機列印"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-193",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：PdM / PHM (#94)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1307 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "事後維修 (Breakdown Maintenance)"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5501,22 +5415,21 @@
     "id": "SPE-L2-194",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：Digital Twin (#95)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1324 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5531,21 +5444,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：MES / SCADA (#96)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1341 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "RS-232 單機列印",
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5559,22 +5471,21 @@
     "id": "SPE-L2-196",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：PdM / PHM (#97)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1358 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5589,50 +5500,48 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：Digital Twin (#98)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1375 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-198",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：MES / SCADA (#99)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1392 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢",
-      "RS-232 單機列印"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5647,21 +5556,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：PdM / PHM (#100)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1409 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5675,22 +5583,21 @@
     "id": "SPE-L2-200",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：Digital Twin (#101)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1426 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5705,21 +5612,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：MES / SCADA (#102)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1443 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "OPC UA",
-      "HTTP/1.0 明文輪詢"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5733,51 +5639,49 @@
     "id": "SPE-L2-202",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：PdM / PHM (#103)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1460 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-203",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：Digital Twin (#104)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1477 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5791,22 +5695,21 @@
     "id": "SPE-L2-204",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：MES / SCADA (#105)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1494 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "HTTP/1.0 明文輪詢",
-      "PS/2 介面",
-      "RS-232 單機列印"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5821,21 +5724,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：PdM / PHM (#106)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1511 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5849,22 +5751,21 @@
     "id": "SPE-L2-206",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：Digital Twin (#107)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1528 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5879,50 +5780,48 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：MES / SCADA (#108)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1545 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-208",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：PdM / PHM (#109)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1562 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)",
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5937,21 +5836,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：Digital Twin (#110)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1579 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5965,22 +5863,21 @@
     "id": "SPE-L2-210",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：MES / SCADA (#111)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1596 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢",
-      "OPC UA",
-      "RS-232 單機列印"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5995,21 +5892,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：PdM / PHM (#112)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1613 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "事後維修 (Breakdown Maintenance)"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6023,51 +5919,49 @@
     "id": "SPE-L2-212",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：Digital Twin (#113)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1630 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "只能用於取代現場作業員薪資計算"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-213",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：MES / SCADA (#114)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1647 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "RS-232 單機列印",
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6081,22 +5975,21 @@
     "id": "SPE-L2-214",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：PdM / PHM (#115)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1664 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6111,21 +6004,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：Digital Twin (#116)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1681 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6139,22 +6031,21 @@
     "id": "SPE-L2-216",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：MES / SCADA (#117)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1698 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢",
-      "RS-232 單機列印"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6169,50 +6060,48 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：PdM / PHM (#118)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1715 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-218",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：Digital Twin (#119)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1732 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6227,21 +6116,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：MES / SCADA (#120)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1749 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "OPC UA",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6255,22 +6143,21 @@
     "id": "SPE-L2-220",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：PdM / PHM (#121)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1766 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "強制報廢更換"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6285,21 +6172,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：Digital Twin (#122)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1783 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6313,51 +6199,49 @@
     "id": "SPE-L2-222",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：MES / SCADA (#123)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1800 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "HTTP/1.0 明文輪詢",
-      "PS/2 介面",
-      "RS-232 單機列印"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-223",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：PdM / PHM (#124)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1817 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6371,22 +6255,21 @@
     "id": "SPE-L2-224",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：Digital Twin (#125)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1834 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6401,21 +6284,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：MES / SCADA (#126)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1851 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "HTTP/1.0 明文輪詢"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6429,22 +6311,21 @@
     "id": "SPE-L2-226",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：PdM / PHM (#127)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1868 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6459,50 +6340,48 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：Digital Twin (#128)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1885 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-228",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：MES / SCADA (#129)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1902 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢",
-      "OPC UA",
-      "RS-232 單機列印"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6517,21 +6396,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：PdM / PHM (#130)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1919 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6545,22 +6423,21 @@
     "id": "SPE-L2-230",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：Digital Twin (#131)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1936 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "只能用於取代現場作業員薪資計算"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6575,21 +6452,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：MES / SCADA (#132)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 1953 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "RS-232 單機列印",
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6603,51 +6479,49 @@
     "id": "SPE-L2-232",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：PdM / PHM (#133)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 1970 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)",
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-233",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：Digital Twin (#134)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 1987 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6661,22 +6535,21 @@
     "id": "SPE-L2-234",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：MES / SCADA (#135)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 2004 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "HTTP/1.0 明文輪詢",
-      "RS-232 單機列印"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6691,21 +6564,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：PdM / PHM (#136)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 2021 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "事後維修 (Breakdown Maintenance)"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6719,22 +6591,21 @@
     "id": "SPE-L2-236",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：Digital Twin (#137)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 2038 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6749,50 +6620,48 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：MES / SCADA (#138)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 2055 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "OPC UA",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-238",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：PdM / PHM (#139)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 2072 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6807,21 +6676,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：Digital Twin (#140)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 2089 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "只能用於取代現場作業員薪資計算",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6835,22 +6703,21 @@
     "id": "SPE-L2-240",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：MES / SCADA (#141)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 2106 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "HTTP/1.0 明文輪詢",
-      "PS/2 介面",
-      "RS-232 單機列印"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6865,21 +6732,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：PdM / PHM (#142)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 2123 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "強制報廢更換",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6893,51 +6759,49 @@
     "id": "SPE-L2-242",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：Digital Twin (#143)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 2140 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-243",
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：MES / SCADA (#144)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 2157 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "HTTP/1.0 明文輪詢"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6951,22 +6815,21 @@
     "id": "SPE-L2-244",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：PdM / PHM (#145)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 2174 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "固定週期預防保養 (Time-based PM)",
-      "事後維修 (Breakdown Maintenance)",
-      "強制報廢更換"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
-    "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6981,21 +6844,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：Digital Twin (#146)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 2191 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "只能用於取代現場作業員薪資計算",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -7009,22 +6871,21 @@
     "id": "SPE-L2-246",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：MES / SCADA (#147)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 2208 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "HTTP/1.0 明文輪詢",
-      "PS/2 介面",
-      "RS-232 單機列印"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -7039,50 +6900,48 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：PdM / PHM (#148)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 2225 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換",
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "answerIndex": 0,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-248",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：Digital Twin (#149)】 關於「數位孿生 (Digital Twin)」在智慧產線調度上的核心特徵，下列何者正確？",
+    "question": "某企業導入專案規模涵蓋 2242 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "透過實體與虛擬模型間的即時雙向數據同步，進行動態模擬與參數最佳化",
-      "完全不需要現場感測器數據即可運作",
-      "僅為靜態的 3D 廠房外觀動畫展示",
-      "只能用於取代現場作業員薪資計算"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -7097,21 +6956,20 @@
     "certId": "smartprod",
     "level": "中級",
     "subject": "智慧製造生產與作業管理之實務應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "chapter": "智慧製造生產與作業管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造生產與作業管理之實務應用",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：MES / SCADA (#150)】 跨廠區異質機台（如不同品牌 PLC、機械手臂）導入工業 4.0 數據採集時，最常採用哪一種跨平台且具資安加密與語意模型的通訊標準？",
+    "question": "某企業導入專案規模涵蓋 2259 項關鍵作業節點，依據「智慧製造生產與作業管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "OPC UA",
-      "PS/2 介面",
-      "RS-232 單機列印",
-      "HTTP/1.0 明文輪詢"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序"
     ],
-    "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "answerIndex": 2,
+    "explanation": "依據「智慧製造生產與作業管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -7125,22 +6983,21 @@
     "id": "SPE-L2-250",
     "certId": "smartprod",
     "level": "中級",
-    "subject": "智慧製造系統整合與數據分析應用",
-    "chapter": "預測性維護與數位孿生實務",
+    "subject": "智慧製造之設備與製程管理之實務應用",
+    "chapter": "智慧製造之設備與製程管理之實務應用實務情境模擬",
     "keywords": [
-      "PdM / PHM",
-      "Digital Twin",
-      "MES / SCADA"
+      "智慧製造之設備與製程管理之實務應用",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：PdM / PHM (#151)】 智慧工廠在關鍵主軸馬達加裝三軸加速度規與溫度感測器，透過 AI 模型估算剩餘使用壽命 (RUL) 並在故障前安排檢修，屬於何種維護策略？",
+    "question": "某企業導入專案規模涵蓋 2276 項關鍵作業節點，依據「智慧製造之設備與製程管理之實務應用」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "預測性維護 (Predictive Maintenance, PdM)",
-      "事後維修 (Breakdown Maintenance)",
-      "固定週期預防保養 (Time-based PM)",
-      "強制報廢更換"
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "依據「智慧製造之設備與製程管理之實務應用」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",

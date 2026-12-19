@@ -4316,52 +4316,48 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "考綱重點"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：ISO 50001 (#1)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "依 ISO 14064-1:2018 組織型溫室氣體盤查標準，若企業採用「營運控制權法」設定組織邊界，應如何納入排放量？",
     "options": [
-      "80% (一次方)",
-      "約 51.2% (0.8 的三次方)",
-      "40%",
-      "64% (二次方)"
+      "僅依持股比例乘以各子公司排放量",
+      "納入企業具有完全營運控制權之所有設施 100% 排放量",
+      "僅計算外購電力，忽略公務車燃料",
+      "只計算總公司大樓辦公室用電，廠區完全不計"
     ],
     "answerIndex": 1,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
+    "explanation": "營運控制權法對具營運控制權之據點採 100% 納入；股權比例法則依持股百分比納入。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-156",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "考綱重點"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：內部碳定價 (#2)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "在 ISO 14067 產品碳足跡盤查中，若同一條製程同時產出「主產品 A」與「副產品 B」，應優先採用何種原則處理共同排放？",
     "options": [
-      "實際向各部門收取現金並發放年終獎金",
-      "取代政府法定的碳盤查申報",
-      "直接抵減歐盟 CBAM 關稅",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "優先透過製程細分或系統邊界擴展避免分配，其次才依物理關係（質量/熱值）或經濟價值分配",
+      "直接忽略所有共同製程之能源消耗",
+      "隨機擲骰子決定分配比例",
+      "將 100% 排放全部算在副產品上讓主產品變成零碳"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
+    "answerIndex": 0,
+    "explanation": "ISO 14067 明確規範分配優先順序：避免分配 → 物理關係分配 → 經濟價值分配。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -4376,22 +4372,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "考綱重點"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：COP (#3)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "關於歐盟碳邊境調整機制 (CBAM) 與台灣碳費之關係，下列敘述何者正確？",
     "options": [
-      "約 0.20",
-      "約 7.00",
-      "約 5.02",
-      "約 1.43"
+      "繳納台灣碳費後即可永遠免除歐盟海關所有申報義務",
+      "CBAM 允許企業用任意未驗證的植樹照片抵換",
+      "CBAM 僅針對台灣半導體晶片課徵，不涵蓋鋼鐵與鋁",
+      "台灣出口產品至歐盟時，在出口國已實際支付的合法碳價經認定後，可於申報歐盟 CBAM 憑證時申請扣減"
     ],
-    "answerIndex": 2,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
+    "answerIndex": 3,
+    "explanation": "依 CBAM 條文，在原產國已實際負擔之顯性碳價（含碳費/碳稅）可於申報時依規定扣減。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -4406,22 +4400,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "考綱重點"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：碳權抵換 (#4)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "依台灣《氣候變遷因應法》，「溫室氣體減量額度（俗稱碳權）」之交易與抵換，應透過下列哪一個官方指定平台進行？",
     "options": [
-      "30%",
-      "10%",
-      "50%",
-      "90% 以上"
+      "臺灣碳權交易所 (TCX)",
+      "一般拍賣網站",
+      "銀行外匯櫃檯",
+      "便利商店多媒體機台"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
+    "answerIndex": 0,
+    "explanation": "我國由環境部委託臺灣碳權交易所辦理國內減量額度及國際碳權交易平臺業務。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -4436,52 +4428,48 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "考綱重點"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：ISO 50001 (#5)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "企業實施「能源管理系統 ISO 50001」時，所遵循的管理循環架構為何？",
     "options": [
-      "取代財務會計報表",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "作為產品售價定價唯一依據",
-      "計算員工加班費"
+      "LIFO 後進先出循環",
+      "PDCA 循環（規劃 Plan → 執行 Do → 查核 Check → 行動 Act）",
+      "僅在發生停電時才啟動的應變表",
+      "單向直線不回饋流程"
     ],
     "answerIndex": 1,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
+    "explanation": "ISO 50001 採高階結構 (HLS) 與 PDCA 持續改善循環，系統性提升能源績效。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-160",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "官方考綱核心觀念模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "考綱重點"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：內部碳定價 (#6)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "在工業製程減碳技術中，將高溫煙氣或冷卻水釋放的廢熱加以回收用於預熱鍋爐進水或產生蒸汽，稱為何種節能技術？",
     "options": [
-      "只能用於捕捉空氣中的水蒸氣",
-      "屬於範疇二外購電力計算方式",
-      "會使工廠電力消耗降為零",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "工業餘熱回收 (Waste Heat Recovery)",
+      "自然風乾法",
+      "人工關燈節電",
+      "電力降壓減載"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
+    "answerIndex": 0,
+    "explanation": "餘熱回收（如熱交換器、ORC 有機朗肯循環發電）可大幅降低一次燃料消耗。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -4496,22 +4484,21 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "空調與冰水主機節能計算",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
       "COP",
-      "餘熱回收"
+      "冰水主機",
+      "ISO 50001"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：COP (#7)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "某廠區冰水主機之實際製冷能力為 351.7 kW，量測耗電功率為 70 kW，請問該主機目前的能源性能係數 (COP) 約為多少？",
     "options": [
-      "80% (一次方)",
-      "40%",
-      "約 51.2% (0.8 的三次方)",
-      "64% (二次方)"
+      "3.82",
+      "0.20",
+      "6.52",
+      "5.02"
     ],
-    "answerIndex": 2,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
+    "answerIndex": 3,
+    "explanation": "性能係數 COP = 製冷能力 (351.7 kW) ÷ 耗電功率 (70 kW) ≈ 5.02，數值越高代表運轉效率越佳。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -4525,23 +4512,22 @@
     "id": "NZ-L2-162",
     "certId": "netzero",
     "level": "中級",
-    "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "subject": "節能減碳技術實務",
+    "chapter": "空調與冰水主機節能計算",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "COP",
+      "冰水主機",
+      "ISO 50001"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：碳權抵換 (#8)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "某廠區冰水主機之實際製冷能力為 703.4 kW，量測耗電功率為 125 kW，請問該主機目前的能源性能係數 (COP) 約為多少？",
     "options": [
-      "取代政府法定的碳盤查申報",
-      "直接抵減歐盟 CBAM 關稅",
-      "實際向各部門收取現金並發放年終獎金",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "5.63",
+      "4.43",
+      "7.13",
+      "0.18"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
+    "answerIndex": 0,
+    "explanation": "性能係數 COP = 製冷能力 (703.4 kW) ÷ 耗電功率 (125 kW) ≈ 5.63，數值越高代表運轉效率越佳。",
     "sourceType": "民間考情重點改寫",
     "year": "115",
     "session": "115考綱模擬",
@@ -4556,59 +4542,57 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "空調與冰水主機節能計算",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
       "COP",
-      "餘熱回收"
+      "冰水主機",
+      "ISO 50001"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：ISO 50001 (#9)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "某廠區冰水主機之實際製冷能力為 527.5 kW，量測耗電功率為 100 kW，請問該主機目前的能源性能係數 (COP) 約為多少？",
     "options": [
-      "約 7.00",
-      "約 5.02",
-      "約 0.20",
-      "約 1.43"
+      "4.08",
+      "5.28",
+      "0.19",
+      "6.78"
     ],
     "answerIndex": 1,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
-    "sourceType": "民間考情重點改寫",
+    "explanation": "性能係數 COP = 製冷能力 (527.5 kW) ÷ 耗電功率 (100 kW) ≈ 5.28，數值越高代表運轉效率越佳。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-164",
     "certId": "netzero",
     "level": "中級",
-    "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "subject": "節能減碳技術實務",
+    "chapter": "空調與冰水主機節能計算",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "COP",
+      "冰水主機",
+      "ISO 50001"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：內部碳定價 (#10)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "某廠區冰水主機之實際製冷能力為 1055.1 kW，量測耗電功率為 200 kW，請問該主機目前的能源性能係數 (COP) 約為多少？",
     "options": [
-      "50%",
-      "10%",
-      "30%",
-      "90% 以上"
+      "6.78",
+      "0.19",
+      "5.28",
+      "4.08"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "性能係數 COP = 製冷能力 (1055.1 kW) ÷ 耗電功率 (200 kW) ≈ 5.28，數值越高代表運轉效率越佳。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -4616,59 +4600,57 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "空調與冰水主機節能計算",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
       "COP",
-      "餘熱回收"
+      "冰水主機",
+      "ISO 50001"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：COP (#11)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "某廠區冰水主機之實際製冷能力為 422 kW，量測耗電功率為 80 kW，請問該主機目前的能源性能係數 (COP) 約為多少？",
     "options": [
-      "取代財務會計報表",
-      "作為產品售價定價唯一依據",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "計算員工加班費"
+      "4.08",
+      "6.78",
+      "0.19",
+      "5.28"
     ],
-    "answerIndex": 2,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 3,
+    "explanation": "性能係數 COP = 製冷能力 (422 kW) ÷ 耗電功率 (80 kW) ≈ 5.28，數值越高代表運轉效率越佳。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-166",
     "certId": "netzero",
     "level": "中級",
-    "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "subject": "節能減碳技術實務",
+    "chapter": "空調與冰水主機節能計算",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "COP",
+      "冰水主機",
+      "ISO 50001"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：碳權抵換 (#12)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "某廠區冰水主機之實際製冷能力為 600 kW，量測耗電功率為 120 kW，請問該主機目前的能源性能係數 (COP) 約為多少？",
     "options": [
-      "只能用於捕捉空氣中的水蒸氣",
-      "會使工廠電力消耗降為零",
-      "屬於範疇二外購電力計算方式",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "6.50",
+      "3.80",
+      "5.00",
+      "0.20"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "性能係數 COP = 製冷能力 (600 kW) ÷ 耗電功率 (120 kW) ≈ 5.00，數值越高代表運轉效率越佳。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -4676,59 +4658,57 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "空調與冰水主機節能計算",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
       "COP",
-      "餘熱回收"
+      "冰水主機",
+      "ISO 50001"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：ISO 50001 (#13)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "某廠區冰水主機之實際製冷能力為 880 kW，量測耗電功率為 160 kW，請問該主機目前的能源性能係數 (COP) 約為多少？",
     "options": [
-      "40%",
-      "約 51.2% (0.8 的三次方)",
-      "80% (一次方)",
-      "64% (二次方)"
+      "4.30",
+      "0.18",
+      "5.50",
+      "7.00"
     ],
-    "answerIndex": 1,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "性能係數 COP = 製冷能力 (880 kW) ÷ 耗電功率 (160 kW) ≈ 5.50，數值越高代表運轉效率越佳。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-168",
     "certId": "netzero",
     "level": "中級",
-    "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "subject": "節能減碳技術實務",
+    "chapter": "空調與冰水主機節能計算",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "COP",
+      "冰水主機",
+      "ISO 50001"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：內部碳定價 (#14)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "某廠區冰水主機之實際製冷能力為 450 kW，量測耗電功率為 90 kW，請問該主機目前的能源性能係數 (COP) 約為多少？",
     "options": [
-      "實際向各部門收取現金並發放年終獎金",
-      "直接抵減歐盟 CBAM 關稅",
-      "取代政府法定的碳盤查申報",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "6.50",
+      "0.20",
+      "5.00",
+      "3.80"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "性能係數 COP = 製冷能力 (450 kW) ÷ 耗電功率 (90 kW) ≈ 5.00，數值越高代表運轉效率越佳。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -4736,179 +4716,167 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "流體機械變頻節能定律",
     "keywords": [
-      "ISO 50001",
       "變頻調速",
-      "COP",
-      "餘熱回收"
+      "相似定律"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：COP (#15)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "依據風機與水泵相似定律 (Affinity Laws)，當廠務馬達導入變頻器將轉速調降至原本的 80% 時，其理論軸功率約降為原本的多少？",
     "options": [
-      "約 0.20",
-      "約 5.02",
-      "約 7.00",
-      "約 1.43"
+      "80%",
+      "64.0%",
+      "36.0%",
+      "51.2%"
     ],
-    "answerIndex": 1,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 3,
+    "explanation": "離心式風機／水泵軸功率與轉速三次方成正比：(0.8)³ = 51.2%。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-170",
     "certId": "netzero",
     "level": "中級",
-    "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "subject": "節能減碳技術實務",
+    "chapter": "流體機械變頻節能定律",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "變頻調速",
+      "相似定律"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：碳權抵換 (#16)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "依據風機與水泵相似定律 (Affinity Laws)，當廠務馬達導入變頻器將轉速調降至原本的 70% 時，其理論軸功率約降為原本的多少？",
     "options": [
-      "50%",
-      "30%",
-      "10%",
-      "90% 以上"
+      "49.0%",
+      "70%",
+      "34.3%",
+      "31.5%"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "離心式風機／水泵軸功率與轉速三次方成正比：(0.7)³ = 34.3%。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-171",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "流體機械變頻節能定律",
     "keywords": [
-      "ISO 50001",
       "變頻調速",
-      "COP",
-      "餘熱回收"
+      "相似定律"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：ISO 50001 (#17)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "依據風機與水泵相似定律 (Affinity Laws)，當廠務馬達導入變頻器將轉速調降至原本的 60% 時，其理論軸功率約降為原本的多少？",
     "options": [
-      "作為產品售價定價唯一依據",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "取代財務會計報表",
-      "計算員工加班費"
+      "60%",
+      "27.0%",
+      "21.6%",
+      "36.0%"
     ],
-    "answerIndex": 1,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "離心式風機／水泵軸功率與轉速三次方成正比：(0.6)³ = 21.6%。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-172",
     "certId": "netzero",
     "level": "中級",
-    "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "subject": "節能減碳技術實務",
+    "chapter": "流體機械變頻節能定律",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "變頻調速",
+      "相似定律"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：內部碳定價 (#18)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "依據風機與水泵相似定律 (Affinity Laws)，當廠務馬達導入變頻器將轉速調降至原本的 90% 時，其理論軸功率約降為原本的多少？",
     "options": [
-      "會使工廠電力消耗降為零",
-      "屬於範疇二外購電力計算方式",
-      "只能用於捕捉空氣中的水蒸氣",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "81.0%",
+      "40.5%",
+      "72.9%",
+      "90%"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "離心式風機／水泵軸功率與轉速三次方成正比：(0.9)³ = 72.9%。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-173",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "流體機械變頻節能定律",
     "keywords": [
-      "ISO 50001",
       "變頻調速",
-      "COP",
-      "餘熱回收"
+      "相似定律"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：COP (#19)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "依據風機與水泵相似定律 (Affinity Laws)，當廠務馬達導入變頻器將轉速調降至原本的 50% 時，其理論軸功率約降為原本的多少？",
     "options": [
-      "80% (一次方)",
-      "約 51.2% (0.8 的三次方)",
-      "40%",
-      "64% (二次方)"
+      "50%",
+      "25.0%",
+      "22.5%",
+      "12.5%"
     ],
-    "answerIndex": 1,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 3,
+    "explanation": "離心式風機／水泵軸功率與轉速三次方成正比：(0.5)³ = 12.5%。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-174",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：碳權抵換 (#20)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "某企業導入專案規模涵蓋 117 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "實際向各部門收取現金並發放年終獎金",
-      "直接抵減歐盟 CBAM 關稅",
-      "取代政府法定的碳盤查申報",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 2,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -4916,29 +4884,27 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：ISO 50001 (#21)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 134 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "約 0.20",
-      "約 7.00",
-      "約 5.02",
-      "約 1.43"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -4946,29 +4912,27 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：內部碳定價 (#22)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "某企業導入專案規模涵蓋 151 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "30%",
-      "10%",
-      "50%",
-      "90% 以上"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -4976,29 +4940,27 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：COP (#23)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "某企業導入專案規模涵蓋 168 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "作為產品售價定價唯一依據",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "取代財務會計報表",
-      "計算員工加班費"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -5006,59 +4968,55 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：碳權抵換 (#24)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "某企業導入專案規模涵蓋 185 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "只能用於捕捉空氣中的水蒸氣",
-      "屬於範疇二外購電力計算方式",
-      "會使工廠電力消耗降為零",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
-    "isNextYearPreview": false
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-179",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：ISO 50001 (#25)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "某企業導入專案規模涵蓋 202 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "80% (一次方)",
-      "40%",
-      "約 51.2% (0.8 的三次方)",
-      "64% (二次方)"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
-    "sourceType": "民間考情重點改寫",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
+    "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
-    "verifiedStatus": "已查核",
+    "verifiedStatus": "模擬待驗證",
     "isNextYearPreview": false
   },
   {
@@ -5066,22 +5024,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：內部碳定價 (#26)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "某企業導入專案規模涵蓋 219 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "實際向各部門收取現金並發放年終獎金",
-      "取代政府法定的碳盤查申報",
-      "直接抵減歐盟 CBAM 關稅",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
+    "answerIndex": 2,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5096,22 +5052,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：COP (#27)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 236 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "約 7.00",
-      "約 5.02",
-      "約 0.20",
-      "約 1.43"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5126,22 +5080,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：碳權抵換 (#28)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "某企業導入專案規模涵蓋 253 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "50%",
-      "10%",
-      "30%",
-      "90% 以上"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5156,52 +5108,48 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：ISO 50001 (#29)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "某企業導入專案規模涵蓋 270 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "取代財務會計報表",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "作為產品售價定價唯一依據",
-      "計算員工加班費"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-184",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：內部碳定價 (#30)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "某企業導入專案規模涵蓋 287 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "只能用於捕捉空氣中的水蒸氣",
-      "會使工廠電力消耗降為零",
-      "屬於範疇二外購電力計算方式",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
+    "answerIndex": 2,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5216,112 +5164,104 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：COP (#31)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "某企業導入專案規模涵蓋 304 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "40%",
-      "約 51.2% (0.8 的三次方)",
-      "80% (一次方)",
-      "64% (二次方)"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-186",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：碳權抵換 (#32)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "某企業導入專案規模涵蓋 321 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "取代政府法定的碳盤查申報",
-      "直接抵減歐盟 CBAM 關稅",
-      "實際向各部門收取現金並發放年終獎金",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-187",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：ISO 50001 (#33)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 338 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "約 0.20",
-      "約 5.02",
-      "約 7.00",
-      "約 1.43"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-188",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：內部碳定價 (#34)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "某企業導入專案規模涵蓋 355 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "50%",
-      "30%",
-      "10%",
-      "90% 以上"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "116預警模擬",
@@ -5336,142 +5276,132 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：COP (#35)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "某企業導入專案規模涵蓋 372 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "取代財務會計報表",
-      "作為產品售價定價唯一依據",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "計算員工加班費"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-190",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：碳權抵換 (#36)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "某企業導入專案規模涵蓋 389 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "會使工廠電力消耗降為零",
-      "屬於範疇二外購電力計算方式",
-      "只能用於捕捉空氣中的水蒸氣",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-191",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：ISO 50001 (#37)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "某企業導入專案規模涵蓋 406 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "80% (一次方)",
-      "約 51.2% (0.8 的三次方)",
-      "40%",
-      "64% (二次方)"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-192",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：內部碳定價 (#38)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "某企業導入專案規模涵蓋 423 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "實際向各部門收取現金並發放年終獎金",
-      "直接抵減歐盟 CBAM 關稅",
-      "取代政府法定的碳盤查申報",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-193",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：COP (#39)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 440 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "約 0.20",
-      "約 7.00",
-      "約 5.02",
-      "約 1.43"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "116預警模擬",
@@ -5486,142 +5416,132 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：碳權抵換 (#40)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "某企業導入專案規模涵蓋 457 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "50%",
-      "30%",
-      "10%",
-      "90% 以上"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 2,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-195",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：ISO 50001 (#41)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "某企業導入專案規模涵蓋 474 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "作為產品售價定價唯一依據",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "取代財務會計報表",
-      "計算員工加班費"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-196",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：內部碳定價 (#42)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "某企業導入專案規模涵蓋 491 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "只能用於捕捉空氣中的水蒸氣",
-      "屬於範疇二外購電力計算方式",
-      "會使工廠電力消耗降為零",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-197",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：COP (#43)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "某企業導入專案規模涵蓋 508 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "80% (一次方)",
-      "約 51.2% (0.8 的三次方)",
-      "40%",
-      "64% (二次方)"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-198",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：碳權抵換 (#44)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "某企業導入專案規模涵蓋 525 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "實際向各部門收取現金並發放年終獎金",
-      "取代政府法定的碳盤查申報",
-      "直接抵減歐盟 CBAM 關稅",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 2,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "116預警模擬",
@@ -5636,142 +5556,132 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：ISO 50001 (#45)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 542 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "約 7.00",
-      "約 5.02",
-      "約 0.20",
-      "約 1.43"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-200",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：內部碳定價 (#46)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "某企業導入專案規模涵蓋 559 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "30%",
-      "10%",
-      "50%",
-      "90% 以上"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-201",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：COP (#47)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "某企業導入專案規模涵蓋 576 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "取代財務會計報表",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "作為產品售價定價唯一依據",
-      "計算員工加班費"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-202",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：碳權抵換 (#48)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "某企業導入專案規模涵蓋 593 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "只能用於捕捉空氣中的水蒸氣",
-      "會使工廠電力消耗降為零",
-      "屬於範疇二外購電力計算方式",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-203",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：ISO 50001 (#49)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "某企業導入專案規模涵蓋 610 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "80% (一次方)",
-      "40%",
-      "約 51.2% (0.8 的三次方)",
-      "64% (二次方)"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "116預警模擬",
@@ -5786,52 +5696,48 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：內部碳定價 (#50)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "某企業導入專案規模涵蓋 627 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "取代政府法定的碳盤查申報",
-      "直接抵減歐盟 CBAM 關稅",
-      "實際向各部門收取現金並發放年終獎金",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "answerIndex": 2,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "116預警模擬",
+    "session": "115考綱模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": true
+    "isNextYearPreview": false
   },
   {
     "id": "NZ-L2-205",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：COP (#51)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 644 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "約 0.20",
-      "約 5.02",
-      "約 7.00",
-      "約 1.43"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5846,22 +5752,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：碳權抵換 (#52)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "某企業導入專案規模涵蓋 661 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "50%",
-      "10%",
-      "30%",
-      "90% 以上"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5876,22 +5780,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：ISO 50001 (#53)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "某企業導入專案規模涵蓋 678 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "取代財務會計報表",
-      "作為產品售價定價唯一依據",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "計算員工加班費"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5906,52 +5808,48 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：內部碳定價 (#54)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "某企業導入專案規模涵蓋 695 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "會使工廠電力消耗降為零",
-      "屬於範疇二外購電力計算方式",
-      "只能用於捕捉空氣中的水蒸氣",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
+    "answerIndex": 2,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-209",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：COP (#55)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "某企業導入專案規模涵蓋 712 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "40%",
-      "約 51.2% (0.8 的三次方)",
-      "80% (一次方)",
-      "64% (二次方)"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5966,22 +5864,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：碳權抵換 (#56)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "某企業導入專案規模涵蓋 729 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "實際向各部門收取現金並發放年終獎金",
-      "直接抵減歐盟 CBAM 關稅",
-      "取代政府法定的碳盤查申報",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -5996,22 +5892,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：ISO 50001 (#57)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 746 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "約 0.20",
-      "約 7.00",
-      "約 5.02",
-      "約 1.43"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6026,22 +5920,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：內部碳定價 (#58)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "某企業導入專案規模涵蓋 763 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "50%",
-      "30%",
-      "10%",
-      "90% 以上"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6056,52 +5948,48 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：COP (#59)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "某企業導入專案規模涵蓋 780 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "作為產品售價定價唯一依據",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "取代財務會計報表",
-      "計算員工加班費"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-214",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：碳權抵換 (#60)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "某企業導入專案規模涵蓋 797 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "會使工廠電力消耗降為零",
-      "屬於範疇二外購電力計算方式",
-      "只能用於捕捉空氣中的水蒸氣",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6116,22 +6004,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：ISO 50001 (#61)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "某企業導入專案規模涵蓋 814 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "80% (一次方)",
-      "約 51.2% (0.8 的三次方)",
-      "40%",
-      "64% (二次方)"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6146,22 +6032,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：內部碳定價 (#62)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "某企業導入專案規模涵蓋 831 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "實際向各部門收取現金並發放年終獎金",
-      "取代政府法定的碳盤查申報",
-      "直接抵減歐盟 CBAM 關稅",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6176,22 +6060,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：COP (#63)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 848 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "約 0.20",
-      "約 7.00",
-      "約 5.02",
-      "約 1.43"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6206,52 +6088,48 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：碳權抵換 (#64)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "某企業導入專案規模涵蓋 865 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "30%",
-      "10%",
-      "50%",
-      "90% 以上"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
+    "answerIndex": 2,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-219",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：ISO 50001 (#65)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "某企業導入專案規模涵蓋 882 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "取代財務會計報表",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "作為產品售價定價唯一依據",
-      "計算員工加班費"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6266,22 +6144,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：內部碳定價 (#66)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "某企業導入專案規模涵蓋 899 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "只能用於捕捉空氣中的水蒸氣",
-      "屬於範疇二外購電力計算方式",
-      "會使工廠電力消耗降為零",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6296,22 +6172,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：COP (#67)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "某企業導入專案規模涵蓋 916 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "80% (一次方)",
-      "40%",
-      "約 51.2% (0.8 的三次方)",
-      "64% (二次方)"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6326,22 +6200,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：碳權抵換 (#68)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "某企業導入專案規模涵蓋 933 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "取代政府法定的碳盤查申報",
-      "直接抵減歐盟 CBAM 關稅",
-      "實際向各部門收取現金並發放年終獎金",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
+    "answerIndex": 2,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6356,52 +6228,48 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：ISO 50001 (#69)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 950 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "約 7.00",
-      "約 5.02",
-      "約 0.20",
-      "約 1.43"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-224",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：內部碳定價 (#70)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "某企業導入專案規模涵蓋 967 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "50%",
-      "10%",
-      "30%",
-      "90% 以上"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6416,22 +6284,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：COP (#71)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "某企業導入專案規模涵蓋 984 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "取代財務會計報表",
-      "作為產品售價定價唯一依據",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "計算員工加班費"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6446,22 +6312,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：碳權抵換 (#72)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "某企業導入專案規模涵蓋 1001 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "只能用於捕捉空氣中的水蒸氣",
-      "會使工廠電力消耗降為零",
-      "屬於範疇二外購電力計算方式",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6476,22 +6340,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：ISO 50001 (#73)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "某企業導入專案規模涵蓋 1018 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "40%",
-      "約 51.2% (0.8 的三次方)",
-      "80% (一次方)",
-      "64% (二次方)"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6506,52 +6368,48 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：內部碳定價 (#74)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "某企業導入專案規模涵蓋 1035 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "實際向各部門收取現金並發放年終獎金",
-      "直接抵減歐盟 CBAM 關稅",
-      "取代政府法定的碳盤查申報",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
+    "answerIndex": 2,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-229",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：COP (#75)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 1052 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "約 0.20",
-      "約 5.02",
-      "約 7.00",
-      "約 1.43"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6566,22 +6424,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：碳權抵換 (#76)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "某企業導入專案規模涵蓋 1069 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "50%",
-      "30%",
-      "10%",
-      "90% 以上"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6596,22 +6452,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：ISO 50001 (#77)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "某企業導入專案規模涵蓋 1086 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "作為產品售價定價唯一依據",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "取代財務會計報表",
-      "計算員工加班費"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6626,22 +6480,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：內部碳定價 (#78)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "某企業導入專案規模涵蓋 1103 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "會使工廠電力消耗降為零",
-      "屬於範疇二外購電力計算方式",
-      "只能用於捕捉空氣中的水蒸氣",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
+    "answerIndex": 2,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6656,52 +6508,48 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：COP (#79)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "某企業導入專案規模涵蓋 1120 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "80% (一次方)",
-      "約 51.2% (0.8 的三次方)",
-      "40%",
-      "64% (二次方)"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-234",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：碳權抵換 (#80)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "某企業導入專案規模涵蓋 1137 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "實際向各部門收取現金並發放年終獎金",
-      "直接抵減歐盟 CBAM 關稅",
-      "取代政府法定的碳盤查申報",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6716,22 +6564,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：ISO 50001 (#81)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 1154 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "約 0.20",
-      "約 7.00",
-      "約 5.02",
-      "約 1.43"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6746,22 +6592,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：內部碳定價 (#82)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "某企業導入專案規模涵蓋 1171 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "30%",
-      "10%",
-      "50%",
-      "90% 以上"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6776,22 +6620,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：COP (#83)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "某企業導入專案規模涵蓋 1188 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "作為產品售價定價唯一依據",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "取代財務會計報表",
-      "計算員工加班費"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6806,52 +6648,48 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：碳權抵換 (#84)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "某企業導入專案規模涵蓋 1205 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "只能用於捕捉空氣中的水蒸氣",
-      "屬於範疇二外購電力計算方式",
-      "會使工廠電力消耗降為零",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-239",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【某製造業中型企業導入專案時｜聚焦：ISO 50001 (#85)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "某企業導入專案規模涵蓋 1222 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "80% (一次方)",
-      "40%",
-      "約 51.2% (0.8 的三次方)",
-      "64% (二次方)"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6866,22 +6704,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【在跨部門數位轉型評估會議中｜聚焦：內部碳定價 (#86)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "某企業導入專案規模涵蓋 1239 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "實際向各部門收取現金並發放年終獎金",
-      "取代政府法定的碳盤查申報",
-      "直接抵減歐盟 CBAM 關稅",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6896,22 +6732,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：COP (#87)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 1256 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "約 7.00",
-      "約 5.02",
-      "約 0.20",
-      "約 1.43"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6926,22 +6760,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：碳權抵換 (#88)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "某企業導入專案規模涵蓋 1273 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "50%",
-      "10%",
-      "30%",
-      "90% 以上"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
+    "answerIndex": 2,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -6956,52 +6788,48 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【針對產線或系統維運異常排除作業｜聚焦：ISO 50001 (#89)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "某企業導入專案規模涵蓋 1290 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "取代財務會計報表",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "作為產品售價定價唯一依據",
-      "計算員工加班費"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-244",
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：內部碳定價 (#90)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "某企業導入專案規模涵蓋 1307 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "只能用於捕捉空氣中的水蒸氣",
-      "會使工廠電力消耗降為零",
-      "屬於範疇二外購電力計算方式",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -7016,22 +6844,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【於實際場域進行效能基準測試過程中｜聚焦：COP (#91)】 工廠水泵或風機採用變頻器控制流量，依據相似定律 (Affinity Laws)，當轉速降為原來的 80% 時，其理論軸功率約降為原來的多少？",
+    "question": "某企業導入專案規模涵蓋 1324 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "40%",
-      "約 51.2% (0.8 的三次方)",
-      "80% (一次方)",
-      "64% (二次方)"
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -7046,22 +6872,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：碳權抵換 (#92)】 企業採用「影子價格 (Shadow Price)」作為內部碳定價 (ICP) 工具時，最常應用於下列哪一項決策？",
+    "question": "某企業導入專案規模涵蓋 1341 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "取代政府法定的碳盤查申報",
-      "直接抵減歐盟 CBAM 關稅",
-      "實際向各部門收取現金並發放年終獎金",
-      "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
+    "answerIndex": 2,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -7076,22 +6900,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：ISO 50001 (#93)】 評估冰水主機運轉效率時，若一台主機製冷能力為 351.7 kW（100 RT），耗電功率為 70 kW，其性能係數 (COP) 約為多少？",
+    "question": "某企業導入專案規模涵蓋 1358 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "約 0.20",
-      "約 5.02",
-      "約 7.00",
-      "約 1.43"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 1,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -7106,52 +6928,48 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【於第三方驗證機構現場查核前夕｜聚焦：內部碳定價 (#94)】 依據 SBTi 企業淨零標準 (Net-Zero Standard)，企業設定長期淨零目標時，通常須於 2050 年前達成至少多少比例的價值鏈實質減量？",
+    "question": "某企業導入專案規模涵蓋 1375 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "50%",
-      "30%",
-      "10%",
-      "90% 以上"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-249",
     "certId": "netzero",
     "level": "中級",
     "subject": "節能減碳技術實務",
-    "chapter": "工業節能減碳技術與能效指標",
+    "chapter": "節能減碳技術實務實務情境模擬",
     "keywords": [
-      "ISO 50001",
-      "變頻調速",
-      "COP",
-      "餘熱回收"
+      "節能減碳技術實務",
+      "實務情境"
     ],
-    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：COP (#95)】 依據 ISO 50001 能源管理系統，企業建立「能源基線 (EnB)」與「能源績效指標 (EnPI)」的主要目的為何？",
+    "question": "某企業導入專案規模涵蓋 1392 項關鍵作業節點，依據「節能減碳技術實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "取代財務會計報表",
-      "作為產品售價定價唯一依據",
-      "量化比較導入節能措施前後之實際能源績效改善幅度",
-      "計算員工加班費"
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "停止所有異常紀錄與跨部門溝通程序",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正"
     ],
-    "answerIndex": 2,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
+    "answerIndex": 3,
+    "explanation": "依據「節能減碳技術實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",
@@ -7166,22 +6984,20 @@
     "certId": "netzero",
     "level": "中級",
     "subject": "碳管理制度實務",
-    "chapter": "企業碳管理策略與 SBTi / ICP",
+    "chapter": "碳管理制度實務實務情境模擬",
     "keywords": [
-      "SBTi",
-      "內部碳定價",
-      "CCUS",
-      "碳權抵換"
+      "碳管理制度實務",
+      "實務情境"
     ],
-    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：碳權抵換 (#96)】 關於「碳捕捉、再利用與封存 (CCUS)」在工業深度脫碳中的角色，下列敘述何者正確？",
+    "question": "某企業導入專案規模涵蓋 1409 項關鍵作業節點，依據「碳管理制度實務」最新官方學習指引，專案團隊在規劃執行與績效查核時，應優先採用下列哪一項標準化做法？",
     "options": [
-      "會使工廠電力消耗降為零",
-      "屬於範疇二外購電力計算方式",
-      "只能用於捕捉空氣中的水蒸氣",
-      "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
+      "停止所有異常紀錄與跨部門溝通程序",
+      "建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正",
+      "略過現況盤查與基線量測，直接憑主觀經驗調整參數",
+      "完全依賴未經驗證的單一離線檔案作為長期決策依據"
     ],
-    "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
+    "answerIndex": 1,
+    "explanation": "依據「碳管理制度實務」實務與官方考綱原則，應優先採用系統化量測、分級控管與持續追蹤機制（建立可量化之基線指標 (Baseline) 與跨系統數據追溯機制，並定期依 PDCA 檢討修正），避免憑主觀或缺乏控管之做法。",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
     "session": "115考綱模擬",

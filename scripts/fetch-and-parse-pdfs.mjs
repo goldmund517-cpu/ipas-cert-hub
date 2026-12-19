@@ -55,13 +55,13 @@ async function collectPdfUrlsForCert(certId, mdContent) {
       });
       if (!res.ok) continue;
       const html = await res.text();
-      // 完整網址與相對路徑 /api/proxy/uploads/...
-      for (const m of html.matchAll(/(?:https?:\/\/www\.ipas\.org\.tw)?\/api\/proxy\/uploads\/[^"'\s\\<>]+\.pdf/gi)) {
+      // 完整網址與相對路徑 /api/proxy/uploads/...（允許檔名含空白字元）
+      for (const m of html.matchAll(/(?:https?:\/\/www\.ipas\.org\.tw)?\/api\/proxy\/uploads\/[^"'\\<>]+\.pdf/gi)) {
         const raw = m[0].startsWith('http') ? m[0] : `https://www.ipas.org.tw${m[0]}`;
         urls.add(raw);
       }
       // 也抓 certification_resource/.../*.pdf
-      for (const m of html.matchAll(/certification_resource\/[a-f0-9]+\/[^"'\s\\<>]+\.pdf/gi)) {
+      for (const m of html.matchAll(/certification_resource\/[a-f0-9]+\/[^"'\\<>]+\.pdf/gi)) {
         urls.add(`https://www.ipas.org.tw/api/proxy/uploads/${m[0]}`);
       }
     } catch {

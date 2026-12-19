@@ -12,7 +12,7 @@ const OUT_FILE = path.resolve(process.cwd(), 'archive', 'official', 'parsed-ques
 const DOWNLOADED_AT = '2026-12-19';
 
 function inferMeta(certId, fileName, text) {
-  const level = fileName.includes('中級') ? '中級' : '初級';
+  const level = fileName.includes('中級') || text.includes('中級能力鑑定') ? '中級' : '初級';
   const yearMatch = fileName.match(/(114|115|116)/);
   const year = yearMatch ? yearMatch[1] : '未標示';
 
