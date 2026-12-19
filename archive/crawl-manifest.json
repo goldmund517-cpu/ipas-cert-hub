@@ -1,0 +1,114 @@
+{
+  "crawled_at": "2026-12-19T01:59:32.920Z",
+  "portal_url": "https://ipd.nat.gov.tw/ipas/",
+  "archived_pages": [
+    {
+      "id": "netzero",
+      "official_code": "NZ",
+      "name": "淨零碳規劃管理師",
+      "file": "archive/official/netzero.md",
+      "routes_fetched": [
+        {
+          "route": "news",
+          "url": "https://ipd.nat.gov.tw/ipas/certification/NZ/news",
+          "hash": "fb6718adbb81"
+        },
+        {
+          "route": "learning-resources",
+          "url": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
+          "hash": "7945cb607779"
+        }
+      ]
+    },
+    {
+      "id": "aiap",
+      "official_code": "AIAP",
+      "name": "AI應用規劃師",
+      "file": "archive/official/aiap.md",
+      "routes_fetched": [
+        {
+          "route": "news",
+          "url": "https://ipd.nat.gov.tw/ipas/certification/AIAP/news",
+          "hash": "72b3525b66e8"
+        },
+        {
+          "route": "learning-resources",
+          "url": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+          "hash": "0944bab23971"
+        }
+      ]
+    },
+    {
+      "id": "oia",
+      "official_code": "OIA",
+      "name": "營運智慧分析師",
+      "file": "archive/official/oia.md",
+      "routes_fetched": [
+        {
+          "route": "news",
+          "url": "https://ipd.nat.gov.tw/ipas/certification/OIA/news",
+          "hash": "13ffb8248647"
+        },
+        {
+          "route": "learning-resources",
+          "url": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
+          "hash": "1e544278ad3c"
+        }
+      ]
+    },
+    {
+      "id": "smartprod",
+      "official_code": "SPE",
+      "name": "智慧生產工程師",
+      "file": "archive/official/smartprod.md",
+      "routes_fetched": [
+        {
+          "route": "news",
+          "url": "https://ipd.nat.gov.tw/ipas/certification/SPE/news",
+          "hash": "b1bcfe63078c"
+        },
+        {
+          "route": "learning-resources",
+          "url": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
+          "hash": "05d6c14fd84f"
+        }
+      ]
+    },
+    {
+      "id": "infosec",
+      "official_code": "ISE",
+      "name": "資訊安全工程師",
+      "file": "archive/official/infosec.md",
+      "routes_fetched": [
+        {
+          "route": "news",
+          "url": "https://ipd.nat.gov.tw/ipas/certification/ISE/news",
+          "hash": "c4bbba587d41"
+        },
+        {
+          "route": "learning-resources",
+          "url": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
+          "hash": "93eeb0cbd463"
+        }
+      ]
+    },
+    {
+      "id": "aiot",
+      "official_code": "AIOT",
+      "name": "AIoT應用工程師",
+      "file": "archive/official/aiot.md",
+      "routes_fetched": [
+        {
+          "route": "news",
+          "url": "https://ipd.nat.gov.tw/ipas/certification/AIOT/news",
+          "hash": "66b25263ff1c"
+        },
+        {
+          "route": "learning-resources",
+          "url": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
+          "hash": "eda5d09e66f9"
+        }
+      ]
+    }
+  ]
+}

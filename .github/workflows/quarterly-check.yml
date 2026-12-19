@@ -1,0 +1,33 @@
+name: Quarterly iPAS Official Check
+
+on:
+  schedule:
+    # 每季最後一天 (UTC 01:00 = 台灣時間 09:00)：3/31、6/30、9/30、12/31
+    - cron: '0 1 31 3,12 *'
+    - cron: '0 1 30 6,9 *'
+    # 每年 11/15：下一年度新簡章與考綱預警檢查點
+    - cron: '0 1 15 11 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check-ipas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run quarterly official check
+        run: npm run quarterly-check
+      - name: Commit archive & report if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add archive/
+          git diff --cached --quiet || git commit -m "chore: quarterly iPAS official archive check"
+          git push

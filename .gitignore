@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.DS_Store
+*.local
+# 民間考情原始爬蟲備份目錄（僅內部存證用，不對外公開上傳至 GitHub）
+archive/community/
