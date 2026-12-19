@@ -742,7 +742,7 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
 
       {/* 詳細練習篩選條件 */}
       <section className="rounded-2xl bg-white p-5 sm:p-6 border border-slate-200 shadow-sm space-y-5">
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 border-b border-slate-100 pb-4">
           <div>
             <h2 className="text-lg font-extrabold text-monster-navy">
               {cert.name}（{cert.officialCode}）— 題庫篩選與抽題設定
@@ -750,7 +750,11 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
             <p className="text-xs text-slate-500 mt-0.5">{currentLevelSpec.passingRule}</p>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="rounded-xl bg-sky-50 border border-sky-200 px-3 py-2 text-xs text-sky-900 font-medium max-w-md">
+            💾 練習進度與錯題僅自動儲存於<strong>本機瀏覽器</strong>；若需更換電腦或手機接續練習，請點右上角「學習紀錄」下載備份檔並匯入。
+          </div>
+
+          <div className="flex items-center gap-2 shrink-0">
             {cert.levels.map((lvl) => (
               <button
                 key={lvl.level}
