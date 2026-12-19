@@ -119,7 +119,6 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
     if (!cert.levels.some((l) => l.level === level && l.available)) {
       setLevel(availableLevels[0]?.level ?? '初級');
     }
-    setSubjectFilter('ALL');
     setActiveQuestions(null);
     setIsCompleted(false);
   }, [selectedCertId]);
@@ -147,13 +146,36 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
   const latestExamUpdate = EXAM_UPDATES.find(
     (u) => u.certId === selectedCertId && u.level === level
   );
+
+  // 切換考科或級別時，預設選取全部考科
+  useEffect(() => {
+    setSubjectFilter('ALL');
+  }, [selectedCertId, level]);
+
+  const resolveCanonicalSubject = (rawSubj: string): string => {
+    const norm = rawSubj.replace(/\s+/g, '');
+    for (const s of currentLevelSpec.subjects) {
+      if (s.replace(/\s+/g, '') === norm) return s;
+    }
+    if (norm.includes('淨零碳盤查') || norm.includes('溫室氣體盤查')) {
+      return currentLevelSpec.subjects[1] ?? rawSubj;
+    }
+    if (norm.includes('人工智慧技術應用')) {
+      return currentLevelSpec.subjects[0] ?? rawSubj;
+    }
+    if (norm.includes('智慧製造系統整合')) {
+      return currentLevelSpec.subjects[1] ?? rawSubj;
+    }
+    return rawSubj;
+  };
   const trackStats = getTrackStats(selectedCertId, level);
   const rawPool = useMemo(() => getQuestionsByTrack(selectedCertId, level), [selectedCertId, level]);
 
   const filteredPool = useMemo(() => {
     return rawPool.filter((q) => {
       if (!includeSimulated && !q.sourceType.startsWith('官方')) return false;
-      if (subjectFilter !== 'ALL' && q.subject !== subjectFilter) return false;
+      const canonicalSubj = resolveCanonicalSubject(q.subject);
+      if (subjectFilter !== 'ALL' && canonicalSubj !== subjectFilter) return false;
       if (sourceFilter === 'OFFICIAL' && !q.sourceType.startsWith('官方')) return false;
       if (sourceFilter === 'SIMULATED' && q.sourceType.startsWith('官方')) return false;
       if (sourceFilter === 'NEXT_YEAR' && !q.isNextYearPreview) return false;
@@ -161,7 +183,7 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
       if (onlyBookmarked && !progress.bookmarkedIds.includes(q.id)) return false;
       return true;
     });
-  }, [rawPool, includeSimulated, subjectFilter, sourceFilter, onlyWrong, onlyBookmarked, progress]);
+  }, [rawPool, includeSimulated, subjectFilter, sourceFilter, onlyWrong, onlyBookmarked, progress, currentLevelSpec]);
 
   const selectPreset = (presetId: Exclude<CountdownStage, 'custom'>, count: number) => {
     setCountdownStage(presetId);
@@ -507,12 +529,22 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
             style={{ backgroundColor: cert.themeColor }}
           >
             <div className="flex items-center gap-2.5">
-              <TrendingUp className="w-5 h-5" />
+              <TrendingUp className="w-5 h-5 shrink-0" />
               <div>
-                <h2 className="font-bold text-lg">
-                  最近怎麼考／本次更新重點 — {cert.name} ({cert.officialCode})
-                </h2>
-                <p className="text-xs text-white/85">
+                <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+                  <h2 className="font-bold text-lg">
+                    最近怎麼考／本次更新重點 — {cert.name} ({cert.officialCode})
+                  </h2>
+                  <span className="inline-flex flex-wrap items-center gap-1.5 px-2.5 py-0.5 rounded-lg bg-black/20 text-xs font-semibold text-white">
+                    {currentLevelSpec.subjects.map((subj, idx) => (
+                      <span key={subj}>
+                        {idx > 0 && '｜ '}
+                        科目{['一', '二', '三', '四'][idx] ?? idx + 1}：{subj}
+                      </span>
+                    ))}
+                  </span>
+                </div>
+                <p className="text-xs text-white/85 mt-0.5">
                   練題前先看上一期新增核心考點、題庫組成與官方最新公告期別
                 </p>
               </div>
@@ -745,7 +777,7 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {/* 考科篩選 */}
+          {/* 考科下拉選單（含科目一/二/三編號與官方/模擬題數配比） */}
           <div>
             <label className="block text-xs font-bold text-slate-700 mb-1.5">選擇考科</label>
             <select
@@ -754,11 +786,17 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
               className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm bg-white"
             >
               <option value="ALL">全部考科（綜合練習）</option>
-              {currentLevelSpec.subjects.map((subj) => (
-                <option key={subj} value={subj}>
-                  {subj}
-                </option>
-              ))}
+              {currentLevelSpec.subjects.map((subj, idx) => {
+                const subjAll = rawPool.filter((q) => resolveCanonicalSubject(q.subject) === subj);
+                const subjOfficial = subjAll.filter((q) => q.sourceType.startsWith('官方')).length;
+                const subjSim = subjAll.length - subjOfficial;
+                const count = includeSimulated ? subjAll.length : subjOfficial;
+                return (
+                  <option key={subj} value={subj}>
+                    科目{['一', '二', '三', '四'][idx] ?? idx + 1}：{subj}（共 {count} 題｜官方 {subjOfficial} ＋ 模擬 {includeSimulated ? subjSim : 0}）
+                  </option>
+                );
+              })}
             </select>
           </div>
 
@@ -770,7 +808,7 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
               onChange={(e) => setSourceFilter(e.target.value)}
               className="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm bg-white"
             >
-              <option value="ALL">全部來源（含官方＋模擬補強 250 題）</option>
+              <option value="ALL">全部來源（含官方＋模擬補強）</option>
               <option value="OFFICIAL">僅官方原題／官方學習指引</option>
               <option value="SIMULATED">僅民間考情與 AI 模擬補強題</option>
               <option value="NEXT_YEAR">明年新考綱預警擴充題</option>

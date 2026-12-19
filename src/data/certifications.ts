@@ -255,7 +255,7 @@ export const CERTIFICATIONS: CertificationConfig[] = [
       {
         level: '中級',
         available: true,
-        subjects: ['智慧製造生產與作業管理之實務應用', '智慧製造系統整合與數據分析應用'],
+        subjects: ['智慧製造生產與作業管理之實務應用', '智慧製造之設備與製程管理之實務應用'],
         passingRule: '同時報考所有考科總平均達 70 分且單科不低於 60 分；分科報考單科須達 70 分。',
         targetQuestionCount: 250,
       },
