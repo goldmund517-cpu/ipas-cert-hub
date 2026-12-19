@@ -98,6 +98,7 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
   const [level, setLevel] = useState<CertLevel>(initialLevel ?? '初級');
   const [subjectFilter, setSubjectFilter] = useState<string>('ALL');
   const [sourceFilter, setSourceFilter] = useState<string>('ALL');
+  const [includeSimulated, setIncludeSimulated] = useState(true);
   const [onlyWrong, setOnlyWrong] = useState(false);
   const [onlyBookmarked, setOnlyBookmarked] = useState(false);
   const [preferUnanswered, setPreferUnanswered] = useState(true);
@@ -151,6 +152,7 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
 
   const filteredPool = useMemo(() => {
     return rawPool.filter((q) => {
+      if (!includeSimulated && !q.sourceType.startsWith('官方')) return false;
       if (subjectFilter !== 'ALL' && q.subject !== subjectFilter) return false;
       if (sourceFilter === 'OFFICIAL' && !q.sourceType.startsWith('官方')) return false;
       if (sourceFilter === 'SIMULATED' && q.sourceType.startsWith('官方')) return false;
@@ -159,7 +161,7 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
       if (onlyBookmarked && !progress.bookmarkedIds.includes(q.id)) return false;
       return true;
     });
-  }, [rawPool, subjectFilter, sourceFilter, onlyWrong, onlyBookmarked, progress]);
+  }, [rawPool, includeSimulated, subjectFilter, sourceFilter, onlyWrong, onlyBookmarked, progress]);
 
   const selectPreset = (presetId: Exclude<CountdownStage, 'custom'>, count: number) => {
     setCountdownStage(presetId);
@@ -801,6 +803,15 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
 
         {/* 進階勾選 */}
         <div className="flex flex-wrap gap-4 pt-1 text-xs font-semibold text-slate-700">
+          <label className="inline-flex items-center gap-2 cursor-pointer text-monster-navy font-bold">
+            <input
+              type="checkbox"
+              checked={includeSimulated}
+              onChange={(e) => setIncludeSimulated(e.target.checked)}
+              className="rounded text-monster-navy"
+            />
+            包含模擬考題（取消勾選則僅考官方試題）
+          </label>
           <label className="inline-flex items-center gap-2 cursor-pointer">
             <input
               type="checkbox"
