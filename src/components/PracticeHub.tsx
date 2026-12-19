@@ -750,7 +750,7 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
             <p className="text-xs text-slate-500 mt-0.5">{currentLevelSpec.passingRule}</p>
           </div>
 
-          <div className="rounded-xl bg-sky-50 border border-sky-200 px-3 py-2 text-xs text-sky-900 font-medium max-w-md">
+          <div className="rounded-xl bg-rose-50 border border-rose-200 px-3 py-2 text-xs text-rose-900 font-medium max-w-md">
             💾 練習進度與錯題僅自動儲存於<strong>本機瀏覽器</strong>；若需更換電腦或手機接續練習，請點右上角「學習紀錄」下載備份檔並匯入。
           </div>
 
