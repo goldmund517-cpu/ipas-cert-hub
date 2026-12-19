@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   ArrowRight,
   CalendarClock,
@@ -9,6 +9,7 @@ import {
   Sparkles,
   TrendingUp,
 } from 'lucide-react';
+import { MASCOT_MOODS } from '../data/avatars';
 import { CERTIFICATIONS, CERT_MAP } from '../data/certifications';
 import { EXAM_UPDATES, LAST_SITE_UPDATE, SITE_VERSION } from '../data/examUpdates';
 import { GLOSSARY_ITEMS } from '../data/glossary';
@@ -30,6 +31,16 @@ export const HomeOverview: React.FC<HomeOverviewProps> = ({
   const currentCert = CERT_MAP[selectedCertId];
   const availableLevels = currentCert.levels.filter((l) => l.available);
   const [summaryLevel, setSummaryLevel] = useState<CertLevel>(availableLevels[0]?.level ?? '初級');
+  const [moodIdx, setMoodIdx] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setMoodIdx((prev) => (prev + 1) % MASCOT_MOODS.length);
+    }, 5000);
+    return () => clearInterval(timer);
+  }, []);
+
+  const currentMood = MASCOT_MOODS[moodIdx];
 
   // 當切換科目而該科沒有中級時，自動切換回初級
   const effectiveLevel: CertLevel = currentCert.levels.some(
@@ -111,18 +122,35 @@ export const HomeOverview: React.FC<HomeOverviewProps> = ({
             </div>
           </div>
 
-          {/* 小怪獸角色設定圖展示 */}
+          {/* 小怪獸輪換頭像展示 */}
           <div className="lg:col-span-4 flex flex-col items-center">
-            <div className="bg-white rounded-2xl p-3 shadow-lg border-2 border-monster-cyan/50 w-full max-w-sm">
-              <img
-                src="./images/mascot-sheet.jpg"
-                alt="小怪獸角色設定"
-                className="w-full h-auto rounded-xl object-contain"
-              />
-              <div className="text-center mt-2 text-xs font-bold text-monster-navy">
-                小怪獸學長提醒：剩最後 1～3 天要減少刷題、專攻名詞與錯題！
+            <button
+              type="button"
+              onClick={() => setMoodIdx((prev) => (prev + 1) % MASCOT_MOODS.length)}
+              title="點擊切換小怪獸表情"
+              className="bg-white/10 hover:bg-white/15 backdrop-blur-sm rounded-2xl p-5 shadow-lg border border-monster-cyan/40 w-full max-w-xs flex flex-col items-center text-center space-y-3 transition-all cursor-pointer group"
+            >
+              <div className="w-40 h-40 sm:w-44 sm:h-44 rounded-full overflow-hidden border-4 border-monster-cyan bg-monster-cream shadow-xl group-hover:scale-105 transition-transform">
+                <img
+                  src={currentMood.src}
+                  alt="小怪獸 iPAS 認證中心"
+                  className="w-full h-full object-cover scale-105"
+                />
               </div>
-            </div>
+              <div className="text-xs font-bold text-monster-cyan leading-relaxed min-h-[2.25rem]">
+                {currentMood.caption}
+              </div>
+              <div className="flex items-center gap-1.5">
+                {MASCOT_MOODS.map((m, i) => (
+                  <span
+                    key={m.id}
+                    className={`w-1.5 h-1.5 rounded-full transition-all ${
+                      i === moodIdx ? 'bg-monster-cyan w-4' : 'bg-white/30'
+                    }`}
+                  />
+                ))}
+              </div>
+            </button>
           </div>
         </div>
       </section>

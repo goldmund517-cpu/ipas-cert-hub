@@ -217,15 +217,21 @@ export const PracticeHub: React.FC<PracticeHubProps> = ({
       (q) => sessionAnswers[q.id] === q.answerIndex
     ).length;
     const score = Math.round((correctCount / activeQuestions.length) * 100);
+    const resultAvatar =
+      countdownStage === '1day'
+        ? './images/avatars/sleepy.webp'
+        : score >= 70
+        ? './images/avatars/boba.webp'
+        : './images/avatars/shock.webp';
 
     return (
       <div className="max-w-3xl mx-auto space-y-6">
         <div className="rounded-2xl bg-white p-6 sm:p-8 border-2 border-monster-cyan shadow-md text-center space-y-4">
-          <div className="w-16 h-16 mx-auto rounded-full overflow-hidden border-2 border-monster-cyan">
+          <div className="w-24 h-24 mx-auto rounded-full overflow-hidden border-4 border-monster-cyan shadow-md">
             <img
-              src="./images/mascot-avatar.jpg"
+              src={resultAvatar}
               alt="小怪獸"
-              className="w-full h-full object-cover scale-110"
+              className="w-full h-full object-cover scale-105"
             />
           </div>
           <h2 className="text-2xl font-extrabold text-monster-navy">
