@@ -13970,5 +13970,1505 @@
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "已查核",
     "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-500",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【某製造業中型企業導入專案時｜聚焦：監督式學習 (#1)】 銀行欲根據過去 10 萬筆「已標記正常或詐欺」的信用卡交易紀錄訓練自動偵測模型，這屬於哪一種機器學習類型？",
+    "options": [
+      "強化學習 (Reinforcement Learning)",
+      "非監督式學習 (Unsupervised Learning)",
+      "監督式學習 (Supervised Learning)",
+      "遺傳演算法"
+    ],
+    "answerIndex": 2,
+    "explanation": "訓練資料具備明確標籤（正常/詐欺），屬於監督式學習中的二元分類問題。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-501",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【在跨部門數位轉型評估會議中｜聚焦：Prompt Engineering (#2)】 企業欲導入內部規章智慧客服，要求回答必須根據最新人事規章且降低模型編造答案（幻覺）的風險，最經濟有效的架構為何？",
+    "options": [
+      "將 Temperature 調高至 1.8",
+      "關閉所有系統提示詞",
+      "RAG（檢索增強生成）",
+      "從零開始預訓練一個全新 LLM"
+    ],
+    "answerIndex": 2,
+    "explanation": "RAG 可即時檢索企業內部最新文件作為上下文，顯著降低幻覺且無需高昂微調成本。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-502",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：強化學習 (#3)】 電商平台希望將百萬名會員依消費行為自動分群以制定不同行銷策略，但事前並無預設分群標籤，最適合採用何種方法？",
+    "options": [
+      "非監督式學習（如 K-means 分群）",
+      "邏輯斯迴歸",
+      "線性迴歸 (Linear Regression)",
+      "決策樹分類器"
+    ],
+    "answerIndex": 0,
+    "explanation": "無標籤資料的自動分群屬於非監督式學習 (Clustering)。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-503",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：EU AI Act (#4)】 在 Prompt Engineering 中，在提示詞裡提供 3 個「問題與標準輸出格式」的範例再讓模型模仿作答，稱為何種技巧？",
+    "options": [
+      "Few-shot Prompting（少樣本提示）",
+      "Data Augmentation",
+      "Model Quantization",
+      "Zero-shot Prompting（零樣本提示）"
+    ],
+    "answerIndex": 0,
+    "explanation": "提供少量示範案例引導模型遵循格式或邏輯稱為 Few-shot Prompting。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-504",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【針對產線或系統維運異常排除作業｜聚焦：監督式學習 (#5)】 現代大型語言模型 (LLM) 如 GPT 系列的核心神經網路架構為何，使其能透過自注意力機制平行處理長文本？",
+    "options": [
+      "Transformer",
+      "CNN (卷積神經網路)",
+      "K-NN (K近鄰演算法)",
+      "Apriori"
+    ],
+    "answerIndex": 0,
+    "explanation": "Transformer 架構於 2017 年提出，以 Self-Attention 為核心，奠定現代生成式 AI 基礎。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-505",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：Prompt Engineering (#6)】 依據《歐盟人工智慧法案 (EU AI Act)》，下列哪一類 AI 應用被列為「不可接受風險 (Unacceptable Risk)」而原則上禁止使用？",
+    "options": [
+      "製造業產品瑕疵影像辨識",
+      "線上客服聊天機器人",
+      "政府或企業對民眾進行大規模社會評分 (Social Scoring)",
+      "電子郵件垃圾信過濾"
+    ],
+    "answerIndex": 2,
+    "explanation": "社會評分、潛意識操縱與特定即時生物特徵辨識在歐盟 AI Act 中屬不可接受風險。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-506",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【於實際場域進行效能基準測試過程中｜聚焦：強化學習 (#7)】 銀行欲根據過去 10 萬筆「已標記正常或詐欺」的信用卡交易紀錄訓練自動偵測模型，這屬於哪一種機器學習類型？",
+    "options": [
+      "強化學習 (Reinforcement Learning)",
+      "非監督式學習 (Unsupervised Learning)",
+      "監督式學習 (Supervised Learning)",
+      "遺傳演算法"
+    ],
+    "answerIndex": 2,
+    "explanation": "訓練資料具備明確標籤（正常/詐欺），屬於監督式學習中的二元分類問題。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-507",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：EU AI Act (#8)】 企業欲導入內部規章智慧客服，要求回答必須根據最新人事規章且降低模型編造答案（幻覺）的風險，最經濟有效的架構為何？",
+    "options": [
+      "RAG（檢索增強生成）",
+      "將 Temperature 調高至 1.8",
+      "關閉所有系統提示詞",
+      "從零開始預訓練一個全新 LLM"
+    ],
+    "answerIndex": 0,
+    "explanation": "RAG 可即時檢索企業內部最新文件作為上下文，顯著降低幻覺且無需高昂微調成本。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-508",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：監督式學習 (#9)】 電商平台希望將百萬名會員依消費行為自動分群以制定不同行銷策略，但事前並無預設分群標籤，最適合採用何種方法？",
+    "options": [
+      "非監督式學習（如 K-means 分群）",
+      "線性迴歸 (Linear Regression)",
+      "邏輯斯迴歸",
+      "決策樹分類器"
+    ],
+    "answerIndex": 0,
+    "explanation": "無標籤資料的自動分群屬於非監督式學習 (Clustering)。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-509",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【於第三方驗證機構現場查核前夕｜聚焦：Prompt Engineering (#10)】 在 Prompt Engineering 中，在提示詞裡提供 3 個「問題與標準輸出格式」的範例再讓模型模仿作答，稱為何種技巧？",
+    "options": [
+      "Few-shot Prompting（少樣本提示）",
+      "Data Augmentation",
+      "Model Quantization",
+      "Zero-shot Prompting（零樣本提示）"
+    ],
+    "answerIndex": 0,
+    "explanation": "提供少量示範案例引導模型遵循格式或邏輯稱為 Few-shot Prompting。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-510",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：強化學習 (#11)】 現代大型語言模型 (LLM) 如 GPT 系列的核心神經網路架構為何，使其能透過自注意力機制平行處理長文本？",
+    "options": [
+      "K-NN (K近鄰演算法)",
+      "CNN (卷積神經網路)",
+      "Transformer",
+      "Apriori"
+    ],
+    "answerIndex": 2,
+    "explanation": "Transformer 架構於 2017 年提出，以 Self-Attention 為核心，奠定現代生成式 AI 基礎。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-511",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：EU AI Act (#12)】 依據《歐盟人工智慧法案 (EU AI Act)》，下列哪一類 AI 應用被列為「不可接受風險 (Unacceptable Risk)」而原則上禁止使用？",
+    "options": [
+      "政府或企業對民眾進行大規模社會評分 (Social Scoring)",
+      "製造業產品瑕疵影像辨識",
+      "線上客服聊天機器人",
+      "電子郵件垃圾信過濾"
+    ],
+    "answerIndex": 0,
+    "explanation": "社會評分、潛意識操縱與特定即時生物特徵辨識在歐盟 AI Act 中屬不可接受風險。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-512",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【某製造業中型企業導入專案時｜聚焦：監督式學習 (#13)】 銀行欲根據過去 10 萬筆「已標記正常或詐欺」的信用卡交易紀錄訓練自動偵測模型，這屬於哪一種機器學習類型？",
+    "options": [
+      "監督式學習 (Supervised Learning)",
+      "強化學習 (Reinforcement Learning)",
+      "非監督式學習 (Unsupervised Learning)",
+      "遺傳演算法"
+    ],
+    "answerIndex": 0,
+    "explanation": "訓練資料具備明確標籤（正常/詐欺），屬於監督式學習中的二元分類問題。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-513",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【在跨部門數位轉型評估會議中｜聚焦：Prompt Engineering (#14)】 企業欲導入內部規章智慧客服，要求回答必須根據最新人事規章且降低模型編造答案（幻覺）的風險，最經濟有效的架構為何？",
+    "options": [
+      "RAG（檢索增強生成）",
+      "關閉所有系統提示詞",
+      "將 Temperature 調高至 1.8",
+      "從零開始預訓練一個全新 LLM"
+    ],
+    "answerIndex": 0,
+    "explanation": "RAG 可即時檢索企業內部最新文件作為上下文，顯著降低幻覺且無需高昂微調成本。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-514",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：強化學習 (#15)】 電商平台希望將百萬名會員依消費行為自動分群以制定不同行銷策略，但事前並無預設分群標籤，最適合採用何種方法？",
+    "options": [
+      "邏輯斯迴歸",
+      "線性迴歸 (Linear Regression)",
+      "非監督式學習（如 K-means 分群）",
+      "決策樹分類器"
+    ],
+    "answerIndex": 2,
+    "explanation": "無標籤資料的自動分群屬於非監督式學習 (Clustering)。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-515",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：EU AI Act (#16)】 在 Prompt Engineering 中，在提示詞裡提供 3 個「問題與標準輸出格式」的範例再讓模型模仿作答，稱為何種技巧？",
+    "options": [
+      "Model Quantization",
+      "Data Augmentation",
+      "Few-shot Prompting（少樣本提示）",
+      "Zero-shot Prompting（零樣本提示）"
+    ],
+    "answerIndex": 2,
+    "explanation": "提供少量示範案例引導模型遵循格式或邏輯稱為 Few-shot Prompting。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-516",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【針對產線或系統維運異常排除作業｜聚焦：監督式學習 (#17)】 現代大型語言模型 (LLM) 如 GPT 系列的核心神經網路架構為何，使其能透過自注意力機制平行處理長文本？",
+    "options": [
+      "Transformer",
+      "K-NN (K近鄰演算法)",
+      "CNN (卷積神經網路)",
+      "Apriori"
+    ],
+    "answerIndex": 0,
+    "explanation": "Transformer 架構於 2017 年提出，以 Self-Attention 為核心，奠定現代生成式 AI 基礎。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-517",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：Prompt Engineering (#18)】 依據《歐盟人工智慧法案 (EU AI Act)》，下列哪一類 AI 應用被列為「不可接受風險 (Unacceptable Risk)」而原則上禁止使用？",
+    "options": [
+      "政府或企業對民眾進行大規模社會評分 (Social Scoring)",
+      "線上客服聊天機器人",
+      "製造業產品瑕疵影像辨識",
+      "電子郵件垃圾信過濾"
+    ],
+    "answerIndex": 0,
+    "explanation": "社會評分、潛意識操縱與特定即時生物特徵辨識在歐盟 AI Act 中屬不可接受風險。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-518",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【於實際場域進行效能基準測試過程中｜聚焦：強化學習 (#19)】 銀行欲根據過去 10 萬筆「已標記正常或詐欺」的信用卡交易紀錄訓練自動偵測模型，這屬於哪一種機器學習類型？",
+    "options": [
+      "監督式學習 (Supervised Learning)",
+      "非監督式學習 (Unsupervised Learning)",
+      "強化學習 (Reinforcement Learning)",
+      "遺傳演算法"
+    ],
+    "answerIndex": 0,
+    "explanation": "訓練資料具備明確標籤（正常/詐欺），屬於監督式學習中的二元分類問題。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-519",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：EU AI Act (#20)】 企業欲導入內部規章智慧客服，要求回答必須根據最新人事規章且降低模型編造答案（幻覺）的風險，最經濟有效的架構為何？",
+    "options": [
+      "將 Temperature 調高至 1.8",
+      "關閉所有系統提示詞",
+      "RAG（檢索增強生成）",
+      "從零開始預訓練一個全新 LLM"
+    ],
+    "answerIndex": 2,
+    "explanation": "RAG 可即時檢索企業內部最新文件作為上下文，顯著降低幻覺且無需高昂微調成本。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-520",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：監督式學習 (#21)】 電商平台希望將百萬名會員依消費行為自動分群以制定不同行銷策略，但事前並無預設分群標籤，最適合採用何種方法？",
+    "options": [
+      "非監督式學習（如 K-means 分群）",
+      "邏輯斯迴歸",
+      "線性迴歸 (Linear Regression)",
+      "決策樹分類器"
+    ],
+    "answerIndex": 0,
+    "explanation": "無標籤資料的自動分群屬於非監督式學習 (Clustering)。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-521",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【於第三方驗證機構現場查核前夕｜聚焦：Prompt Engineering (#22)】 在 Prompt Engineering 中，在提示詞裡提供 3 個「問題與標準輸出格式」的範例再讓模型模仿作答，稱為何種技巧？",
+    "options": [
+      "Few-shot Prompting（少樣本提示）",
+      "Model Quantization",
+      "Data Augmentation",
+      "Zero-shot Prompting（零樣本提示）"
+    ],
+    "answerIndex": 0,
+    "explanation": "提供少量示範案例引導模型遵循格式或邏輯稱為 Few-shot Prompting。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-522",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：強化學習 (#23)】 現代大型語言模型 (LLM) 如 GPT 系列的核心神經網路架構為何，使其能透過自注意力機制平行處理長文本？",
+    "options": [
+      "Transformer",
+      "CNN (卷積神經網路)",
+      "K-NN (K近鄰演算法)",
+      "Apriori"
+    ],
+    "answerIndex": 0,
+    "explanation": "Transformer 架構於 2017 年提出，以 Self-Attention 為核心，奠定現代生成式 AI 基礎。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-523",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：EU AI Act (#24)】 依據《歐盟人工智慧法案 (EU AI Act)》，下列哪一類 AI 應用被列為「不可接受風險 (Unacceptable Risk)」而原則上禁止使用？",
+    "options": [
+      "製造業產品瑕疵影像辨識",
+      "線上客服聊天機器人",
+      "政府或企業對民眾進行大規模社會評分 (Social Scoring)",
+      "電子郵件垃圾信過濾"
+    ],
+    "answerIndex": 2,
+    "explanation": "社會評分、潛意識操縱與特定即時生物特徵辨識在歐盟 AI Act 中屬不可接受風險。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-524",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【某製造業中型企業導入專案時｜聚焦：監督式學習 (#25)】 銀行欲根據過去 10 萬筆「已標記正常或詐欺」的信用卡交易紀錄訓練自動偵測模型，這屬於哪一種機器學習類型？",
+    "options": [
+      "強化學習 (Reinforcement Learning)",
+      "非監督式學習 (Unsupervised Learning)",
+      "監督式學習 (Supervised Learning)",
+      "遺傳演算法"
+    ],
+    "answerIndex": 2,
+    "explanation": "訓練資料具備明確標籤（正常/詐欺），屬於監督式學習中的二元分類問題。",
+    "sourceType": "民間考情重點改寫",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "已查核",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-525",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【在跨部門數位轉型評估會議中｜聚焦：Prompt Engineering (#26)】 企業欲導入內部規章智慧客服，要求回答必須根據最新人事規章且降低模型編造答案（幻覺）的風險，最經濟有效的架構為何？",
+    "options": [
+      "RAG（檢索增強生成）",
+      "將 Temperature 調高至 1.8",
+      "關閉所有系統提示詞",
+      "從零開始預訓練一個全新 LLM"
+    ],
+    "answerIndex": 0,
+    "explanation": "RAG 可即時檢索企業內部最新文件作為上下文，顯著降低幻覺且無需高昂微調成本。",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-526",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：強化學習 (#27)】 電商平台希望將百萬名會員依消費行為自動分群以制定不同行銷策略，但事前並無預設分群標籤，最適合採用何種方法？",
+    "options": [
+      "非監督式學習（如 K-means 分群）",
+      "邏輯斯迴歸",
+      "線性迴歸 (Linear Regression)",
+      "決策樹分類器"
+    ],
+    "answerIndex": 0,
+    "explanation": "無標籤資料的自動分群屬於非監督式學習 (Clustering)。",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-527",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：EU AI Act (#28)】 在 Prompt Engineering 中，在提示詞裡提供 3 個「問題與標準輸出格式」的範例再讓模型模仿作答，稱為何種技巧？",
+    "options": [
+      "Few-shot Prompting（少樣本提示）",
+      "Data Augmentation",
+      "Model Quantization",
+      "Zero-shot Prompting（零樣本提示）"
+    ],
+    "answerIndex": 0,
+    "explanation": "提供少量示範案例引導模型遵循格式或邏輯稱為 Few-shot Prompting。",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-528",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【針對產線或系統維運異常排除作業｜聚焦：監督式學習 (#29)】 現代大型語言模型 (LLM) 如 GPT 系列的核心神經網路架構為何，使其能透過自注意力機制平行處理長文本？",
+    "options": [
+      "K-NN (K近鄰演算法)",
+      "CNN (卷積神經網路)",
+      "Transformer",
+      "Apriori"
+    ],
+    "answerIndex": 2,
+    "explanation": "Transformer 架構於 2017 年提出，以 Self-Attention 為核心，奠定現代生成式 AI 基礎。",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-529",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：Prompt Engineering (#30)】 依據《歐盟人工智慧法案 (EU AI Act)》，下列哪一類 AI 應用被列為「不可接受風險 (Unacceptable Risk)」而原則上禁止使用？",
+    "options": [
+      "製造業產品瑕疵影像辨識",
+      "線上客服聊天機器人",
+      "政府或企業對民眾進行大規模社會評分 (Social Scoring)",
+      "電子郵件垃圾信過濾"
+    ],
+    "answerIndex": 2,
+    "explanation": "社會評分、潛意識操縱與特定即時生物特徵辨識在歐盟 AI Act 中屬不可接受風險。",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "115考綱模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": false
+  },
+  {
+    "id": "AIAP-L1-530",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【於實際場域進行效能基準測試過程中｜聚焦：強化學習 (#31)】 銀行欲根據過去 10 萬筆「已標記正常或詐欺」的信用卡交易紀錄訓練自動偵測模型，這屬於哪一種機器學習類型？",
+    "options": [
+      "監督式學習 (Supervised Learning)",
+      "強化學習 (Reinforcement Learning)",
+      "非監督式學習 (Unsupervised Learning)",
+      "遺傳演算法"
+    ],
+    "answerIndex": 0,
+    "explanation": "訓練資料具備明確標籤（正常/詐欺），屬於監督式學習中的二元分類問題。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-531",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：EU AI Act (#32)】 企業欲導入內部規章智慧客服，要求回答必須根據最新人事規章且降低模型編造答案（幻覺）的風險，最經濟有效的架構為何？",
+    "options": [
+      "RAG（檢索增強生成）",
+      "關閉所有系統提示詞",
+      "將 Temperature 調高至 1.8",
+      "從零開始預訓練一個全新 LLM"
+    ],
+    "answerIndex": 0,
+    "explanation": "RAG 可即時檢索企業內部最新文件作為上下文，顯著降低幻覺且無需高昂微調成本。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-532",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：監督式學習 (#33)】 電商平台希望將百萬名會員依消費行為自動分群以制定不同行銷策略，但事前並無預設分群標籤，最適合採用何種方法？",
+    "options": [
+      "非監督式學習（如 K-means 分群）",
+      "線性迴歸 (Linear Regression)",
+      "邏輯斯迴歸",
+      "決策樹分類器"
+    ],
+    "answerIndex": 0,
+    "explanation": "無標籤資料的自動分群屬於非監督式學習 (Clustering)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-533",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【於第三方驗證機構現場查核前夕｜聚焦：Prompt Engineering (#34)】 在 Prompt Engineering 中，在提示詞裡提供 3 個「問題與標準輸出格式」的範例再讓模型模仿作答，稱為何種技巧？",
+    "options": [
+      "Model Quantization",
+      "Data Augmentation",
+      "Few-shot Prompting（少樣本提示）",
+      "Zero-shot Prompting（零樣本提示）"
+    ],
+    "answerIndex": 2,
+    "explanation": "提供少量示範案例引導模型遵循格式或邏輯稱為 Few-shot Prompting。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-534",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：強化學習 (#35)】 現代大型語言模型 (LLM) 如 GPT 系列的核心神經網路架構為何，使其能透過自注意力機制平行處理長文本？",
+    "options": [
+      "Transformer",
+      "K-NN (K近鄰演算法)",
+      "CNN (卷積神經網路)",
+      "Apriori"
+    ],
+    "answerIndex": 0,
+    "explanation": "Transformer 架構於 2017 年提出，以 Self-Attention 為核心，奠定現代生成式 AI 基礎。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-535",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：EU AI Act (#36)】 依據《歐盟人工智慧法案 (EU AI Act)》，下列哪一類 AI 應用被列為「不可接受風險 (Unacceptable Risk)」而原則上禁止使用？",
+    "options": [
+      "政府或企業對民眾進行大規模社會評分 (Social Scoring)",
+      "製造業產品瑕疵影像辨識",
+      "線上客服聊天機器人",
+      "電子郵件垃圾信過濾"
+    ],
+    "answerIndex": 0,
+    "explanation": "社會評分、潛意識操縱與特定即時生物特徵辨識在歐盟 AI Act 中屬不可接受風險。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-536",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【某製造業中型企業導入專案時｜聚焦：監督式學習 (#37)】 銀行欲根據過去 10 萬筆「已標記正常或詐欺」的信用卡交易紀錄訓練自動偵測模型，這屬於哪一種機器學習類型？",
+    "options": [
+      "監督式學習 (Supervised Learning)",
+      "非監督式學習 (Unsupervised Learning)",
+      "強化學習 (Reinforcement Learning)",
+      "遺傳演算法"
+    ],
+    "answerIndex": 0,
+    "explanation": "訓練資料具備明確標籤（正常/詐欺），屬於監督式學習中的二元分類問題。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-537",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【在跨部門數位轉型評估會議中｜聚焦：Prompt Engineering (#38)】 企業欲導入內部規章智慧客服，要求回答必須根據最新人事規章且降低模型編造答案（幻覺）的風險，最經濟有效的架構為何？",
+    "options": [
+      "將 Temperature 調高至 1.8",
+      "關閉所有系統提示詞",
+      "RAG（檢索增強生成）",
+      "從零開始預訓練一個全新 LLM"
+    ],
+    "answerIndex": 2,
+    "explanation": "RAG 可即時檢索企業內部最新文件作為上下文，顯著降低幻覺且無需高昂微調成本。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-538",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【依據 115 年度最新官方學習指引重點｜聚焦：強化學習 (#39)】 電商平台希望將百萬名會員依消費行為自動分群以制定不同行銷策略，但事前並無預設分群標籤，最適合採用何種方法？",
+    "options": [
+      "邏輯斯迴歸",
+      "線性迴歸 (Linear Regression)",
+      "非監督式學習（如 K-means 分群）",
+      "決策樹分類器"
+    ],
+    "answerIndex": 2,
+    "explanation": "無標籤資料的自動分群屬於非監督式學習 (Clustering)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-539",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【面對稽核單位進行合規抽查情境下｜聚焦：EU AI Act (#40)】 在 Prompt Engineering 中，在提示詞裡提供 3 個「問題與標準輸出格式」的範例再讓模型模仿作答，稱為何種技巧？",
+    "options": [
+      "Few-shot Prompting（少樣本提示）",
+      "Model Quantization",
+      "Data Augmentation",
+      "Zero-shot Prompting（零樣本提示）"
+    ],
+    "answerIndex": 0,
+    "explanation": "提供少量示範案例引導模型遵循格式或邏輯稱為 Few-shot Prompting。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-540",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【針對產線或系統維運異常排除作業｜聚焦：監督式學習 (#41)】 現代大型語言模型 (LLM) 如 GPT 系列的核心神經網路架構為何，使其能透過自注意力機制平行處理長文本？",
+    "options": [
+      "Transformer",
+      "CNN (卷積神經網路)",
+      "K-NN (K近鄰演算法)",
+      "Apriori"
+    ],
+    "answerIndex": 0,
+    "explanation": "Transformer 架構於 2017 年提出，以 Self-Attention 為核心，奠定現代生成式 AI 基礎。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-541",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【企業規劃下年度營運升級藍圖時｜聚焦：Prompt Engineering (#42)】 依據《歐盟人工智慧法案 (EU AI Act)》，下列哪一類 AI 應用被列為「不可接受風險 (Unacceptable Risk)」而原則上禁止使用？",
+    "options": [
+      "政府或企業對民眾進行大規模社會評分 (Social Scoring)",
+      "線上客服聊天機器人",
+      "製造業產品瑕疵影像辨識",
+      "電子郵件垃圾信過濾"
+    ],
+    "answerIndex": 0,
+    "explanation": "社會評分、潛意識操縱與特定即時生物特徵辨識在歐盟 AI Act 中屬不可接受風險。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-542",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【於實際場域進行效能基準測試過程中｜聚焦：強化學習 (#43)】 銀行欲根據過去 10 萬筆「已標記正常或詐欺」的信用卡交易紀錄訓練自動偵測模型，這屬於哪一種機器學習類型？",
+    "options": [
+      "強化學習 (Reinforcement Learning)",
+      "非監督式學習 (Unsupervised Learning)",
+      "監督式學習 (Supervised Learning)",
+      "遺傳演算法"
+    ],
+    "answerIndex": 2,
+    "explanation": "訓練資料具備明確標籤（正常/詐欺），屬於監督式學習中的二元分類問題。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-543",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【進行跨廠區標準化作業程序 (SOP) 建置時｜聚焦：EU AI Act (#44)】 企業欲導入內部規章智慧客服，要求回答必須根據最新人事規章且降低模型編造答案（幻覺）的風險，最經濟有效的架構為何？",
+    "options": [
+      "RAG（檢索增強生成）",
+      "將 Temperature 調高至 1.8",
+      "關閉所有系統提示詞",
+      "從零開始預訓練一個全新 LLM"
+    ],
+    "answerIndex": 0,
+    "explanation": "RAG 可即時檢索企業內部最新文件作為上下文，顯著降低幻覺且無需高昂微調成本。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-544",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【針對新進工程師教育訓練測驗情境｜聚焦：監督式學習 (#45)】 電商平台希望將百萬名會員依消費行為自動分群以制定不同行銷策略，但事前並無預設分群標籤，最適合採用何種方法？",
+    "options": [
+      "非監督式學習（如 K-means 分群）",
+      "邏輯斯迴歸",
+      "線性迴歸 (Linear Regression)",
+      "決策樹分類器"
+    ],
+    "answerIndex": 0,
+    "explanation": "無標籤資料的自動分群屬於非監督式學習 (Clustering)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-545",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【於第三方驗證機構現場查核前夕｜聚焦：Prompt Engineering (#46)】 在 Prompt Engineering 中，在提示詞裡提供 3 個「問題與標準輸出格式」的範例再讓模型模仿作答，稱為何種技巧？",
+    "options": [
+      "Few-shot Prompting（少樣本提示）",
+      "Data Augmentation",
+      "Model Quantization",
+      "Zero-shot Prompting（零樣本提示）"
+    ],
+    "answerIndex": 0,
+    "explanation": "提供少量示範案例引導模型遵循格式或邏輯稱為 Few-shot Prompting。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-546",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【評估不同技術方案之投資報酬與風險時｜聚焦：強化學習 (#47)】 現代大型語言模型 (LLM) 如 GPT 系列的核心神經網路架構為何，使其能透過自注意力機制平行處理長文本？",
+    "options": [
+      "K-NN (K近鄰演算法)",
+      "CNN (卷積神經網路)",
+      "Transformer",
+      "Apriori"
+    ],
+    "answerIndex": 2,
+    "explanation": "Transformer 架構於 2017 年提出，以 Self-Attention 為核心，奠定現代生成式 AI 基礎。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-547",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【在系統遭遇突發負載或法規更新情境下｜聚焦：EU AI Act (#48)】 依據《歐盟人工智慧法案 (EU AI Act)》，下列哪一類 AI 應用被列為「不可接受風險 (Unacceptable Risk)」而原則上禁止使用？",
+    "options": [
+      "製造業產品瑕疵影像辨識",
+      "線上客服聊天機器人",
+      "政府或企業對民眾進行大規模社會評分 (Social Scoring)",
+      "電子郵件垃圾信過濾"
+    ],
+    "answerIndex": 2,
+    "explanation": "社會評分、潛意識操縱與特定即時生物特徵辨識在歐盟 AI Act 中屬不可接受風險。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-548",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "生成式AI應用與規劃",
+    "chapter": "人工智慧與機器學習基礎",
+    "keywords": [
+      "監督式學習",
+      "非監督式學習",
+      "強化學習",
+      "Transformer"
+    ],
+    "question": "【某製造業中型企業導入專案時｜聚焦：監督式學習 (#49)】 銀行欲根據過去 10 萬筆「已標記正常或詐欺」的信用卡交易紀錄訓練自動偵測模型，這屬於哪一種機器學習類型？",
+    "options": [
+      "監督式學習 (Supervised Learning)",
+      "強化學習 (Reinforcement Learning)",
+      "非監督式學習 (Unsupervised Learning)",
+      "遺傳演算法"
+    ],
+    "answerIndex": 0,
+    "explanation": "訓練資料具備明確標籤（正常/詐欺），屬於監督式學習中的二元分類問題。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
+  },
+  {
+    "id": "AIAP-L1-549",
+    "certId": "aiap",
+    "level": "初級",
+    "subject": "人工智慧基礎概論",
+    "chapter": "生成式 AI 導入與提示詞工程",
+    "keywords": [
+      "RAG",
+      "Prompt Engineering",
+      "Hallucination",
+      "EU AI Act"
+    ],
+    "question": "【在跨部門數位轉型評估會議中｜聚焦：Prompt Engineering (#50)】 企業欲導入內部規章智慧客服，要求回答必須根據最新人事規章且降低模型編造答案（幻覺）的風險，最經濟有效的架構為何？",
+    "options": [
+      "RAG（檢索增強生成）",
+      "將 Temperature 調高至 1.8",
+      "關閉所有系統提示詞",
+      "從零開始預訓練一個全新 LLM"
+    ],
+    "answerIndex": 0,
+    "explanation": "RAG 可即時檢索企業內部最新文件作為上下文，顯著降低幻覺且無需高昂微調成本。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
+    "sourceType": "AI依考綱模擬補強",
+    "year": "115",
+    "session": "116預警模擬",
+    "originalNo": "未標示",
+    "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIAP/learning-resources",
+    "downloadedAt": "2026-12-19",
+    "verifiedStatus": "模擬待驗證",
+    "isNextYearPreview": true
   }
 ]

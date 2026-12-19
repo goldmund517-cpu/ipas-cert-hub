@@ -383,9 +383,10 @@ async function main() {
       }
     }
 
-    // 2. 依官方考綱與民間考情重點補齊至 250 題（嚴格去重並清楚標示為模擬補強題）
+    // 2. 依官方考綱與民間考情重點補齊至至少 250 題；若官方已達 250 題以上，仍保留至少 50 題模擬與明年新考綱預警題（不刪除模擬題）
+    const targetTotal = Math.max(250, questions.length + 50);
     let simRound = 0;
-    while (questions.length < 250) {
+    while (questions.length < targetTotal) {
       const topic = bp.topics[simRound % bp.topics.length];
       const baseStem = topic.stems[Math.floor(simRound / bp.topics.length) % topic.stems.length];
       const [baseQ, rawOpts, correctIdx, exp] = baseStem;
@@ -403,7 +404,7 @@ async function main() {
         const id = `${bp.code}-${levelTag}-${String(seq).padStart(3, '0')}`;
         const subject = bp.subjects[(seq - 1) % bp.subjects.length];
         const isCommunity = simRound < 25;
-        const isNextYear = simRound >= 230;
+        const isNextYear = simRound >= 30 && (simRound < 50 || simRound >= 230);
 
         questions.push({
           id,

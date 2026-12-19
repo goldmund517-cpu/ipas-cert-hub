@@ -6504,15 +6504,15 @@
       "68.4%"
     ],
     "answerIndex": 3,
-    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。",
+    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-232",
@@ -6533,15 +6533,15 @@
       "製程完全合格無須調整"
     ],
     "answerIndex": 1,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。",
+    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-233",
@@ -6563,15 +6563,15 @@
       "4 分鐘/件"
     ],
     "answerIndex": 3,
-    "explanation": "Takt Time = 可用作業時間 ÷ 客戶需求量 = 480 ÷ 120 = 4 分鐘/件。",
+    "explanation": "Takt Time = 可用作業時間 ÷ 客戶需求量 = 480 ÷ 120 = 4 分鐘/件。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-234",
@@ -6592,15 +6592,15 @@
       "PLC 感測器"
     ],
     "answerIndex": 1,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。",
+    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-235",
@@ -6622,15 +6622,15 @@
       "過度生產 (Overproduction)"
     ],
     "answerIndex": 3,
-    "explanation": "過度生產（提早或過量生產）會掩蓋問題並產生大量在製品與存貨浪費。",
+    "explanation": "過度生產（提早或過量生產）會掩蓋問題並產生大量在製品與存貨浪費。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-236",
@@ -6651,15 +6651,15 @@
       "製程完全合格無須調整"
     ],
     "answerIndex": 1,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。",
+    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-237",
@@ -6681,15 +6681,15 @@
       "68.4%"
     ],
     "answerIndex": 3,
-    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。",
+    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-238",
@@ -6710,15 +6710,15 @@
       "PLC 感測器"
     ],
     "answerIndex": 1,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。",
+    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-239",
@@ -6740,15 +6740,15 @@
       "4 分鐘/件"
     ],
     "answerIndex": 3,
-    "explanation": "Takt Time = 可用作業時間 ÷ 客戶需求量 = 480 ÷ 120 = 4 分鐘/件。",
+    "explanation": "Takt Time = 可用作業時間 ÷ 客戶需求量 = 480 ÷ 120 = 4 分鐘/件。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-240",
@@ -6769,15 +6769,15 @@
       "製程完全合格無須調整"
     ],
     "answerIndex": 2,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。",
+    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-241",
@@ -6799,15 +6799,15 @@
       "過度生產 (Overproduction)"
     ],
     "answerIndex": 3,
-    "explanation": "過度生產（提早或過量生產）會掩蓋問題並產生大量在製品與存貨浪費。",
+    "explanation": "過度生產（提早或過量生產）會掩蓋問題並產生大量在製品與存貨浪費。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-242",
@@ -6828,15 +6828,15 @@
       "PLC 感測器"
     ],
     "answerIndex": 1,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。",
+    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-243",
@@ -6858,15 +6858,15 @@
       "68.4%"
     ],
     "answerIndex": 3,
-    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。",
+    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-244",
@@ -6887,15 +6887,15 @@
       "製程完全合格無須調整"
     ],
     "answerIndex": 2,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。",
+    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-245",
@@ -6917,15 +6917,15 @@
       "4 分鐘/件"
     ],
     "answerIndex": 3,
-    "explanation": "Takt Time = 可用作業時間 ÷ 客戶需求量 = 480 ÷ 120 = 4 分鐘/件。",
+    "explanation": "Takt Time = 可用作業時間 ÷ 客戶需求量 = 480 ÷ 120 = 4 分鐘/件。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-246",
@@ -6946,15 +6946,15 @@
       "PLC 感測器"
     ],
     "answerIndex": 1,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。",
+    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-247",
@@ -6976,15 +6976,15 @@
       "過度生產 (Overproduction)"
     ],
     "answerIndex": 3,
-    "explanation": "過度生產（提早或過量生產）會掩蓋問題並產生大量在製品與存貨浪費。",
+    "explanation": "過度生產（提早或過量生產）會掩蓋問題並產生大量在製品與存貨浪費。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-248",
@@ -7005,15 +7005,15 @@
       "製程完全合格無須調整"
     ],
     "answerIndex": 2,
-    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。",
+    "explanation": "Cp 僅看變異寬度，Cpk 同時反映中心偏移；Cp 高而 Cpk 低代表需要調校製程中心位置。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-249",
@@ -7035,15 +7035,15 @@
       "68.4%"
     ],
     "answerIndex": 3,
-    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。",
+    "explanation": "OEE = 時間稼動率 × 性能稼動率 × 良率 = 0.90 × 0.80 × 0.95 = 0.684 (68.4%)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L1-250",
@@ -7064,14 +7064,14 @@
       "PLC 感測器"
     ],
     "answerIndex": 1,
-    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。",
+    "explanation": "MES 位於 ISA-95 Level 3，扮演承上 (ERP) 啟下 (SCADA/PLC) 的車間樞紐。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   }
 ]

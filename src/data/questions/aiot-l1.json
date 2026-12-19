@@ -1099,15 +1099,15 @@
       "SMTP 郵件協定"
     ],
     "answerIndex": 1,
-    "explanation": "MQTT 基於 TCP 的 Publish/Subscribe 機制且標頭極小，專為低頻寬不穩定環境設計。",
+    "explanation": "MQTT 基於 TCP 的 Publish/Subscribe 機制且標頭極小，專為低頻寬不穩定環境設計。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-038",
@@ -1129,15 +1129,15 @@
       "4 kHz（信號最高頻率的 2 倍）"
     ],
     "answerIndex": 3,
-    "explanation": "Nyquist 定理要求取樣頻率 fs ≥ 2 × fmax = 2 × 2 kHz = 4 kHz。",
+    "explanation": "Nyquist 定理要求取樣頻率 fs ≥ 2 × fmax = 2 × 2 kHz = 4 kHz。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-039",
@@ -1159,15 +1159,15 @@
       "CoAP 必須依賴大型資料庫才能傳送封包"
     ],
     "answerIndex": 2,
-    "explanation": "MQTT 走 TCP (Pub/Sub)；CoAP 走 UDP (RESTful Request/Response)，適合極度受限裝置。",
+    "explanation": "MQTT 走 TCP (Pub/Sub)；CoAP 走 UDP (RESTful Request/Response)，適合極度受限裝置。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-040",
@@ -1189,15 +1189,15 @@
       "模型量化 (Quantization)"
     ],
     "answerIndex": 3,
-    "explanation": "量化將浮點權重壓縮為低位元整數 (INT8/INT4)，可大幅加速邊緣裝置推論並減少功耗。",
+    "explanation": "量化將浮點權重壓縮為低位元整數 (INT8/INT4)，可大幅加速邊緣裝置推論並減少功耗。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-041",
@@ -1219,15 +1219,15 @@
       "Wi-Fi 6E"
     ],
     "answerIndex": 1,
-    "explanation": "LPWAN 主打長距離、低功耗、低傳輸量，非常適合智慧電錶/水錶/環境感測。",
+    "explanation": "LPWAN 主打長距離、低功耗、低傳輸量，非常適合智慧電錶/水錶/環境感測。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-042",
@@ -1249,15 +1249,15 @@
       "Modbus RTU"
     ],
     "answerIndex": 3,
-    "explanation": "Modbus RTU 運作於 RS-485 差分訊號線上，具備抗雜訊與長距離傳輸特性。",
+    "explanation": "Modbus RTU 運作於 RS-485 差分訊號線上，具備抗雜訊與長距離傳輸特性。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-043",
@@ -1279,15 +1279,15 @@
       "SMTP 郵件協定"
     ],
     "answerIndex": 2,
-    "explanation": "MQTT 基於 TCP 的 Publish/Subscribe 機制且標頭極小，專為低頻寬不穩定環境設計。",
+    "explanation": "MQTT 基於 TCP 的 Publish/Subscribe 機制且標頭極小，專為低頻寬不穩定環境設計。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-044",
@@ -1309,15 +1309,15 @@
       "4 kHz（信號最高頻率的 2 倍）"
     ],
     "answerIndex": 3,
-    "explanation": "Nyquist 定理要求取樣頻率 fs ≥ 2 × fmax = 2 × 2 kHz = 4 kHz。",
+    "explanation": "Nyquist 定理要求取樣頻率 fs ≥ 2 × fmax = 2 × 2 kHz = 4 kHz。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-045",
@@ -1339,15 +1339,15 @@
       "CoAP 必須依賴大型資料庫才能傳送封包"
     ],
     "answerIndex": 1,
-    "explanation": "MQTT 走 TCP (Pub/Sub)；CoAP 走 UDP (RESTful Request/Response)，適合極度受限裝置。",
+    "explanation": "MQTT 走 TCP (Pub/Sub)；CoAP 走 UDP (RESTful Request/Response)，適合極度受限裝置。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-046",
@@ -1369,15 +1369,15 @@
       "模型量化 (Quantization)"
     ],
     "answerIndex": 3,
-    "explanation": "量化將浮點權重壓縮為低位元整數 (INT8/INT4)，可大幅加速邊緣裝置推論並減少功耗。",
+    "explanation": "量化將浮點權重壓縮為低位元整數 (INT8/INT4)，可大幅加速邊緣裝置推論並減少功耗。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-047",
@@ -1399,15 +1399,15 @@
       "Wi-Fi 6E"
     ],
     "answerIndex": 2,
-    "explanation": "LPWAN 主打長距離、低功耗、低傳輸量，非常適合智慧電錶/水錶/環境感測。",
+    "explanation": "LPWAN 主打長距離、低功耗、低傳輸量，非常適合智慧電錶/水錶/環境感測。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-048",
@@ -1429,15 +1429,15 @@
       "Modbus RTU"
     ],
     "answerIndex": 3,
-    "explanation": "Modbus RTU 運作於 RS-485 差分訊號線上，具備抗雜訊與長距離傳輸特性。",
+    "explanation": "Modbus RTU 運作於 RS-485 差分訊號線上，具備抗雜訊與長距離傳輸特性。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-049",
@@ -1459,15 +1459,15 @@
       "SMTP 郵件協定"
     ],
     "answerIndex": 1,
-    "explanation": "MQTT 基於 TCP 的 Publish/Subscribe 機制且標頭極小，專為低頻寬不穩定環境設計。",
+    "explanation": "MQTT 基於 TCP 的 Publish/Subscribe 機制且標頭極小，專為低頻寬不穩定環境設計。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-050",
@@ -1489,15 +1489,15 @@
       "4 kHz（信號最高頻率的 2 倍）"
     ],
     "answerIndex": 3,
-    "explanation": "Nyquist 定理要求取樣頻率 fs ≥ 2 × fmax = 2 × 2 kHz = 4 kHz。",
+    "explanation": "Nyquist 定理要求取樣頻率 fs ≥ 2 × fmax = 2 × 2 kHz = 4 kHz。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-051",
@@ -1519,15 +1519,15 @@
       "CoAP 必須依賴大型資料庫才能傳送封包"
     ],
     "answerIndex": 1,
-    "explanation": "MQTT 走 TCP (Pub/Sub)；CoAP 走 UDP (RESTful Request/Response)，適合極度受限裝置。",
+    "explanation": "MQTT 走 TCP (Pub/Sub)；CoAP 走 UDP (RESTful Request/Response)，適合極度受限裝置。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-052",
@@ -1549,15 +1549,15 @@
       "模型量化 (Quantization)"
     ],
     "answerIndex": 3,
-    "explanation": "量化將浮點權重壓縮為低位元整數 (INT8/INT4)，可大幅加速邊緣裝置推論並減少功耗。",
+    "explanation": "量化將浮點權重壓縮為低位元整數 (INT8/INT4)，可大幅加速邊緣裝置推論並減少功耗。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-053",
@@ -1579,15 +1579,15 @@
       "Wi-Fi 6E"
     ],
     "answerIndex": 1,
-    "explanation": "LPWAN 主打長距離、低功耗、低傳輸量，非常適合智慧電錶/水錶/環境感測。",
+    "explanation": "LPWAN 主打長距離、低功耗、低傳輸量，非常適合智慧電錶/水錶/環境感測。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-054",
@@ -1609,15 +1609,15 @@
       "Modbus RTU"
     ],
     "answerIndex": 3,
-    "explanation": "Modbus RTU 運作於 RS-485 差分訊號線上，具備抗雜訊與長距離傳輸特性。",
+    "explanation": "Modbus RTU 運作於 RS-485 差分訊號線上，具備抗雜訊與長距離傳輸特性。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-055",
@@ -1639,15 +1639,15 @@
       "SMTP 郵件協定"
     ],
     "answerIndex": 1,
-    "explanation": "MQTT 基於 TCP 的 Publish/Subscribe 機制且標頭極小，專為低頻寬不穩定環境設計。",
+    "explanation": "MQTT 基於 TCP 的 Publish/Subscribe 機制且標頭極小，專為低頻寬不穩定環境設計。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-056",
@@ -1669,15 +1669,15 @@
       "4 kHz（信號最高頻率的 2 倍）"
     ],
     "answerIndex": 3,
-    "explanation": "Nyquist 定理要求取樣頻率 fs ≥ 2 × fmax = 2 × 2 kHz = 4 kHz。",
+    "explanation": "Nyquist 定理要求取樣頻率 fs ≥ 2 × fmax = 2 × 2 kHz = 4 kHz。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/AIOT/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "AIOT-L1-057",

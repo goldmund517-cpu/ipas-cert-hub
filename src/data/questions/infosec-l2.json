@@ -975,15 +975,15 @@
       "兩者皆為 24 小時"
     ],
     "answerIndex": 0,
-    "explanation": "RTO 為最大容忍停機時間 (2 小時)；RPO 為最大容忍資料遺失時間點 (15 分鐘)。",
+    "explanation": "RTO 為最大容忍停機時間 (2 小時)；RPO 為最大容忍資料遺失時間點 (15 分鐘)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-035",
@@ -1004,15 +1004,15 @@
       "只要連上公司 VPN 內網即可免驗證存取所有伺服器"
     ],
     "answerIndex": 0,
-    "explanation": "零信任揚棄內網邊界信任假設，強調持續驗證與微分段最小權限控制。",
+    "explanation": "零信任揚棄內網邊界信任假設，強調持續驗證與微分段最小權限控制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-036",
@@ -1033,15 +1033,15 @@
       "自動解密全球所有第三方網站流量"
     ],
     "answerIndex": 2,
-    "explanation": "SIEM 負責收集與關聯告警，SOAR 則進一步自動化執行標準化應變動作。",
+    "explanation": "SIEM 負責收集與關聯告警，SOAR 則進一步自動化執行標準化應變動作。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-037",
@@ -1062,15 +1062,15 @@
       "RTO = 15 分鐘、RPO = 2 小時"
     ],
     "answerIndex": 2,
-    "explanation": "RTO 為最大容忍停機時間 (2 小時)；RPO 為最大容忍資料遺失時間點 (15 分鐘)。",
+    "explanation": "RTO 為最大容忍停機時間 (2 小時)；RPO 為最大容忍資料遺失時間點 (15 分鐘)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-038",
@@ -1091,15 +1091,15 @@
       "將所有防火牆規則設為 Allow Any"
     ],
     "answerIndex": 0,
-    "explanation": "零信任揚棄內網邊界信任假設，強調持續驗證與微分段最小權限控制。",
+    "explanation": "零信任揚棄內網邊界信任假設，強調持續驗證與微分段最小權限控制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-039",
@@ -1120,15 +1120,15 @@
       "自動撰寫公司年度財報"
     ],
     "answerIndex": 0,
-    "explanation": "SIEM 負責收集與關聯告警，SOAR 則進一步自動化執行標準化應變動作。",
+    "explanation": "SIEM 負責收集與關聯告警，SOAR 則進一步自動化執行標準化應變動作。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-040",
@@ -1149,15 +1149,15 @@
       "兩者皆為 24 小時"
     ],
     "answerIndex": 0,
-    "explanation": "RTO 為最大容忍停機時間 (2 小時)；RPO 為最大容忍資料遺失時間點 (15 分鐘)。",
+    "explanation": "RTO 為最大容忍停機時間 (2 小時)；RPO 為最大容忍資料遺失時間點 (15 分鐘)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-041",
@@ -1178,15 +1178,15 @@
       "只要連上公司 VPN 內網即可免驗證存取所有伺服器"
     ],
     "answerIndex": 2,
-    "explanation": "零信任揚棄內網邊界信任假設，強調持續驗證與微分段最小權限控制。",
+    "explanation": "零信任揚棄內網邊界信任假設，強調持續驗證與微分段最小權限控制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-042",
@@ -1207,15 +1207,15 @@
       "自動解密全球所有第三方網站流量"
     ],
     "answerIndex": 0,
-    "explanation": "SIEM 負責收集與關聯告警，SOAR 則進一步自動化執行標準化應變動作。",
+    "explanation": "SIEM 負責收集與關聯告警，SOAR 則進一步自動化執行標準化應變動作。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-043",
@@ -1236,15 +1236,15 @@
       "RTO = 15 分鐘、RPO = 2 小時"
     ],
     "answerIndex": 0,
-    "explanation": "RTO 為最大容忍停機時間 (2 小時)；RPO 為最大容忍資料遺失時間點 (15 分鐘)。",
+    "explanation": "RTO 為最大容忍停機時間 (2 小時)；RPO 為最大容忍資料遺失時間點 (15 分鐘)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-044",
@@ -1265,15 +1265,15 @@
       "將所有防火牆規則設為 Allow Any"
     ],
     "answerIndex": 0,
-    "explanation": "零信任揚棄內網邊界信任假設，強調持續驗證與微分段最小權限控制。",
+    "explanation": "零信任揚棄內網邊界信任假設，強調持續驗證與微分段最小權限控制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-045",
@@ -1294,15 +1294,15 @@
       "自動撰寫公司年度財報"
     ],
     "answerIndex": 2,
-    "explanation": "SIEM 負責收集與關聯告警，SOAR 則進一步自動化執行標準化應變動作。",
+    "explanation": "SIEM 負責收集與關聯告警，SOAR 則進一步自動化執行標準化應變動作。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-046",
@@ -1323,15 +1323,15 @@
       "兩者皆為 24 小時"
     ],
     "answerIndex": 2,
-    "explanation": "RTO 為最大容忍停機時間 (2 小時)；RPO 為最大容忍資料遺失時間點 (15 分鐘)。",
+    "explanation": "RTO 為最大容忍停機時間 (2 小時)；RPO 為最大容忍資料遺失時間點 (15 分鐘)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-047",
@@ -1352,15 +1352,15 @@
       "只要連上公司 VPN 內網即可免驗證存取所有伺服器"
     ],
     "answerIndex": 0,
-    "explanation": "零信任揚棄內網邊界信任假設，強調持續驗證與微分段最小權限控制。",
+    "explanation": "零信任揚棄內網邊界信任假設，強調持續驗證與微分段最小權限控制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-048",
@@ -1381,15 +1381,15 @@
       "自動解密全球所有第三方網站流量"
     ],
     "answerIndex": 0,
-    "explanation": "SIEM 負責收集與關聯告警，SOAR 則進一步自動化執行標準化應變動作。",
+    "explanation": "SIEM 負責收集與關聯告警，SOAR 則進一步自動化執行標準化應變動作。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-049",
@@ -1410,15 +1410,15 @@
       "RTO = 15 分鐘、RPO = 2 小時"
     ],
     "answerIndex": 0,
-    "explanation": "RTO 為最大容忍停機時間 (2 小時)；RPO 為最大容忍資料遺失時間點 (15 分鐘)。",
+    "explanation": "RTO 為最大容忍停機時間 (2 小時)；RPO 為最大容忍資料遺失時間點 (15 分鐘)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-050",
@@ -1439,15 +1439,15 @@
       "將所有防火牆規則設為 Allow Any"
     ],
     "answerIndex": 2,
-    "explanation": "零信任揚棄內網邊界信任假設，強調持續驗證與微分段最小權限控制。",
+    "explanation": "零信任揚棄內網邊界信任假設，強調持續驗證與微分段最小權限控制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-051",
@@ -1468,15 +1468,15 @@
       "自動撰寫公司年度財報"
     ],
     "answerIndex": 0,
-    "explanation": "SIEM 負責收集與關聯告警，SOAR 則進一步自動化執行標準化應變動作。",
+    "explanation": "SIEM 負責收集與關聯告警，SOAR 則進一步自動化執行標準化應變動作。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-052",
@@ -1497,15 +1497,15 @@
       "兩者皆為 24 小時"
     ],
     "answerIndex": 0,
-    "explanation": "RTO 為最大容忍停機時間 (2 小時)；RPO 為最大容忍資料遺失時間點 (15 分鐘)。",
+    "explanation": "RTO 為最大容忍停機時間 (2 小時)；RPO 為最大容忍資料遺失時間點 (15 分鐘)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-053",
@@ -1526,15 +1526,15 @@
       "只要連上公司 VPN 內網即可免驗證存取所有伺服器"
     ],
     "answerIndex": 0,
-    "explanation": "零信任揚棄內網邊界信任假設，強調持續驗證與微分段最小權限控制。",
+    "explanation": "零信任揚棄內網邊界信任假設，強調持續驗證與微分段最小權限控制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/ISE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "ISE-L2-054",

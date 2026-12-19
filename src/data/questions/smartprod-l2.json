@@ -3660,15 +3660,15 @@
       "強制報廢更換"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-131",
@@ -3689,15 +3689,15 @@
       "僅為靜態的 3D 廠房外觀動畫展示"
     ],
     "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-132",
@@ -3718,15 +3718,15 @@
       "RS-232 單機列印"
     ],
     "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-133",
@@ -3747,15 +3747,15 @@
       "事後維修 (Breakdown Maintenance)"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-134",
@@ -3776,15 +3776,15 @@
       "只能用於取代現場作業員薪資計算"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-135",
@@ -3805,15 +3805,15 @@
       "HTTP/1.0 明文輪詢"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-136",
@@ -3834,15 +3834,15 @@
       "強制報廢更換"
     ],
     "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-137",
@@ -3863,15 +3863,15 @@
       "僅為靜態的 3D 廠房外觀動畫展示"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-138",
@@ -3892,15 +3892,15 @@
       "RS-232 單機列印"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-139",
@@ -3921,15 +3921,15 @@
       "事後維修 (Breakdown Maintenance)"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-140",
@@ -3950,15 +3950,15 @@
       "只能用於取代現場作業員薪資計算"
     ],
     "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-141",
@@ -3979,15 +3979,15 @@
       "HTTP/1.0 明文輪詢"
     ],
     "answerIndex": 2,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-142",
@@ -4008,15 +4008,15 @@
       "強制報廢更換"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-143",
@@ -4037,15 +4037,15 @@
       "僅為靜態的 3D 廠房外觀動畫展示"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-144",
@@ -4066,15 +4066,15 @@
       "RS-232 單機列印"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-145",
@@ -4095,15 +4095,15 @@
       "事後維修 (Breakdown Maintenance)"
     ],
     "answerIndex": 2,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-146",
@@ -4124,15 +4124,15 @@
       "只能用於取代現場作業員薪資計算"
     ],
     "answerIndex": 2,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-147",
@@ -4153,15 +4153,15 @@
       "HTTP/1.0 明文輪詢"
     ],
     "answerIndex": 0,
-    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。",
+    "explanation": "OPC UA 為工業 4.0 推薦的跨平台互操作標準，內建資訊模型與安全機制。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-148",
@@ -4182,15 +4182,15 @@
       "強制報廢更換"
     ],
     "answerIndex": 0,
-    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。",
+    "explanation": "PdM 結合感測與演算法預測故障時間點，避免非預期停機與過度保養。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-149",
@@ -4211,15 +4211,15 @@
       "僅為靜態的 3D 廠房外觀動畫展示"
     ],
     "answerIndex": 0,
-    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。",
+    "explanation": "即時雙向數據連接與回饋最佳化是數位孿生區別於傳統離線模擬的關鍵。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/SPE/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "SPE-L2-150",

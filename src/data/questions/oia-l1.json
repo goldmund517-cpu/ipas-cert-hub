@@ -1099,15 +1099,15 @@
       "診斷性分析 (Diagnostic Analytics)"
     ],
     "answerIndex": 1,
-    "explanation": "四層次由低到高：描述(發生什麼) → 診斷(為何發生) → 預測(將會如何) → 指示(最佳行動建議)。",
+    "explanation": "四層次由低到高：描述(發生什麼) → 診斷(為何發生) → 預測(將會如何) → 指示(最佳行動建議)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-038",
@@ -1129,15 +1129,15 @@
       "學習與成長構面"
     ],
     "answerIndex": 3,
-    "explanation": "BSC 四大構面為：財務、顧客、內部流程、學習與成長。",
+    "explanation": "BSC 四大構面為：財務、顧客、內部流程、學習與成長。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-039",
@@ -1159,15 +1159,15 @@
       "切片 (Slice)"
     ],
     "answerIndex": 2,
-    "explanation": "由彙總層級進入更細粒度明細層級的操作稱為 Drill-down（下鑽）。",
+    "explanation": "由彙總層級進入更細粒度明細層級的操作稱為 Drill-down（下鑽）。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-040",
@@ -1189,15 +1189,15 @@
       "兩者相等時"
     ],
     "answerIndex": 3,
-    "explanation": "EOQ 最佳點正是年度訂購成本曲線與年度持有成本曲線相交（兩者相等）處。",
+    "explanation": "EOQ 最佳點正是年度訂購成本曲線與年度持有成本曲線相交（兩者相等）處。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-041",
@@ -1219,15 +1219,15 @@
       "營收、固定成本、邊際貢獻"
     ],
     "answerIndex": 1,
-    "explanation": "RFM 模型透過 R、F、M 三項指標衡量顧客終身價值與進行精準分群行銷。",
+    "explanation": "RFM 模型透過 R、F、M 三項指標衡量顧客終身價值與進行精準分群行銷。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-042",
@@ -1249,15 +1249,15 @@
       "拒絕虛無假設 (H0)，結果具統計顯著性"
     ],
     "answerIndex": 3,
-    "explanation": "當 p-value < α (0.012 < 0.05) 時，有足夠證據拒絕虛無假設 H0。",
+    "explanation": "當 p-value < α (0.012 < 0.05) 時，有足夠證據拒絕虛無假設 H0。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-043",
@@ -1279,15 +1279,15 @@
       "診斷性分析 (Diagnostic Analytics)"
     ],
     "answerIndex": 2,
-    "explanation": "四層次由低到高：描述(發生什麼) → 診斷(為何發生) → 預測(將會如何) → 指示(最佳行動建議)。",
+    "explanation": "四層次由低到高：描述(發生什麼) → 診斷(為何發生) → 預測(將會如何) → 指示(最佳行動建議)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-044",
@@ -1309,15 +1309,15 @@
       "學習與成長構面"
     ],
     "answerIndex": 3,
-    "explanation": "BSC 四大構面為：財務、顧客、內部流程、學習與成長。",
+    "explanation": "BSC 四大構面為：財務、顧客、內部流程、學習與成長。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-045",
@@ -1339,15 +1339,15 @@
       "切片 (Slice)"
     ],
     "answerIndex": 1,
-    "explanation": "由彙總層級進入更細粒度明細層級的操作稱為 Drill-down（下鑽）。",
+    "explanation": "由彙總層級進入更細粒度明細層級的操作稱為 Drill-down（下鑽）。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-046",
@@ -1369,15 +1369,15 @@
       "兩者相等時"
     ],
     "answerIndex": 3,
-    "explanation": "EOQ 最佳點正是年度訂購成本曲線與年度持有成本曲線相交（兩者相等）處。",
+    "explanation": "EOQ 最佳點正是年度訂購成本曲線與年度持有成本曲線相交（兩者相等）處。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-047",
@@ -1399,15 +1399,15 @@
       "營收、固定成本、邊際貢獻"
     ],
     "answerIndex": 2,
-    "explanation": "RFM 模型透過 R、F、M 三項指標衡量顧客終身價值與進行精準分群行銷。",
+    "explanation": "RFM 模型透過 R、F、M 三項指標衡量顧客終身價值與進行精準分群行銷。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-048",
@@ -1429,15 +1429,15 @@
       "拒絕虛無假設 (H0)，結果具統計顯著性"
     ],
     "answerIndex": 3,
-    "explanation": "當 p-value < α (0.012 < 0.05) 時，有足夠證據拒絕虛無假設 H0。",
+    "explanation": "當 p-value < α (0.012 < 0.05) 時，有足夠證據拒絕虛無假設 H0。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-049",
@@ -1459,15 +1459,15 @@
       "診斷性分析 (Diagnostic Analytics)"
     ],
     "answerIndex": 1,
-    "explanation": "四層次由低到高：描述(發生什麼) → 診斷(為何發生) → 預測(將會如何) → 指示(最佳行動建議)。",
+    "explanation": "四層次由低到高：描述(發生什麼) → 診斷(為何發生) → 預測(將會如何) → 指示(最佳行動建議)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-050",
@@ -1489,15 +1489,15 @@
       "學習與成長構面"
     ],
     "answerIndex": 3,
-    "explanation": "BSC 四大構面為：財務、顧客、內部流程、學習與成長。",
+    "explanation": "BSC 四大構面為：財務、顧客、內部流程、學習與成長。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-051",
@@ -1519,15 +1519,15 @@
       "切片 (Slice)"
     ],
     "answerIndex": 1,
-    "explanation": "由彙總層級進入更細粒度明細層級的操作稱為 Drill-down（下鑽）。",
+    "explanation": "由彙總層級進入更細粒度明細層級的操作稱為 Drill-down（下鑽）。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-052",
@@ -1549,15 +1549,15 @@
       "兩者相等時"
     ],
     "answerIndex": 3,
-    "explanation": "EOQ 最佳點正是年度訂購成本曲線與年度持有成本曲線相交（兩者相等）處。",
+    "explanation": "EOQ 最佳點正是年度訂購成本曲線與年度持有成本曲線相交（兩者相等）處。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-053",
@@ -1579,15 +1579,15 @@
       "營收、固定成本、邊際貢獻"
     ],
     "answerIndex": 1,
-    "explanation": "RFM 模型透過 R、F、M 三項指標衡量顧客終身價值與進行精準分群行銷。",
+    "explanation": "RFM 模型透過 R、F、M 三項指標衡量顧客終身價值與進行精準分群行銷。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-054",
@@ -1609,15 +1609,15 @@
       "拒絕虛無假設 (H0)，結果具統計顯著性"
     ],
     "answerIndex": 3,
-    "explanation": "當 p-value < α (0.012 < 0.05) 時，有足夠證據拒絕虛無假設 H0。",
+    "explanation": "當 p-value < α (0.012 < 0.05) 時，有足夠證據拒絕虛無假設 H0。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-055",
@@ -1639,15 +1639,15 @@
       "診斷性分析 (Diagnostic Analytics)"
     ],
     "answerIndex": 1,
-    "explanation": "四層次由低到高：描述(發生什麼) → 診斷(為何發生) → 預測(將會如何) → 指示(最佳行動建議)。",
+    "explanation": "四層次由低到高：描述(發生什麼) → 診斷(為何發生) → 預測(將會如何) → 指示(最佳行動建議)。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-056",
@@ -1669,15 +1669,15 @@
       "學習與成長構面"
     ],
     "answerIndex": 3,
-    "explanation": "BSC 四大構面為：財務、顧客、內部流程、學習與成長。",
+    "explanation": "BSC 四大構面為：財務、顧客、內部流程、學習與成長。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/OIA/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "OIA-L1-057",

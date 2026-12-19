@@ -5231,15 +5231,15 @@
       "64% (二次方)"
     ],
     "answerIndex": 1,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
+    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-186",
@@ -5261,15 +5261,15 @@
       "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
     ],
     "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
+    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-187",
@@ -5291,15 +5291,15 @@
       "約 1.43"
     ],
     "answerIndex": 1,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
+    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-188",
@@ -5321,15 +5321,15 @@
       "90% 以上"
     ],
     "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
+    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-189",
@@ -5351,15 +5351,15 @@
       "計算員工加班費"
     ],
     "answerIndex": 2,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
+    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-190",
@@ -5381,15 +5381,15 @@
       "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
     ],
     "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
+    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-191",
@@ -5411,15 +5411,15 @@
       "64% (二次方)"
     ],
     "answerIndex": 1,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
+    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-192",
@@ -5441,15 +5441,15 @@
       "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
     ],
     "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
+    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-193",
@@ -5471,15 +5471,15 @@
       "約 1.43"
     ],
     "answerIndex": 2,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
+    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-194",
@@ -5501,15 +5501,15 @@
       "90% 以上"
     ],
     "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
+    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-195",
@@ -5531,15 +5531,15 @@
       "計算員工加班費"
     ],
     "answerIndex": 1,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
+    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-196",
@@ -5561,15 +5561,15 @@
       "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
     ],
     "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
+    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-197",
@@ -5591,15 +5591,15 @@
       "64% (二次方)"
     ],
     "answerIndex": 1,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
+    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-198",
@@ -5621,15 +5621,15 @@
       "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
     ],
     "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
+    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-199",
@@ -5651,15 +5651,15 @@
       "約 1.43"
     ],
     "answerIndex": 1,
-    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。",
+    "explanation": "COP = 製冷能力 (kW) ÷ 耗電功率 (kW) = 351.7 ÷ 70 ≈ 5.02。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-200",
@@ -5681,15 +5681,15 @@
       "90% 以上"
     ],
     "answerIndex": 3,
-    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。",
+    "explanation": "SBTi 規定企業須先達成至少 90% 實質減量，僅剩餘 ≤10% 殘餘排放方可使用永久性碳移除中和。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-201",
@@ -5711,15 +5711,15 @@
       "計算員工加班費"
     ],
     "answerIndex": 1,
-    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。",
+    "explanation": "EnB 與 EnPI 用於追蹤能源使用趨勢與驗證節能專案之真實節能量。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-202",
@@ -5741,15 +5741,15 @@
       "適用於鋼鐵、水泥等難減排製程之二氧化碳捕捉與地質封存或化學轉化"
     ],
     "answerIndex": 3,
-    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。",
+    "explanation": "CCUS 是水泥、石化、鋼鐵等難減排產業達成深度脫碳的關鍵技術之一。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-203",
@@ -5771,15 +5771,15 @@
       "64% (二次方)"
     ],
     "answerIndex": 2,
-    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。",
+    "explanation": "離心式風機與水泵功率與轉速三次方成正比：0.8³ = 0.512，節能潛力極高。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-204",
@@ -5801,15 +5801,15 @@
       "評估新設備採購或新設廠投資案在未來碳費情境下的財務風險"
     ],
     "answerIndex": 3,
-    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。",
+    "explanation": "影子價格為假設性內部碳價，用於資本支出與投資報酬率 (NPV/IRR) 的敏感度分析。（註：本題為因應年底新年度考綱預警擴充之重點模擬題）",
     "sourceType": "AI依考綱模擬補強",
     "year": "115",
-    "session": "115考綱模擬",
+    "session": "116預警模擬",
     "originalNo": "未標示",
     "sourceUrl": "https://ipd.nat.gov.tw/ipas/certification/NZ/learning-resources",
     "downloadedAt": "2026-12-19",
     "verifiedStatus": "模擬待驗證",
-    "isNextYearPreview": false
+    "isNextYearPreview": true
   },
   {
     "id": "NZ-L2-205",
