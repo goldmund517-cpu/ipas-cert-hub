@@ -1,9 +1,9 @@
 import React from 'react';
-import { BookOpen, BrainCircuit, Compass, Database, FileCheck2, Sparkles } from 'lucide-react';
+import { BookOpen, BrainCircuit, Compass, Database, FileCheck2, ShieldCheck, Sparkles } from 'lucide-react';
 import { CERTIFICATIONS } from '../data/certifications';
 import { CertId } from '../types';
 
-export type NavTab = 'home' | 'practice' | 'glossary' | 'guide';
+export type NavTab = 'home' | 'practice' | 'glossary' | 'guide' | 'sources';
 
 interface LayoutProps {
   activeTab: NavTab;
@@ -29,6 +29,7 @@ export const Layout: React.FC<LayoutProps> = ({
     { id: 'practice', label: '題庫練習', icon: <FileCheck2 className="w-4 h-4" /> },
     { id: 'glossary', label: '專有名詞區', icon: <Sparkles className="w-4 h-4" /> },
     { id: 'guide', label: '觀念與簡章', icon: <BookOpen className="w-4 h-4" /> },
+    { id: 'sources', label: '來源與爬蟲存證', icon: <ShieldCheck className="w-4 h-4" /> },
   ];
 
   return (

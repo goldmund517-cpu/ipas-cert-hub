@@ -4,6 +4,7 @@ import { HomeOverview } from './components/HomeOverview';
 import { Layout, NavTab } from './components/Layout';
 import { PracticeHub } from './components/PracticeHub';
 import { ProgressModal } from './components/ProgressModal';
+import { SourcesReliabilityView } from './components/SourcesReliabilityView';
 import { StudyGuideView } from './components/StudyGuideView';
 import { CertId, CertLevel, Question, UserProgress } from './types';
 import { DEFAULT_PROGRESS, loadProgress, saveProgress } from './utils/storage';
@@ -99,7 +100,12 @@ export function App() {
       activeTab={activeTab}
       onTabChange={(tab) => handleNavigate(tab)}
       selectedCertId={selectedCertId}
-      onSelectCert={setSelectedCertId}
+      onSelectCert={(id) => {
+        setSelectedCertId(id);
+        if (activeTab === 'home') {
+          handleNavigate('practice');
+        }
+      }}
       onOpenProgress={() => setIsProgressOpen(true)}
       answeredCount={Object.keys(progress.answered).length}
     >
@@ -133,6 +139,8 @@ export function App() {
       )}
 
       {activeTab === 'guide' && <StudyGuideView selectedCertId={selectedCertId} />}
+
+      {activeTab === 'sources' && <SourcesReliabilityView />}
 
       <ProgressModal
         isOpen={isProgressOpen}
