@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
 import { ArrowRight, Flame, Sparkles } from 'lucide-react';
 import { MASCOT_MOODS } from '../data/avatars';
 import { CERTIFICATIONS, CERT_MAP } from '../data/certifications';
@@ -20,23 +20,9 @@ export const HomeOverview: React.FC<HomeOverviewProps> = ({
   onNavigate,
 }) => {
   const currentCert = CERT_MAP[selectedCertId];
-  const [moodIdx, setMoodIdx] = useState(() => Math.floor(Math.random() * MASCOT_MOODS.length));
-
-  useEffect(() => {
-    const timer = setInterval(() => {
-      setMoodIdx((prev) => {
-        if (MASCOT_MOODS.length <= 1) return 0;
-        let next = Math.floor(Math.random() * MASCOT_MOODS.length);
-        while (next === prev) {
-          next = Math.floor(Math.random() * MASCOT_MOODS.length);
-        }
-        return next;
-      });
-    }, 5000);
-    return () => clearInterval(timer);
-  }, []);
-
-  const currentMood = MASCOT_MOODS[moodIdx];
+  const [currentMood] = useState(
+    () => MASCOT_MOODS[Math.floor(Math.random() * MASCOT_MOODS.length)]
+  );
 
   return (
     <div className="space-y-8">
