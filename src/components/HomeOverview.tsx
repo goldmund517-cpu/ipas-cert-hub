@@ -84,7 +84,8 @@ export const HomeOverview: React.FC<HomeOverviewProps> = ({
             <div className="flex flex-wrap gap-3 pt-2">
               <button
                 onClick={() => onNavigate('practice', '初級')}
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-monster-cyan hover:bg-sky-300 text-monster-navy font-bold text-sm shadow-md transition-all"
+                style={{ backgroundColor: currentCert.themeColor }}
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl hover:opacity-90 text-white font-bold text-sm shadow-md transition-all"
               >
                 進入「{currentCert.shortName}」題庫練習
                 <ArrowRight className="w-4 h-4" />

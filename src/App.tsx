@@ -100,12 +100,7 @@ export function App() {
       activeTab={activeTab}
       onTabChange={(tab) => handleNavigate(tab)}
       selectedCertId={selectedCertId}
-      onSelectCert={(id) => {
-        setSelectedCertId(id);
-        if (activeTab === 'home') {
-          handleNavigate('practice');
-        }
-      }}
+      onSelectCert={setSelectedCertId}
       onOpenProgress={() => setIsProgressOpen(true)}
       answeredCount={Object.keys(progress.answered).length}
     >
