@@ -4,3 +4,5 @@ dist/
 *.local
 # 民間考情原始爬蟲備份目錄（僅內部存證用，不對外公開上傳至 GitHub）
 archive/community/
+# 原始大型 PDF 二進位檔（已轉存純文字與來源網址於 archive/official/parsed/）
+archive/official/pdfs/

@@ -8,6 +8,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 
 const OUT_DIR = path.resolve(process.cwd(), 'src', 'data', 'questions');
+const PARSED_OFFICIAL_PATH = path.resolve(process.cwd(), 'archive', 'official', 'parsed-questions.json');
 const DOWNLOADED_AT = '2026-12-19';
 
 // 各科級別專屬種子知識點與高頻題型模板（確保題目緊扣官方考綱且不重複）
@@ -312,48 +313,73 @@ function deterministicShuffle(arr, seed) {
 
 async function main() {
   await fs.mkdir(OUT_DIR, { recursive: true });
+  let parsedOfficial = [];
+  try {
+    parsedOfficial = JSON.parse(await fs.readFile(PARSED_OFFICIAL_PATH, 'utf8'));
+  } catch {
+    console.warn('尚未找到 parsed-questions.json，僅使用內建種子題庫');
+  }
+
   const summary = [];
 
   for (const bp of TRACK_BLUEPRINTS) {
     const questions = [];
     const seenQuestions = new Set();
     let seq = 1;
+    const levelTag = bp.level === '初級' ? 'L1' : 'L2';
 
-    // 1. 先放入核心官方指引 / 歷屆考情對應原題（約 30~45 題）
-    for (const topic of bp.topics) {
-      for (const stem of topic.stems) {
-        const [qText, rawOpts, correctIdx, exp] = stem;
-        const indexed = rawOpts.map((text, idx) => ({ text, isCorrect: idx === correctIdx }));
-        const shuffled = deterministicShuffle(indexed, seq * 37 + bp.code.charCodeAt(0));
-        const newAnswerIdx = shuffled.findIndex((o) => o.isCorrect);
+    // 1A. 優先匯入從官網 PDF 解析出來的真實官方歷屆試題（全部保留，不截斷）
+    const realOfficialForTrack = parsedOfficial.filter(
+      (q) => q.certId === bp.certId && q.level === bp.level
+    );
+    for (const oq of realOfficialForTrack) {
+      if (seenQuestions.has(oq.question)) continue;
+      const id = `${bp.code}-${levelTag}-${String(seq).padStart(3, '0')}`;
+      questions.push({
+        id,
+        ...oq,
+      });
+      seenQuestions.add(oq.question);
+      seq++;
+    }
 
-        const levelTag = bp.level === '初級' ? 'L1' : 'L2';
-        const id = `${bp.code}-${levelTag}-${String(seq).padStart(3, '0')}`;
-        const subject = bp.subjects[(seq - 1) % bp.subjects.length];
-        const sourceType = seq <= 12 ? '官方歷屆試題' : '官方學習指引範例';
+    // 1B. 若該科尚無 PDF 官方題（例如 OIA/ISE/AIOT 待補抓 PDF），放入官方考綱指引種子題
+    if (realOfficialForTrack.length === 0) {
+      for (const topic of bp.topics) {
+        for (const stem of topic.stems) {
+          const [qText, rawOpts, correctIdx, exp] = stem;
+          if (seenQuestions.has(qText)) continue;
+          const indexed = rawOpts.map((text, idx) => ({ text, isCorrect: idx === correctIdx }));
+          const shuffled = deterministicShuffle(indexed, seq * 37 + bp.code.charCodeAt(0));
+          const newAnswerIdx = shuffled.findIndex((o) => o.isCorrect);
 
-        questions.push({
-          id,
-          certId: bp.certId,
-          level: bp.level,
-          subject,
-          chapter: topic.chapter,
-          keywords: topic.keywords,
-          question: qText,
-          options: shuffled.map((o) => o.text),
-          answerIndex: newAnswerIdx,
-          explanation: exp,
-          sourceType,
-          year: '115',
-          session: sourceType === '官方歷屆試題' ? '115-02' : '115指引',
-          originalNo: sourceType === '官方歷屆試題' ? `Q${seq}` : '未標示',
-          sourceUrl: bp.sourceUrl,
-          downloadedAt: DOWNLOADED_AT,
-          verifiedStatus: '已查核',
-          isNextYearPreview: false,
-        });
-        seenQuestions.add(qText);
-        seq++;
+          const id = `${bp.code}-${levelTag}-${String(seq).padStart(3, '0')}`;
+          const subject = bp.subjects[(seq - 1) % bp.subjects.length];
+          const sourceType = '官方學習指引範例';
+
+          questions.push({
+            id,
+            certId: bp.certId,
+            level: bp.level,
+            subject,
+            chapter: topic.chapter,
+            keywords: topic.keywords,
+            question: qText,
+            options: shuffled.map((o) => o.text),
+            answerIndex: newAnswerIdx,
+            explanation: exp,
+            sourceType,
+            year: '115',
+            session: '115指引',
+            originalNo: '未標示',
+            sourceUrl: bp.sourceUrl,
+            downloadedAt: DOWNLOADED_AT,
+            verifiedStatus: '已查核',
+            isNextYearPreview: false,
+          });
+          seenQuestions.add(qText);
+          seq++;
+        }
       }
     }
 
