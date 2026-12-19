@@ -135,7 +135,7 @@ export function App() {
 
       {activeTab === 'guide' && <StudyGuideView selectedCertId={selectedCertId} />}
 
-      {activeTab === 'sources' && <SourcesReliabilityView />}
+      {activeTab === 'sources' && <SourcesReliabilityView selectedCertId={selectedCertId} />}
 
       <ProgressModal
         isOpen={isProgressOpen}

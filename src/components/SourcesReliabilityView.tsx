@@ -1,10 +1,15 @@
 import React from 'react';
 import { CalendarCheck2, CheckCircle2, Database, ExternalLink, FileCheck, ShieldCheck } from 'lucide-react';
 import crawlManifest from '../../archive/crawl-manifest.json';
-import { CERTIFICATIONS } from '../data/certifications';
+import { CERTIFICATIONS, CERT_MAP } from '../data/certifications';
 import { ALL_QUESTIONS, getTrackStats } from '../data/questions';
+import { CertId } from '../types';
 
-export const SourcesReliabilityView: React.FC = () => {
+interface SourcesReliabilityViewProps {
+  selectedCertId: CertId;
+}
+
+export const SourcesReliabilityView: React.FC<SourcesReliabilityViewProps> = ({ selectedCertId }) => {
   const crawledDate = crawlManifest.crawled_at.slice(0, 10);
 
   return (
@@ -51,10 +56,36 @@ export const SourcesReliabilityView: React.FC = () => {
                   .filter((l) => l.available)
                   .map((lvl) => {
                     const stats = getTrackStats(cert.id, lvl.level);
+                    const isSelected = cert.id === selectedCertId;
                     return (
-                      <tr key={`${cert.id}-${lvl.level}`} className="hover:bg-slate-50">
+                      <tr
+                        key={`${cert.id}-${lvl.level}`}
+                        style={
+                          isSelected
+                            ? {
+                                outline: `2px solid ${cert.themeColor}`,
+                                outlineOffset: '-2px',
+                              }
+                            : undefined
+                        }
+                        className={
+                          isSelected ? `${cert.themeBgSoft} font-medium` : 'hover:bg-slate-50'
+                        }
+                      >
                         <td className="py-2.5 px-3 font-bold text-slate-900">
-                          {cert.name} ({cert.officialCode})
+                          <div className="flex items-center gap-2">
+                            <span>
+                              {cert.name} ({cert.officialCode})
+                            </span>
+                            {isSelected && (
+                              <span
+                                className="px-2 py-0.5 rounded-full text-[10px] font-bold text-white"
+                                style={{ backgroundColor: cert.themeColor }}
+                              >
+                                目前考科
+                              </span>
+                            )}
+                          </div>
                         </td>
                         <td className="py-2.5 px-3">
                           <span className="px-2 py-0.5 rounded bg-slate-100 text-slate-700 text-xs font-semibold">
@@ -95,17 +126,35 @@ export const SourcesReliabilityView: React.FC = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {crawlManifest.archived_pages.map((page) => (
-            <div
-              key={page.id}
-              className="rounded-xl bg-slate-50 p-4 border border-slate-200 space-y-2"
-            >
-              <div className="flex items-center justify-between">
-                <span className="font-extrabold text-sm text-slate-900">
-                  {page.name}（{page.official_code}）
-                </span>
-                <span className="text-[11px] font-mono text-slate-500">{page.file}</span>
-              </div>
+          {crawlManifest.archived_pages.map((page) => {
+            const isSelected = page.id === selectedCertId;
+            const cert = CERT_MAP[page.id as CertId];
+            return (
+              <div
+                key={page.id}
+                style={isSelected && cert ? { borderColor: cert.themeColor } : undefined}
+                className={`rounded-xl p-4 space-y-2 transition-all ${
+                  isSelected && cert
+                    ? `${cert.themeBgSoft} border-2 shadow-sm`
+                    : 'bg-slate-50 border border-slate-200'
+                }`}
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <div className="flex items-center gap-2">
+                    <span className="font-extrabold text-sm text-slate-900">
+                      {page.name}（{page.official_code}）
+                    </span>
+                    {isSelected && cert && (
+                      <span
+                        className="px-2 py-0.5 rounded-full text-[10px] font-bold text-white"
+                        style={{ backgroundColor: cert.themeColor }}
+                      >
+                        目前考科
+                      </span>
+                    )}
+                  </div>
+                  <span className="text-[11px] font-mono text-slate-500">{page.file}</span>
+                </div>
               <div className="space-y-1.5">
                 {page.routes_fetched.map((r) => (
                   <div
@@ -126,9 +175,10 @@ export const SourcesReliabilityView: React.FC = () => {
                     </span>
                   </div>
                 ))}
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </section>
 
