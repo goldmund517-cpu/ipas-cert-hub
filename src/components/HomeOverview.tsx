@@ -31,11 +31,18 @@ export const HomeOverview: React.FC<HomeOverviewProps> = ({
   const currentCert = CERT_MAP[selectedCertId];
   const availableLevels = currentCert.levels.filter((l) => l.available);
   const [summaryLevel, setSummaryLevel] = useState<CertLevel>(availableLevels[0]?.level ?? '初級');
-  const [moodIdx, setMoodIdx] = useState(0);
+  const [moodIdx, setMoodIdx] = useState(() => Math.floor(Math.random() * MASCOT_MOODS.length));
 
   useEffect(() => {
     const timer = setInterval(() => {
-      setMoodIdx((prev) => (prev + 1) % MASCOT_MOODS.length);
+      setMoodIdx((prev) => {
+        if (MASCOT_MOODS.length <= 1) return 0;
+        let next = Math.floor(Math.random() * MASCOT_MOODS.length);
+        while (next === prev) {
+          next = Math.floor(Math.random() * MASCOT_MOODS.length);
+        }
+        return next;
+      });
     }, 5000);
     return () => clearInterval(timer);
   }, []);
@@ -122,35 +129,20 @@ export const HomeOverview: React.FC<HomeOverviewProps> = ({
             </div>
           </div>
 
-          {/* 小怪獸輪換頭像展示 */}
+          {/* 小怪獸隨機輪換頭像展示 */}
           <div className="lg:col-span-4 flex flex-col items-center">
-            <button
-              type="button"
-              onClick={() => setMoodIdx((prev) => (prev + 1) % MASCOT_MOODS.length)}
-              title="點擊切換小怪獸表情"
-              className="bg-white/10 hover:bg-white/15 backdrop-blur-sm rounded-2xl p-5 shadow-lg border border-monster-cyan/40 w-full max-w-xs flex flex-col items-center text-center space-y-3 transition-all cursor-pointer group"
-            >
-              <div className="w-40 h-40 sm:w-44 sm:h-44 rounded-full overflow-hidden border-4 border-monster-cyan bg-monster-cream shadow-xl group-hover:scale-105 transition-transform">
+            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-5 shadow-lg border border-monster-cyan/40 w-full max-w-xs flex flex-col items-center text-center space-y-4">
+              <div className="w-40 h-40 sm:w-44 sm:h-44 rounded-full overflow-hidden border-4 border-monster-cyan bg-monster-cream shadow-xl">
                 <img
                   src={currentMood.src}
                   alt="小怪獸 iPAS 認證中心"
                   className="w-full h-full object-cover scale-105"
                 />
               </div>
-              <div className="text-xs font-bold text-monster-cyan leading-relaxed min-h-[2.25rem]">
+              <div className="text-sm sm:text-base font-bold text-white leading-relaxed min-h-[3rem] flex items-center justify-center">
                 {currentMood.caption}
               </div>
-              <div className="flex items-center gap-1.5">
-                {MASCOT_MOODS.map((m, i) => (
-                  <span
-                    key={m.id}
-                    className={`w-1.5 h-1.5 rounded-full transition-all ${
-                      i === moodIdx ? 'bg-monster-cyan w-4' : 'bg-white/30'
-                    }`}
-                  />
-                ))}
-              </div>
-            </button>
+            </div>
           </div>
         </div>
       </section>
